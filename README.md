@@ -35,7 +35,7 @@ python -m vectreeid queries.fa --amplicon ITS2
 
 Use `*.samples.tsv` for one row per sample. Read `taxon_name` alongside `taxon_rank`. In the [published mosquito study](docs/Mosquitoes.md), even a 100% COX1 match left several species plausible.
 
-[How placement works](docs/Phylogenetic-placement.md) · [Species concepts](docs/Species-concepts.md) · [Illustrated field guide](docs/Blood-meals.md)
+[How placement works](docs/Phylogenetic-placement.md) · [Species concepts](docs/Species-concepts.md) · [Illustrated results](docs/Field-results.md) · [Blood meals](docs/Cytb-and-16S.md) · [Plants](docs/Plant-DNA.md)
 
 ## About the extension
 

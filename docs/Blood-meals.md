@@ -35,8 +35,10 @@ Two especially interesting 16S records in *Anopheles darlingi* were reported at 
 
 ## Why two markers tell different stories
 
+[See the host counts for cytb and 16S](Cytb-and-16S.md) · [Compare all field results](Field-results.md)
+
 In the *Culex pipiens* complex, cytb picked up *Gallus* and 16S picked up *Canis*. Both markers recovered human signals. Counting every marker hit as a separate meal could count a mosquito twice. A host preference claim would also require evidence about which hosts were available and how readily the markers detect them.
 
-The authors separately reported plant signals in **72 of 549** mosquitoes examined with rbcL. A plant sequence can identify a plant association while leaving the particular tissue or feeding event uncertain. [Figure 6C](Mosquitoes.md#three-placements-from-the-paper) illustrates a *Passiflora* assignment.
+The authors separately reported [plant signals](Plant-DNA.md) in **72 of 549** mosquitoes examined with rbcL. A plant sequence can identify a plant association while leaving the particular tissue or feeding event uncertain. [Figure 6C](Mosquitoes.md#three-placements-from-the-paper) illustrates a *Passiflora* assignment.
 
 [Study notes and limitations](Study-notes.md) · [Mosquito identifications](Mosquitoes.md) · [How the tree affects a name](Phylogenetic-placement.md)

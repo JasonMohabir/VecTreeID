@@ -23,6 +23,8 @@
 
 In panel B, adding the word *gallus* would turn a genus claim into a species claim. Panel C has several competing top hits. In both cases the broader label preserves the agreement among the alternatives.
 
+[Look up the cytb and 16S counts](Cytb-and-16S.md) · [Explore the rbcL plant labels](Plant-DNA.md)
+
 ## What was found in the field?
 
 The authors studied mosquitoes from Colombia, Guyana and Venezuela. The three large categories shown below come from [§3.5 and Figure 5A](https://doi.org/10.1111/1755-0998.14088). The first combines closely related taxa. The next two are species labels.

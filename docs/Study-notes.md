@@ -21,6 +21,8 @@ The article text and Figure 5 caption give 1,986 specimens. The inset in Figure 
 
 Rows and field specimens may represent different units. The workbook alone does not explain the difference or reconstruct the published categories. The selected groups in Figure 5A also do not exhaust the assigned specimens. Use the paper's counts when citing the paper and describe any independent regrouping explicitly.
 
+The [marker table](Cytb-and-16S.md) uses detections stated in §3.5. The marker bars in [Figure 5C](study-figure-5.jpg) overlap across assays. Its rbcL subgroup labels total 70, while the caption and text report 72 plant-positive mosquitoes. [Plant count notes](Plant-DNA.md#reading-the-plant-counts) explain how these sources differ.
+
 For the animal plates, §3.5 supplies the common names and Figure 5C supplies the broader categories. The [discussion of the southern pudu](Blood-meals.md#why-the-pudu-deserves-a-second-look) explains why a species name in the text may merit a more cautious interpretation.
 
 ## Study and software scope
@@ -40,4 +42,4 @@ The paper's Table 2 and the [current command defaults](guide.md#defaults-inherit
 
 **Software.** Mohabir, Jason T. (2026). [VecTreeID extension for COX1 and ITS2 barcode assignment, version 0.2.1](https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.1). Record the version or commit, reference release and run settings alongside the [software citation](../CITATION.cff).
 
-**Figures.** The [original Figure 6](study-figure-6.jpg) is reproduced unchanged from Lima-Cordón et al. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The natural history plates are AI-generated teaching illustrations for this extension. They do not depict individual specimens. The animations of placement and gene histories use invented examples. The other two animations show the included demo.
+**Figures.** [Figure 5](study-figure-5.jpg) and [Figure 6](study-figure-6.jpg) are reproduced unchanged from Lima-Cordón et al. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The natural history plates are AI-generated teaching illustrations for this extension. They do not depict individual specimens. The animations of placement and gene histories use invented examples. The other two animations show the included demo.
