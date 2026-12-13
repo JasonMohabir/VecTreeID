@@ -1,6 +1,8 @@
 # Examples
 
-Run these from the project folder after [installation](Getting-started.md). The eight sample IDs and read counts are fictional. The previews show the current report design. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. One sample can contain several ASVs.
+**Why do five of the eight samples have names?** Use the fictional sample IDs and counts in the [ITS2 demo](Getting-started.md) to find out. Run the commands from the project folder after installation.
+
+A **read** is one observation of a DNA sequence. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. Many reads can support one ASV, and a sample can contain several ASVs.
 
 ## 1. Find the three samples without labels
 
@@ -8,40 +10,42 @@ Run these from the project folder after [installation](Getting-started.md). The 
 python -m vectreeid --demo
 ```
 
-Open `results/demo/demo_ITS2.report.html`. Search for `S05`, clear the search, then choose **Assigned**. Five rows remain. Switch back to **All outcomes**.
+Open `results/demo/demo_ITS2.report.html` and search for `S05`. Read its outcome. Clear the search, then choose **Assigned**. Five rows remain. Switch back to **All outcomes** and compare S05, S06 and S07.
 
 ![The offline report filters eight rows by sample ID and assignment status.](report.gif)
 
 [Still image](report.png) · [All eight rows](../examples/ITS2/expected.samples.tsv)
 
-| ID | Input reads | What happened |
-| --- | ---: | --- |
-| S05 | 38 | Too few eligible reads to pass the sample threshold. |
-| S06 | 384 | Its only sequence with reads was flagged as a bimera, a sequence assembled from two parents. |
-| S07 | 0 | The input table contained no reads for this sample. |
+| Sample | Input reads | Outcome in the report | Why the sample has no label |
+| --- | ---: | --- | --- |
+| S05 | 38 | Below sample read cutoff | The sample needs more than 100 eligible reads under the default settings. |
+| S06 | 384 | No ASVs passed length and bimera checks | All 384 reads belong to a sequence flagged as a bimera, a possible combination of two parent sequences. |
+| S07 | 0 | No reads | The input table already had zero reads for this sample. |
 
-S06 has more than ten times as many reads as S05 and still contributes no sequence to the search. The reason for exclusion matters as much as the read count.
+**Why did S06 fail despite having more reads than S05?** The sample cutoff applies only to reads that pass the length and bimera checks. S06 started with 384 reads and had zero eligible reads. None of these three outcomes tells us which species were present.
 
 ## 2. Follow a second sequence in S04
+
+The sample table has **one row per sample**. The batch table has **one row per reported ASV in each sample**. By default VecTreeID reports at most one ASV per sample. What changes if you allow two?
 
 ```sh
 python -m vectreeid --demo --max_haplotypes_per_sample 2 --out results/two
 ```
 
-Compare the two `demo_ITS2.batch_assignment.results.tsv` files. Find S04 in the `batch_name` column.
+Open `demo_ITS2.batch_assignment.results.tsv` in each folder below. Find `S04` in the `batch_name` column and compare `ASV_ReadCount`.
 
-| Output folder | Rows for S04 | Rows in the batch table | Rows in the sample table |
+| Output folder | Read counts for S04 | Batch rows | Sample rows |
 | --- | --- | ---: | ---: |
 | `results/demo/` | 502 reads | 5 | 8 |
 | `results/two/` | 502 and 145 reads | 7 | 8 |
 
-S04 has 647 retained reads. Its second ASV accounts for 145 / 647, or **22.4%**. Both ASVs clear the 10% abundance threshold. The default report shows only the most abundant one. S08 also gains a row. Both runs still have five labeled samples.
+S04 has 647 retained reads in both runs. Its leading ASV accounts for 502 of 647 reads (**77.6%**). The second accounts for 145 of 647 (**22.4%**). Both exceed the 10% threshold, so the reporting limit explains why you saw only one in the first run.
 
-Two sequences in a sample do not establish that two species were present. Read the [evidence for each label](Reading-results.md) separately.
+S08 also gains a second row. The batch table grows from five rows to seven, while the sample table still has eight IDs and five labeled samples. Two ASVs alone cannot establish that two species were present. Examine the [evidence for each label](Reading-results.md) separately.
 
 ## 3. List exclusions in Python
 
-After the first example, paste this block into a Bash or Zsh terminal. It reads columns by name and preserves the sample IDs as strings.
+After the first example, paste this block into a Bash or Zsh terminal. It selects samples with zero assigned ASVs and prints the sample ID, input read count and status. It reads columns by name and keeps sample IDs as strings.
 
 ```sh
 python - <<'PY'
@@ -52,6 +56,8 @@ with open("results/demo/demo_ITS2.samples.tsv", newline="") as table:
             print(row["sample_id"], row["input_reads"], row["status"])
 PY
 ```
+
+The three lines correspond to the three outcomes in the first example.
 
 ```text
 S05 38 sample_read_filter

@@ -1,102 +1,143 @@
 # Amplicon information
 
-**What do 100 more bases per read tell us?** Imagine two candidates that match every base you can see. A single difference in the unread middle could separate them. If the middle is identical, reading all of it leaves you with the same two candidates.
+**Two candidates match every base you can see. Would a longer read tell them apart?** It depends on where they differ. In this example, keep your eye on position **200**. First ask whether you can see it. Then ask whether it tells you anything new.
 
-[Try the explorer](#try-the-comparison) · [Compare three loci](#three-loci-with-the-same-length) · [Calculate the bits](#measuring-information-in-bits) · [Return to the field study](#what-happened-in-the-field-study)
+[Compare three loci](#three-loci-with-the-same-length) · [Try the explorer](#try-the-comparison) · [Calculate the bits](#measuring-information-in-bits) · [Return to the field study](#what-happened-in-the-field-study)
 
 ## Which bases are visible?
 
-A **locus** is a region of the genome. An **amplicon** is the DNA segment copied from that region. A **read** is the sequence observed from one end. With paired reads, the two observations come from opposite ends of the same fragment.
+A **locus** is a region of the genome. An **amplicon** is a stretch of DNA copied from that region. A **read** is a sequence of DNA letters, or bases, recorded by the sequencer. The two arrows below show **paired reads** starting at opposite ends of one fragment.
 
-We compare two configurations, [iSeq 100 at 2 × 150 bp](https://www.illumina.com/systems/sequencing-platforms/iseq/specifications.html) and [MiSeq v2 at 2 × 250 bp](https://www.illumina.com/systems/sequencing-platforms/miseq/specifications.html). The number after × is the nominal length of **each** read. MiSeq supports several lengths, including 2 × 300 bp with v3 chemistry.
+![The forward and reverse primer regions flank the target. The two read arrows point inward.](brand/social-preview.png)
 
-![The forward and reverse primer regions flank a target. Reads point inward from the two ends.](brand/social-preview.png)
+Read **2 × 150** as “two reads of 150 bases each.” We compare [iSeq 100 at 2 × 150 bp](https://www.illumina.com/systems/sequencing-platforms/iseq/specifications.html) with [MiSeq v2 at 2 × 250 bp](https://www.illumina.com/systems/sequencing-platforms/miseq/specifications.html). These are two configurations. MiSeq also supports other lengths.
 
-*Amplicon structure, drawn schematically. The following examples count positions on an invented 400-base span. They assume the full read lengths are usable on that span, with known coordinates, no errors and no trimming. Real usable lengths can be shorter.*
+**Follow the arrows on the same 400-base fragment.** We number positions from 1 on the left to 400 on the right. This invented example assumes we know exactly where each read starts and every base is usable and correct.
 
-![On a 400-base span, paired 150-base reads leave positions 151–250 unseen. Paired 250-base reads cover those positions twice.](read-spans.png)
+![Paired 150-base reads miss positions 151–250. Paired 250-base reads cover those same positions twice.](read-spans.png)
 
-| Observation | Positions seen, numbered from 1 | Distinct positions |
-| --- | --- | ---: |
-| One 150-base read | 1–150 | 150 |
-| One 250-base read | 1–250 | 250 |
-| iSeq 100, 2 × 150 | 1–150 and 251–400 | 300 |
-| MiSeq v2, 2 × 250 | 1–250 and 151–400 | 400 |
+| Reads | Positions seen from the left | Positions seen from the right | Different positions seen |
+| --- | --- | --- | ---: |
+| 2 × 150 | 1–150 | 251–400 | 300 |
+| 2 × 250 | 1–250 | 151–400 | 400 |
 
-**Why do 200 extra base calls reveal only 100 new positions?** Each longer read enters the same 100-base gap from a different side. The second observation can help confirm a noisy base. In this error-free model, seeing it twice supplies the same evidence about the label.
+The shorter reads leave a **gap** of 100 bases. The longer reads **overlap** by 100 bases. Position 200 goes from unseen to seen twice.
 
-For a span of length *L* and two reads of length *r* ≤ *L*, the number of distinct positions is **min(*L*, 2*r*)**. The unread gap is **max(0, *L* − 2*r*)** and the overlap is **max(0, 2*r* − *L*)**. Joining two nonoverlapping reads in a file cannot recover the missing bases.
+**Why do 200 extra base calls reveal only 100 new positions?** Both reads extend into the same middle stretch. Seeing a base twice can help check an uncertain reading. Here we assume perfect readings, so the second copy adds no information.
+
+<details>
+<summary>Calculate the gap or overlap for any fragment length</summary>
+
+Let <i>L</i> be the fragment length and <i>r</i> the length of each read, with <i>r</i> ≤ <i>L</i>. The two reads together give 2<i>r</i> base calls.
+
+- Distinct positions seen = min(<i>L</i>, 2<i>r</i>).
+- Unread positions between the reads = max(0, <i>L</i> − 2<i>r</i>).
+- Positions seen twice = max(0, 2<i>r</i> − <i>L</i>).
+
+When 2<i>r</i> = <i>L</i>, the reads meet exactly. Joining reads in a file cannot recover unseen bases.
+
+</details>
 
 ## Three loci with the same length
 
-Each invented locus has four equally likely taxon labels and one fixed sequence per label. Only two sites vary. In the table, **AC** means A at the first site and C at the second, even when those sites are hundreds of bases apart.
+Imagine four possible species, labeled **1, 2, 3 and 4**. Each is equally likely. At each invented locus, each species has one fixed 400-base sequence. Only two positions, called **sites**, vary among them.
 
-| Example locus | Variable positions | Label 1 | Label 2 | Label 3 | Label 4 |
+Start with the first row. **AC** means A at position 80 and C at position 200. All 398 other positions agree across the four labels.
+
+| Example locus | Two sites | Label 1 | Label 2 | Label 3 | Label 4 |
 | --- | --- | --- | --- | --- | --- |
 | Middle site | 80 and 200 | AC | AT | GC | GT |
 | End site | 80 and 360 | AC | AT | GC | GT |
 | Redundant site | 80 and 200 | AC | AC | GT | GT |
 
-![Three examples with four equally likely labels. Longer pairs resolve the labels only when a previously unseen site separates them.](amplicon-bits.gif)
+**Middle site.** Suppose the sample comes from label 1. The shorter pair sees A at site 80. That rules out 3 and 4. Labels 1 and 2 both match **300 of 300** observed bases. The longer pair also sees C at site 200, which rules out 2. The best match stays at **100% identity** while the number of possible labels falls from two to one.
 
-*Green shows covered positions. A filled diamond marks an observed variable site. An open diamond marks a missed site. Labels above the same underline have identical observations.*
+**End site.** Move the second difference to site 360. Can the shorter pair see it? Yes. The right read covers 251–400. Even a 250-base read from the left alone would miss it. Here, two short reads distinguish all four labels.
 
-**Middle site.** Suppose the true label is 1. The 2 × 150 reads reveal A at position 80 and miss position 200. Labels 1 and 2 match **300 of 300** observed positions. The 2 × 250 reads also reveal C at 200, leaving only label 1. The top identity stays at 100% even as the number of matching labels falls from two to one.
+**Redundant site.** In the last row the second site is back at 200. Every A at 80 goes with C at 200. Every G goes with T. Knowing the first letter already tells you the second. Even the full fragment leaves 1 tied with 2 and 3 tied with 4.
 
-**End site.** Move the second difference to position 360. A single 250-base read from the left misses it. The shorter paired reads see both 80 and 360. Here, **two 150-base reads distinguish more labels than one 250-base read**. Extending both ends to 250 adds no further distinction.
+Watch which labels share an underline. They look identical over the green positions. A filled diamond marks a site we can see. An open diamond marks one we miss.
 
-**Redundant site.** Position 200 varies, but it separates exactly the same groups as position 80. Even the complete 400-base sequence leaves labels 1 and 2 identical, and labels 3 and 4 identical. Counting variable sites alone would miss this redundancy.
+![Longer reads split the two pairs only in the middle-site example. The end site is already visible and the redundant site repeats the first distinction.](amplicon-bits.gif)
 
 ### Try the comparison
 
-[Open the offline explorer file](amplicon-information.html). On GitHub, choose **Download raw file**, then open the saved HTML file in a browser. It runs locally with the four invented labels.
+[Open the explorer file on GitHub](amplicon-information.html), choose **Download raw file**, then open the saved HTML file in a browser. It works offline.
 
-1. Leave **Middle site** selected and switch from 150 to 250. Watch the two groups split into four.
-2. Choose **End site** and change **Both ends** to **Left**. Position 360 disappears.
-3. Choose **Redundant site**. Observe that the labels stay paired even when you can see both sites.
+1. Start with **Middle site**, **Both ends** and **150**. Which letter would separate labels 1 and 2? Select **250** to check.
+2. Switch to **End site**. Choose **Left**, then **Both ends**. Which read sees site 360?
+3. Keep **Both ends** and select **Redundant site**. Why do two labels still match when all 400 positions are visible?
 
 ## Measuring information in bits
 
-Let *S* be the unknown label and *Y* the bases you observe, considering the two ends together. **Entropy** measures uncertainty before the observation. One bit is the uncertainty in a choice between two equally likely possibilities.
+**One bit** resolves a choice between two equally likely possibilities. Four equally likely labels take two such choices. First, which pair? Then, which member of the pair?
 
-> **H(S) = −Σ<sub>s</sub> p(s) log₂ p(s)**
+At the middle-site locus, the shorter reads answer only the first question. The longer reads answer both. We can write that reasoning as a subtraction.
 
-Four equally likely labels give **H(S) = log₂ 4 = 2 bits**. To calculate the uncertainty that remains, group labels with identical observations. Within each group, rescale their probabilities to sum to one. Average the group entropies using each group's probability.
+| Middle site | Uncertainty before reading | Average uncertainty left | Information gained |
+| --- | ---: | ---: | ---: |
+| 2 × 150 | 2 bits | 1 bit | **2 − 1 = 1 bit** |
+| 2 × 250 | 2 bits | 0 bits | **2 − 0 = 2 bits** |
 
-> **H(S | Y) = Σ<sub>y</sub> p(y) H(S | Y = y)**
+Let *S* be the true label and *R* the bases observed across the reads. **Entropy** *H(S)* measures the initial uncertainty. **Conditional entropy** *H(S | R)* measures how much uncertainty remains on average after seeing the reads. Read the vertical bar as “given.”
+
+> **Information gained = initial uncertainty − average uncertainty left**
 >
-> **I(S; Y) = H(S) − H(S | Y)**
+> **I(S; R) = H(S) − H(S | R)**
 
-The second expression is **mutual information**, the average reduction in uncertainty about the label. At the middle-site locus with 2 × 150, seeing A leaves labels 1 and 2. Seeing G leaves 3 and 4. Either way, one fair two-way choice remains. The observation supplies **2 − 1 = 1 bit**.
+This average gain is called **mutual information**. Compare the two paired-read columns below. All three loci gain the same 100 positions when both reads get longer. Only the first gains a bit.
 
-| Information about the label | Left 150 | Left 250 | 2 × 150 | 2 × 250 | Gain from longer pairs |
+| Locus | Left 150 | Left 250 | 2 × 150 | 2 × 250 | Gain from longer pairs |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Middle site | 1 bit | 2 bits | 1 bit | 2 bits | **1 bit** |
 | End site | 1 bit | 1 bit | 2 bits | 2 bits | **0 bits** |
 | Redundant site | 1 bit | 1 bit | 1 bit | 1 bit | **0 bits** |
 
+<details>
+<summary>Calculate entropy from the label probabilities</summary>
+
+Let <i>p(s)</i> be the probability of label <i>s</i> before seeing the reads. The symbol Σ means “sum over the possibilities.” Using base 2 gives bits.
+
+> **H(S) = −Σ<sub>s</sub> p(s) log₂ p(s)**
+
+Four equal probabilities give −4 × ¼ × log₂(¼) = 2 bits. For the shorter pair in the first row, half the samples show A and half show G at site 80. Each outcome leaves two equally likely labels, or 1 bit.
+
+> **H(S | R) = Σ<sub>r</sub> p(r) H(S | R = r)**
+
+For each possible observation <i>r</i>, use the probabilities of the labels that remain and weight their entropy by how often that observation occurs. Here the average is ½ × 1 + ½ × 1 = 1 bit.
+
+</details>
+
 ### What does an extra base contribute?
 
-Call the observations from the shorter pair *Y* and the newly visible positions *Z*. Because the longer observation includes the shorter one, the [chain rule for mutual information](https://web.stanford.edu/class/ee376a/files/2017-18/lecture_3.pdf#page=5) gives
+Once we know the shorter reads *R*, how much more do the newly visible bases *Z* tell us about *S*? In this model the longer reads retain all the positions covered by the shorter ones. The [chain rule for mutual information](https://web.stanford.edu/class/ee376a/files/2017-18/lecture_3.pdf#page=5) gives
 
-> **ΔI = I(S; Y, Z) − I(S; Y) = I(S; Z | Y).**
+> **ΔI = I(S; R, Z) − I(S; R) = I(S; Z | R).**
 
-In words, ask which labels the new bases can still separate **after** seeing the old ones. At the redundant locus, C and T at position 200 are equally frequent. The base has one bit of entropy on its own. Once site 80 is known, the base is predictable and adds **zero** bits.
+At the redundant locus, C and T at position 200 are equally frequent. That letter has one bit of uncertainty on its own. Once you know site 80, you can predict it perfectly. Reading site 200 adds **zero bits**.
 
 ### What if one label is more likely?
 
-In the explorer, choose **Middle site**, **Both ends** and **Unequal**. Suppose the prior probabilities for labels 1–4 are 45%, 5%, 45% and 5%. Seeing A at site 80 leaves labels 1 and 2 with probabilities 90% and 10%. Seeing G gives the same proportions for 3 and 4.
+In the explorer, choose **Middle site**, **Both ends**, **150** and **Unequal**. The **prior** is the probability of each label before reading any bases. Here we give labels 1–4 probabilities of 45%, 5%, 45% and 5%.
 
-> **H(S | Y) = −0.9 log₂ 0.9 − 0.1 log₂ 0.1 ≈ 0.469 bits.**
+Seeing A at site 80 leaves labels 1 and 2. Their probabilities add up to 45% + 5% = 50%. Among samples with A, label 1 has probability 45/50 = **90%** and label 2 has 5/50 = **10%**. Seeing G gives the same split for labels 3 and 4.
 
-Seeing site 200 resolves the last choice in this model. Its gain is now **0.469 bits**, even though the coordinates and sequences stayed the same. The weights here are invented. Counts of records in a reference database need not represent taxon frequencies in the field.
+> **H(S | R) = −0.9 log₂ 0.9 − 0.1 log₂ 0.1 ≈ 0.469 bits.**
+
+Site 200 still resolves the final choice. This time it adds only **0.469 bits** because we were already more confident in one member of each pair. We invented these probabilities. The number of records for each species in a reference database may poorly reflect its frequency in the field.
 
 ## What happened in the field study?
 
-[Lima-Cordón et al. (2025), §§2.3 and 2.5](https://doi.org/10.1111/1755-0998.14088) used **MiSeq 2 × 250 bp**. The authors reported overlapping reads for cytb, 16S and rbcL, and nonoverlapping reads for COX1 and ITS2. The 400-base illustration above is a separate thought experiment. The paper did not compare iSeq and MiSeq head to head.
+[Lima-Cordón et al. (2025), §§2.3 and 2.5](https://doi.org/10.1111/1755-0998.14088) used **MiSeq 2 × 250 bp**. They reported overlapping reads for cytb, 16S and rbcL, and nonoverlapping reads for COX1 and ITS2. They did not compare iSeq and MiSeq head to head.
 
-In [Figure 6A](Mosquitoes.md#read-figure-6a-from-right-to-left), a COX1 fragment matched a *Culex quinquefasciatus* reference at 100% identity. Several placements remained plausible within the *Culex pipiens* complex. The study cannot tell us whether additional bases would have resolved that particular sample. Close relatives can share a sequence even across a fully observed locus.
+In [Figure 6A](Mosquitoes.md#read-figure-6a-from-right-to-left), a COX1 fragment matched a *Culex quinquefasciatus* reference perfectly. Several placements remained plausible within the *Culex pipiens* complex. The example above shows how a gap *could* leave species tied. The study leaves open whether more bases would have resolved that mosquito.
 
-**Percent identity** describes a particular alignment. **Information in bits** describes how well the observations distinguish labels on average under a specified model. **Placement weights** compare support for branches on a reference tree. VecTreeID does not report the illustrative bit values as confidence scores.
+| Measure | Question it answers |
+| --- | --- |
+| Percent identity | What percentage of the aligned bases agree with this reference? |
+| Placement weight | How much support does this branch receive relative to the alternatives? |
+| Mutual information | On average, how much do the observations reduce uncertainty under our model? |
 
-[Derive a limit on accuracy](Information-limits.md) · [Compare sequencing technologies](Genomic-equity.md#what-different-technologies-can-reveal) · [Study sources](Study-notes.md)
+The bits in this lesson are teaching examples. VecTreeID does not report them as confidence scores.
+
+[How accurate could a classifier be?](Information-limits.md) · [Compare sequencing technologies](Genomic-equity.md#what-different-technologies-can-reveal) · [Study sources](Study-notes.md)

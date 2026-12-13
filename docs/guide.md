@@ -2,9 +2,13 @@
 
 [Wiki overview](Home.md) · [Quick start](Getting-started.md) · [Examples](Examples.md) · [Input contract](#input-contract) · [Decision rules](#how-a-label-is-chosen) · [Existing workflows](#existing-workflows) · [Troubleshooting](#troubleshooting)
 
+If you already have a report, start with [sample outcomes](#sample-outcomes). If you are checking a name, see [how a label is chosen](#how-a-label-is-chosen).
+
 ## Input contract
 
-Use one directory per batch and marker. A typical layout looks like this.
+VecTreeID takes one marker per run. A **DADA2 table** gives read counts for each sample and sequence. A **FASTA file** gives individual sequences without read counts. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker.
+
+For DADA2, use one directory per batch and marker. Each directory holds two tab-separated files.
 
 ```text
 data/
@@ -16,15 +20,15 @@ data/
     └── ITS2_seqtab.tsv
 ```
 
-Both files are tab-separated. The [included sample sheet](../examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](../examples/ITS2/ASVBimeras.txt) demonstrate the format.
+Compare the [demo count table](../examples/ITS2/ITS2_seqtab.tsv) with the [bimera flags](../examples/ITS2/ASVBimeras.txt). The sequence at the top of each count column also appears in the flag file. A bimera flag marks a possible combination of two parent sequences.
 
 | File | Requirements |
 | --- | --- |
-| `<marker>_seqtab.tsv` | One unique sample ID per row. The first header may be named, blank or omitted by R. Each remaining header is a unique sequence. Counts are nonnegative whole numbers. |
-| `ASVBimeras.txt` | One row for each sequence column. Additional sequences are allowed. Required fields are `sequence` and `bimera`. True flags exclude a sequence. Recognized pairs are TRUE/FALSE, T/F and 1/0. |
+| `<marker>_seqtab.tsv` | Each row starts with a unique sample ID. The heading for this column can be named, blank or omitted by R. Each remaining heading is a unique sequence. Each cell under a sequence is a nonnegative whole number of reads. |
+| `ASVBimeras.txt` | Include one row for each sequence column. Extra sequences are allowed. The required fields are `sequence` and `bimera`. A flag of `TRUE`, `T` or `1` excludes the sequence. A flag of `FALSE`, `F` or `0` lets it proceed to the other checks. |
 | FASTA | Supply `--amplicon`. Use unique identifiers before the first space. Each record must have a nonempty sequence. Multiline sequences are supported. |
 
-FASTA records bypass DADA2 filtering. The legacy batch table uses a placeholder count of one to represent each record. The sample table leaves read totals blank. Never use FASTA placeholders to estimate abundance.
+FASTA records bypass DADA2 filtering. The sample table leaves read totals blank. For compatibility, the batch table uses a placeholder count of one per record. That value carries no information about abundance.
 
 ### Input checks
 
@@ -33,46 +37,57 @@ python -m vectreeid --demo --check
 python -m vectreeid data/ITS2 --check
 ```
 
-The check validates the table structure, calculates initial retention and checks whether necessary programs, files and writable directories are available. It does not execute external tools or verify the scientific suitability of a reference. It skips unused dependencies when no input survives filtering.
+The first command checks the demo. The second checks the ITS2 directory shown above. Both validate the table structure, count the samples and sequences that pass the initial filters, and check for required files, programs and writable directories. Neither runs external tools or evaluates whether a reference suits the research question. If no sequences remain, the check skips unused tools.
 
 ## How a label is chosen
 
-For the biology behind the rules, see [phylogenetic placement](Phylogenetic-placement.md) and [the mosquito case study](Mosquitoes.md).
+VecTreeID first determines which sequences to consider. It then evaluates each sequence against the reference catalog. Finally, it decides which sequences to show for each sample.
 
-1. **DADA2 filtering.** Keep sequences marked as non-bimeras within the marker length interval. Compute each sample total and each sequence total independently on this table. Both totals must exceed their respective thresholds. An ASV must have positive counts in at least one retained sample.
-2. **BLAST screening.** A candidate must exceed the artefact cutoff for both coverage and identity. The species flag requires at least one such candidate to exceed both stricter thresholds.
-3. **BLAST-only assignment.** Rank passing candidates by descending coverage, descending identity and ascending E-value. For ties, report the deepest lineage entry shared by the tied IDs. An artefact-passing query with no species-level candidate keeps its diagnostic scores but fails the species threshold for a final BLAST-only call.
-4. **Tree assignment.** For COX1 tree runs, artefact-passing queries undergo alignment and placement. The final label is the deepest shared lineage among descendant leaves of the retained placement edges. The BLAST species flag and monophyly check are diagnostic here. Neither is an extra gate on the placement call.
-5. **Per-sample reporting.** Divide an ASV's retained count by the sample's total retained count. Apply the abundance filter to the unrounded fraction. Rank surviving ASVs by read count and preserve bimera-file order for equal counts. The highest-count ASV can be unassigned even if another ASV receives a label.
+**1. Which sequences enter the search?** For DADA2 input, VecTreeID first excludes flagged bimeras and sequences outside the marker's length range. In the remaining table it totals each row (sample) and each column (ASV) independently. Both totals must exceed their respective thresholds. An ASV must also occur in at least one retained sample.
+
+**2. How well does each reference match?** BLAST compares the input sequence, called the query, with reference sequences. *Coverage* asks how much of the query aligns. *Identity* asks how much of the aligned sequence agrees. A match must exceed the initial artefact cutoff on both measures. If at least one match also exceeds both stricter thresholds, VecTreeID sets `PassedSpeciesAssignmentThreshold` to true.
+
+**3. Which name does the evidence support?** The answer depends on the method. A lineage lists the groups a reference belongs to, from broad groups to more specific ones.
+
+* **BLAST only.** VecTreeID ranks matches that pass the stricter thresholds by highest coverage, then highest identity, then lowest E-value. If several matches tie, it reports the most specific name their lineages share. A query that passes only the initial screen keeps its match scores but receives no final label.
+* **COX1 with tree placement.** Queries that pass the initial screen proceed to alignment and [placement on the tree](Phylogenetic-placement.md). VecTreeID collects the reference tips descending from each retained branch and reports the most specific name they all share. The BLAST species flag and the check for a single evolutionary group (monophyly) provide extra context. Neither is required for a placement to receive a label.
+
+**4. Which ASVs appear in each sample's results?** VecTreeID divides each ASV's retained count by the sample's total retained count. It applies the abundance cutoff before rounding, then ranks the remaining ASVs by read count. Ties follow the order in the bimera file. The leading ASV can lack a name even if a less abundant ASV has one.
+
+See [the mosquito case study](Mosquitoes.md) for a perfect sequence match that still left several species plausible.
 
 ### Defaults inherited from the original script
 
 | Option | Default and interpretation |
 | --- | --- |
 | `--min_length`, `--max_length` | DADA2 only. COX1 includes 400–499 bases and ITS2 includes 100–499. The upper bound is exclusive. |
-| `--min_asv_readcount`, `--min_sample_readcount` | Each total must exceed 100. Exactly 100 fails. |
+| `--min_asv_readcount`, `--min_sample_readcount` | The DADA2 column total and row total must each exceed 100. Exactly 100 fails. |
 | `--artefact_cutoff` | Both match fractions must exceed 0.80. |
 | `--min_coverage`, `--min_identity` | Coverage must exceed 0.95 and identity must exceed 0.97 for the species flag. |
 | `--max_target_seq` | BLAST target limit of 150. |
-| `--lwr_cutoff` | EPA-ng cumulative likelihood weight setting of 0.99. It controls which placements are retained. It does not give the probability of a species identification. |
+| `--lwr_cutoff` | EPA-ng uses a cumulative likelihood weight of 0.99 to select placements. This setting cannot tell you the probability that a species name is correct. |
 | `--min_abundance_assignment` | Retained read fraction must exceed 0.10. The historical `percent_reads` column stores a fraction from 0 to 1. |
-| `--max_haplotypes_per_sample` | Report one ASV by default. The detailed batch table contains one row per reported ASV. |
+| `--max_haplotypes_per_sample` | Report at most one ASV per sample by default. The batch table has one row per reported ASV in each sample. |
 
 ### Sample outcomes
 
 [Follow a sample through its result files](Reading-results.md) or compare your demo with [the expected table](../examples/ITS2/expected.samples.tsv).
 
-The **sample table** has one row per input ID. Read `reported_asvs` and `assigned_asvs` for the totals. The fields `top_asv`, `top_status`, `taxon_id`, `taxon_name` and `taxon_rank` describe the most abundant reported ASV. In a partially assigned sample, the top ASV may have no label. The HTML report counts a sample as labeled if at least one reported ASV has a label.
+The **sample table** keeps one row per input ID. To interpret a row, read three sets of columns together.
+
+* **Outcome.** `status` summarizes the sample. The table below explains each code.
+* **Counts.** `reported_asvs` counts sequences shown for the sample. `assigned_asvs` counts how many received a label. The HTML summary counts a sample as assigned if at least one sequence received a label.
+* **Leading sequence.** `top_asv`, `top_status`, `taxon_id`, `taxon_name` and `taxon_rank` describe the most abundant reported ASV. In a `partial` sample, its name can be blank even when a second ASV received a label.
 
 | Status | Meaning |
 | --- | --- |
-| `assigned` | Every reported ASV received a lineage, potentially above species. |
-| `partial` | Some reported ASVs received labels. |
-| `unassigned` | Several reported ASVs failed for different reasons. Inspect the batch table. |
+| `assigned` | Every reported ASV received a label. Check the rank to see how specific each label is. |
+| `partial` | At least one reported ASV received a label and at least one did not. |
+| `unassigned` | No reported ASV received a label and the reasons differ among ASVs. Inspect the batch table. |
 | `no_reads` | The sample had no reads in the input. |
-| `no_eligible_asvs` | None of its positive counts passed the length and bimera checks. |
-| `sample_read_filter` | The sample total was at or below its threshold. |
-| `asv_read_filter` | None of the remaining ASVs passed the sequence total threshold. |
+| `no_eligible_asvs` | The sample had reads, but every sequence with reads failed a length or bimera check. |
+| `sample_read_filter` | The total number of eligible reads in the sample was at or below the sample cutoff. |
+| `asv_read_filter` | No remaining ASV had enough reads across the batch to exceed the ASV cutoff. |
 | `abundance_filter` | No retained ASV exceeded the minimum fraction. |
 | `no_hit` | The search returned no match for the reported ASV. |
 | `artefact_filter` | Matches were present but none passed the initial screen. |
@@ -80,17 +95,26 @@ The **sample table** has one row per input ID. Read `reported_asvs` and `assigne
 | `missing_lineage` | A required reference ID was missing from the dictionary. |
 | `no_shared_lineage` | The available lineages had no shared entry. |
 
-For per-query evidence, use `.asv_assignment.results.tsv`. Match scores appear in `.blast.results.tsv`. Tree runs also produce `.tree.results.tsv` and `.epa-ng.results.tsv`. Use `.seqtab.summary.tsv` to connect retained samples and ASVs. The run summary is `.asv.summary.txt`.
+### Where to check a result
+
+| Question | File suffix |
+| --- | --- |
+| Which stages excluded samples or ASVs? | `.asv.summary.txt` |
+| Which ASVs did each sample retain before the reporting limit? | `.seqtab.summary.tsv` |
+| Which ASVs appeared in each sample's results? | `.batch_assignment.results.tsv` |
+| What evidence supports each sequence's label? | `.asv_assignment.results.tsv` |
+| How well did individual references match? | `.blast.results.tsv` |
+| Which branches and names did the tree support? | `.epa-ng.results.tsv` and `.tree.results.tsv` for tree runs |
 
 ## Existing workflows
 
-The original filename remains an entry point. Keep the full folder together when updating. **Copying just the wrapper is insufficient.** It imports the adjacent `vectreeid/` package. The legacy `newick.py` in the upstream repository is unnecessary for this extension.
+You can still run `taxon_assignment.master.py`. Keep the full folder together when updating because that script imports the adjacent `vectreeid/` package. The extension no longer needs the upstream `newick.py` file.
 
 ```sh
 python taxon_assignment.master.py --amplicon ITS2 --bundled --name batch01 --dada2_directory data/ITS2 --working_directory results/batch01
 ```
 
-Named input options retain the previous default output directory of the current working directory and the default batch name `Country_Batch0`. The short positional form takes its batch name from the file or directory and writes to `results/<name>/`. Use `--out` or `--working_directory` to choose a different location.
+With named input options, the default batch name is `Country_Batch0` and results go to the current working directory. The short positional form takes its batch name from the file or directory and writes to `results/<name>/`. Use `--out` or `--working_directory` to choose a different location.
 
 ### Custom references
 
@@ -109,7 +133,7 @@ With explicit resources, omitting a stage flag requests its saved output. Use th
 
 Read TSV fields by name. Column order can differ from the original. `BLAST_TopHit` now contains a sorted list of taxon IDs. The batch output retains `TaxonomyAssignment` for older code. Use the separate status and taxon fields for new analyses. For compatibility, a legacy failed-artefact label can represent a query with no hits. The new `status` distinguishes those outcomes.
 
-The program writes results to a staging directory before publishing them. On a failed rerun previous successful files can remain. Always check the exit status and use the latest successful `.run.json` for the list of outputs. Older files from another mode can still exist in a reused folder. Avoid concurrent jobs with the same output folder and batch name.
+The program writes results to a staging directory before moving them into the output folder. After a failed rerun, earlier results may still be there. A reused folder can also contain files from another mode. Check the exit status and consult the latest successful `.run.json` for the list of outputs. Avoid concurrent jobs with the same output folder and batch name.
 
 ### Repeated runs
 

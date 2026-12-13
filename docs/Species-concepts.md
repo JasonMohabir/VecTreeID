@@ -1,57 +1,76 @@
 # Species concepts
 
-**What would persuade you that two mosquitoes belong to different species?** A difference in appearance, a barrier to gene flow and a split in a genealogy each tell us something different. They need not appear at the same point in a population's history.
+**If two mosquitoes share a DNA barcode, must they belong to the same species?** No. The barcode may miss the differences between them. Even when we can read the entire gene, its history can differ from the history of the populations that carry it.
 
 ## Can this fragment tell the species apart?
 
-Suppose two species differ at several sites in one gene. A short amplicon might fall entirely between those sites. Both species would then match the sequenced bases perfectly. This is a question about **which differences we observed**, even if the species boundaries themselves are clear.
+A **barcode** is a short stretch of DNA used for identification. Compare species A and B across the whole diagram. Now cover both ends. Can you tell them apart using only the green columns?
 
 ![The sample covers eight identical positions. Two differences between the reference sequences fall outside the fragment.](fragment.png)
 
-*Invented sequences. [Watch the comparison](Mosquitoes.md#what-a-short-fragment-can-miss) and see how it relates to the published mosquito result.*
+*Invented sequences. [Watch the comparison](Mosquitoes.md#what-a-short-fragment-can-miss).*
 
-In [Figure 6A](study-figure-6.jpg), the best match was *Culex quinquefasciatus* at 100% identity. The tree still supported several placements within the *Culex pipiens* complex. A more complete account also has to consider the history of that locus. Even an entire gene can have a genealogy that differs from the history of the species.
+Both differences fall outside the sample. A and B could be distinct species even though every base in the barcode matches both.
+
+In the [published mosquito example](Mosquitoes.md#read-figure-6a-from-right-to-left), the best match was *Culex quinquefasciatus* at 100% identity. Several branches of the *Culex pipiens* complex remained plausible. [Figure 6A](study-figure-6.jpg) leaves open why the species remained uncertain.
 
 ## Three ways to ask the question
 
-| Perspective | Evidence to look for | Where interpretation gets difficult |
-| --- | --- | --- |
-| Biological species concept | Reproductive isolation between populations | Populations may be geographically separated, and some lineages exchange genes after they diverge. |
-| Phylogenetic species concepts | A group that can be consistently diagnosed or, in some formulations, an exclusive branch of a genealogy | A young species may still share ancestral variants with its relatives. A geographically structured population may also form a distinctive cluster. |
-| General lineage concept | Evidence that populations are evolving separately through time | Different traits and loci can reveal that separation at different times. |
+How do scientists decide where one species ends and another begins?
 
-[De Queiroz (2007)](https://doi.org/10.1080/10635150701701083) explains why diagnosability, monophyly and reproductive isolation can be useful evidence even when they disagree.
+| Perspective | Question | Why the answer can be hard to interpret |
+| --- | --- | --- |
+| Biological species concept | Are the populations reproductively isolated? | Geographic separation may keep individuals from meeting. Some populations continue to exchange genes after they diverge. |
+| Phylogenetic species concepts | Can we consistently distinguish the group by shared traits? In some definitions, does it form an exclusive branch of a tree? | Young species may still share ancestral variants. Conversely, populations of one species from different places can form distinct clusters. |
+| General lineage concept | Are the populations evolving separately over time? | Different traits and genes can show evidence of separation at different times. |
+
+[De Queiroz (2007)](https://doi.org/10.1080/10635150701701083) explains why consistent differences, exclusive ancestry and reproductive isolation can all be useful evidence even when they disagree.
 
 ## Why take a phylogenetic approach here?
 
-A museum specimen or a short sequence cannot tell us directly which populations interbreed. A reference tree lets us ask a narrower question that another researcher can check. **Which named lineages are consistent with this sequence?** We can inspect the reference tips, compare alternative placements and report the name they share.
+A short sequence from a museum specimen tells us little about which populations interbreed. A reference tree lets us ask a question another scientist can check. **Which named lineages fit this sequence?** We can inspect the references, compare [alternative placements](Phylogenetic-placement.md#read-the-tree) and report the most specific name they share.
 
-That is a reason to use phylogenetic evidence for identification. Species delimitation asks a larger question about where independently evolving lineages begin and end. VecTreeID uses existing names. It does not establish new species boundaries or test reproductive isolation.
+That task is **identification**. VecTreeID works with names already in the reference collection. **Species delimitation** asks where to draw the boundaries between species in the first place. A placement alone cannot establish those boundaries or test reproductive isolation.
 
 ## One species history, several gene histories
+
+The **species tree** traces the history of populations. A **gene tree** traces copies of one gene through those populations. In the animation, read from the present at the bottom toward the past at the top. Which pair joins first in each tree?
 
 ![A and B are sister species. Their two gene copies enter the older population separately. The copy from A joins C first, giving a different gene tree.](lineages.gif)
 
 [Still image](lineages.png) · *Hypothetical example of incomplete lineage sorting.*
 
-Read upward, back in time. The shaded branches follow populations. The colored lines follow single copies of a gene. A dot marks a **coalescence**, the shared ancestral copy of two gene lineages.
+1. **Follow the shaded populations.** A and B enter a shared ancestral population before either joins C. The species tree groups **A with B**.
+2. **Follow the colored lines.** A dot marks a **coalescence**, the point where two gene copies trace back to the same ancestral copy. The copies from A and B pass through their shared ancestral population without meeting.
+3. **Find the first dot.** All three copies have entered the older population. Here the copies from A and C meet first. The gene tree groups **A with C**.
 
-A and B share a more recent population ancestor than either shares with C. Their copies have only a short time together before they enter the older population. If those copies remain distinct, any pair of the three lineages can meet first. In this example A and C do. **The gene tree differs from the species tree even without hybridization.**
+This is **incomplete lineage sorting**. The two trees can disagree even without hybridization.
 
-For one sampled copy per species in a simple three-species coalescent model with no migration and a randomly mating ancestral population, let $t$ be the length of that short internal branch in coalescent units. The probability that A and B fail to coalesce on it is $e^{-t}$. Two of the three possible first pairs in the older population give a discordant tree.
+### How often would the trees disagree?
+
+Consider a simple model with one sampled gene copy per species, no migration and random mating in the ancestral populations. A disagreement requires two events.
+
+- **The copies from A and B stay separate** during their time alone in the A–B ancestral population. Call the length of this interval $t$, measured in coalescent units. In this model, the probability of staying separate is $e^{-t}$.
+- **A different pair meets first** once all three copies are together. Each pair is equally likely. A with B agrees with the species tree. A with C and B with C disagree. That gives a conditional probability of $2/3$.
+
+Multiplying these two probabilities gives the chance of a **discordant** gene tree, one that groups a different pair.
 
 $$
-P(\text{discordant gene tree}) = \frac{2}{3} e^{-t}
+P(\text{discordant gene tree}) = e^{-t} \times \frac{2}{3}
 $$
 
-As $t$ approaches zero, the three possible trees become equally likely. This is a model prediction, separate from the placement weights for an individual sequence. [Degnan and Rosenberg (2009)](https://pubmed.ncbi.nlm.nih.gov/19307040/) review the distinction.
+When the interval is very short, all three pairs are nearly equally likely and about two thirds of gene trees disagree with the species tree. A longer interval gives A and B more time to meet first, so disagreement becomes less likely.
+
+This probability describes how often different gene histories arise under the model. [Placement weights](Phylogenetic-placement.md#what-does-a-likelihood-weight-mean) compare branches for one observed sequence. [Degnan and Rosenberg (2009)](https://pubmed.ncbi.nlm.nih.gov/19307040/) review why gene trees and species trees can differ.
 
 ## A different route to the same pattern
 
-**Introgression** occurs when hybridization and subsequent reproduction move genetic material across population boundaries. In the *Culex pipiens* complex, [Dumas et al. (2013)](https://pubmed.ncbi.nlm.nih.gov/24006922/) found evidence consistent with mitochondrial transfer among members. COX1 is mitochondrial. Its genealogy can therefore track a different history from much of the nuclear genome.
+Genes can also move across population boundaries through hybridization and subsequent reproduction. This process is called **introgression**.
 
-In a separate African *Anopheles* study, [Fontaine et al. (2015)](https://pubmed.ncbi.nlm.nih.gov/25431491/) showed extensive introgression across autosomes, with a different history on much of the X chromosome. Neither study diagnoses the cause of ambiguity in any particular VecTreeID specimen.
+In the *Culex pipiens* complex, [Dumas et al. (2013)](https://pubmed.ncbi.nlm.nih.gov/24006922/) found evidence consistent with mitochondrial transfer among members. COX1 is mitochondrial, so it can record a different history from much of the nuclear genome.
 
-**A useful test of a claim.** If two mosquitoes share a barcode, could shared ancestry, gene flow, limited sequence variation or incomplete reference sampling explain it? Keep those possibilities open until independent evidence distinguishes them.
+In African *Anopheles*, [Fontaine et al. (2015)](https://pubmed.ncbi.nlm.nih.gov/25431491/) found extensive introgression on the autosomes (the non-sex chromosomes). Much of the X chromosome had a different history.
+
+**Return to the mosquito.** A shared barcode could reflect shared ancestry, gene flow or too few differences in the observed region. A missing reference could also limit identification. Neither study establishes which explanation applies to the mosquito in Figure 6A. The evidence supports the *Culex pipiens* complex and leaves the species open.
 
 [Return to the Culex case](Mosquitoes.md) · [Read a placement](Phylogenetic-placement.md)

@@ -1,6 +1,16 @@
 # Field results
 
-**What can one mosquito tell us?** In Guyana, a mosquito assigned to the *Culex pipiens* complex [carried both human and passionflower DNA](Plant-DNA.md). Each part of that observation comes from a different comparison.
+**What can one mosquito tell us?** The researchers used the mosquito’s own DNA to identify [specimen `mosquito-160` from Guyana](Plant-DNA.md) as a member of the *Culex pipiens* complex. Human and passionflower DNA in the same specimen offered clues about what it may have fed on.
+
+Across the study, the number of mosquitoes examined varied with the question.
+
+| Question | Mosquitoes examined | Mosquitoes with that result |
+| --- | ---: | ---: |
+| Could the researchers assign a taxonomic name at any level? | 1,986 | **1,966 (99.0%)** |
+| Did they detect vertebrate DNA? | 897 | **337 (37.6%)** |
+| Did they detect plant DNA? | 549 | **72 (13.1%)** |
+
+The rows overlap. A specimen like `mosquito-160` can contribute to all three.
 
 [Open the full-resolution figure](field-results.png) · [Map and mosquito tree](Biogeography.md) · [Three field phylogenies](Phylogenetic-placement.md#three-barcodes-from-the-field) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](Study-notes.md#which-counts-are-used-here)
 
@@ -10,21 +20,21 @@
 
 ## Read the four panels
 
-**A · Mosquito identity.** The authors assigned 99% of specimens to a taxonomic group. That includes assignments above species level. A COX1 fragment matched *Culex quinquefasciatus* perfectly. [The fragment left several branches plausible](Mosquitoes.md#what-the-culex-result-means), so the authors reported the *Culex pipiens* complex. The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
+**A · Mosquito identity.** The 99% includes mosquitoes identified only to a broader group. For example, one COX1 fragment matched *Culex quinquefasciatus* perfectly. [Several branches of the tree still fit](Mosquitoes.md#what-the-culex-result-means), so the authors reported the *Culex pipiens* complex, a group of closely related species. The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
 
-**B · Vertebrate DNA.** Follow one column down the [cytb and 16S table](Cytb-and-16S.md). In the *Culex pipiens* complex the authors reported 138 human detections by cytb and 100 by 16S. A specimen can contribute to both counts. Human DNA was the most frequent vertebrate signal.
+**B · Vertebrate DNA.** Human DNA was the most frequent vertebrate finding. In the *Culex pipiens* complex, the authors reported 138 human detections with cytb and 100 with 16S. [These two DNA markers](Cytb-and-16S.md) can pick up the same host in the same mosquito.
 
-**C · Wild mammals.** The paper also names capybara, agouti and two deer among signals from other mosquito taxa. The [animal guide](Blood-meals.md) explains why the southern pudu label requires particular caution.
+**C · Wild mammals.** Among other mosquito groups, the paper reports DNA matches to capybara, agouti and two deer species. The [animal guide](Blood-meals.md) explains why one of the deer names, the southern pudu, is surprising in this region.
 
-**D · Plant DNA.** Urticaceae was the most frequent plant family. A 99% match left several passionflower species plausible. [Explore the plant records](Plant-DNA.md) and see why rbcL can identify a genus even when it cannot resolve a species.
+**D · Plant DNA.** Urticaceae, the nettle family, was the most frequent plant family. In one [passionflower example](Plant-DNA.md), three references tied at 99% identity. All three pointed to the same genus, *Passiflora*. The species remained uncertain.
 
 ## Where did the samples come from?
 
 ![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](sampling-phylogeny.png)
 
-The tree shows how ten selected COX1 references branch. The numbers beside them count exact matches to species names in Table S1. [Check the reference IDs and read the counts](Biogeography.md#how-to-read-the-mosquito-tree).
+The branches show relationships among ten selected COX1 reference sequences. [The numbers beside each name](Biogeography.md#how-to-read-the-mosquito-tree) count sample IDs with that exact label in the supplementary workbook, Table S1.
 
-Guyana contributed **90.2% of the sample IDs** in Table S1. The workbook records *Anopheles darlingi* in all three countries. [Explore the biogeography of the samples](Biogeography.md) to compare the collections and see why the workbook’s 1,988 IDs and the article’s 1,986 mosquitoes are counted separately.
+Guyana contributed **90.2% of the sample IDs**. *Anopheles darlingi* appears in all three countries. [Compare the collections](Biogeography.md) and see why we count the workbook’s 1,988 IDs separately from the article’s 1,986 mosquitoes.
 
 ## Two other field observations
 
@@ -39,6 +49,6 @@ Guyana contributed **90.2% of the sample IDs** in Table S1. The workbook records
 
 ## What the software covers
 
-These findings come from the multigene study. The [downloadable extension](Getting-started.md) bundles COX1 and ITS2 for mosquito identification. The included eight-sample demo uses fictional counts and cannot reproduce the field survey.
+The [downloadable extension](Getting-started.md) supports mosquito identification with COX1 and ITS2. The authors used additional markers for the vertebrate and plant findings described here. The eight-sample demo uses fictional counts to illustrate the software.
 
 [Wiki overview](Home.md) · [Study notes and citation](Study-notes.md)

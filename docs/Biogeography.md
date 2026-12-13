@@ -1,18 +1,19 @@
 # Biogeography of the field samples
 
-**Where did the mosquitoes come from?** The survey covered Colombia, Venezuela and Guyana. Guyana contributed **90.2%** of the sample IDs in the supplementary table. That uneven sampling gives Guyana the greatest weight when we combine the three collections.
+**Where did the mosquitoes come from?** The survey covered Colombia, Venezuela and Guyana. In the study’s supplementary workbook, Table S1, **1,793 of 1,988 sample IDs (90.2%)** came from Guyana. That means the combined totals mostly reflect the collection from Guyana.
 
 ![Map and COX1 reference tree. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793. The table below the map compares the counts for ten selected mosquito labels.](sampling-phylogeny.png)
 
 [Open the map and tree](sampling-phylogeny.png) · [Map alone](sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
 
-The inset locates the three countries within South America. Table S1 gives no coordinates, so the shading cannot tell us which parts of each country the team sampled.
+The inset locates the three countries within South America. The shaded areas mark countries that contributed samples. Table S1 gives no coordinates, so we cannot tell which parts of each country the team sampled.
 
 ## How to read the mosquito tree
 
-Start with *Anopheles triannulatus* and *Anopheles marajoara*. Their branches meet at the same fork in this reduced COX1 tree. Their records come from different collections. Table S1 has four *An. triannulatus* IDs from Guyana and eight *An. marajoara* IDs from Venezuela.
+1. **Follow the branches.** Find *Anopheles triannulatus* and *Anopheles marajoara*. Their branches meet at the same fork in this simplified tree. The tree shows how the selected COX1 reference sequences are related.
+2. **Read across each row.** The three country columns count sample IDs with that exact species name in Table S1. Four IDs from Guyana carry the name *An. triannulatus*. Eight from Venezuela carry the name *An. marajoara*.
 
-**The branches show relationships among reference sequences.** The three columns count exact species labels in the workbook. The tree cannot establish migration routes or the ancestry of individual field mosquitoes.
+The two names sit together on the tree even though the records come from different countries. This reference tree cannot establish migration routes or the ancestry of individual field mosquitoes.
 
 <details>
 <summary>View all ten reference IDs and country counts</summary>
@@ -40,7 +41,10 @@ The ten names form a subset of the workbook. Higher-level labels such as the *Cu
 
 *Anopheles darlingi* appears in **all three collections**. In Colombia it accounts for nearly every sample ID. In Guyana it accounts for about one in forty.
 
-The map gives each country’s share of the entire workbook. In the table below, each percentage is a share of **that country’s sample IDs**.
+Why does Guyana have **90.2%** on the map and **2.5%** in the *An. darlingi* column below? Each percentage answers a different question.
+
+- **Map.** Of all 1,988 sample IDs, how many came from Guyana? 1,793 (90.2%).
+- **Table.** Of Guyana’s 1,793 sample IDs, how many carried the name *An. darlingi*? 44 (2.5%).
 
 | Country | Sample IDs | *Anopheles darlingi* | *Culex pipiens* complex |
 | --- | ---: | ---: | ---: |
@@ -48,7 +52,7 @@ The map gives each country’s share of the entire workbook. In the table below,
 | Venezuela | 75 | 50 (66.7%) | 0 (0%) |
 | Guyana | 1,793 | 44 (2.5%) | 1,519 (84.7%) |
 
-All 1,519 records labeled [*Culex pipiens* complex](Mosquitoes.md) came from Guyana. Together they account for 76.4% of all IDs in Table S1. The two zeros mean that no sample in either collection received that exact label. The complex may still occur in both countries.
+All 1,519 records labeled [*Culex pipiens* complex](Mosquitoes.md) came from Guyana. That is **84.7% of the Guyana collection** and **76.4% of the full workbook**. A zero in the last column means no sample in that collection received that exact label. The complex may still occur in Colombia and Venezuela.
 
 ## What can the map tell us about a species’ range?
 
@@ -58,7 +62,7 @@ Traps in different habitats or seasons can turn up different mosquitoes, even a 
 
 ## A closer look at one record
 
-In Guyana, `mosquito-160` carried the *Culex pipiens* complex label. Both blood-meal markers detected human DNA, and the [plant marker](Plant-DNA.md) detected *Passiflora*, the passionflower genus. Those three signals connect a mosquito, a vertebrate and a plant in a single specimen. The precise feeding location remains unknown.
+Table S1 lists `mosquito-160` from Guyana as a member of the *Culex pipiens* complex. [Both blood-meal markers](Cytb-and-16S.md) detected human DNA, and the [plant marker](Plant-DNA.md) detected *Passiflora*, the passionflower genus. The record gives the country of collection. Exactly where the mosquito fed remains unknown.
 
 ## Counting mosquitoes and sample IDs
 

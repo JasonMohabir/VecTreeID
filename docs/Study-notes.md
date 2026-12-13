@@ -1,25 +1,31 @@
 # Study notes and citation
 
-The VecTreeID study, the public software and the eight-sample demonstration answer different questions. This guide keeps the three sources separate.
+**Which number should I cite?** For the field survey, use the counts in the article. For the country map, use the sample IDs in the supplementary workbook. For a software check, compare your results with the eight fictional demo samples.
 
 ## Which counts are used here?
 
 The field counts in this guide follow the text of [Lima-Cordón et al. (2025), §§2.10 and 3.5](https://doi.org/10.1111/1755-0998.14088). The study covered Colombia, Guyana and Venezuela. The [sampling map](Biogeography.md) uses Table S1 for its country totals.
 
-| Reported result | Denominator | Interpretation |
+| Reported result | Who was counted? | What did the researchers find? |
 | --- | --- | --- |
-| 1,966 / 1,986 (99.0%) | Field mosquitoes | A taxonomic label at some level. This measures assignment yield. |
-| 1,533 / 1,966 (78.0%) | Mosquitoes with a label | Assigned to the *Culex pipiens* complex. |
-| 337 / 897 (37.6%) | Mosquitoes examined for vertebrate meals | A blood-meal signal. |
-| 72 / 549 (13.1%) | Mosquitoes examined for plant meals | A plant signal. |
+| 1,966 / 1,986 (99.0%) | All field mosquitoes | 1,966 received a name at some level. |
+| 1,533 / 1,966 (78.0%) | Only the mosquitoes with a name | The researchers assigned 1,533 to the *Culex pipiens* complex. |
+| 337 / 897 (37.6%) | Mosquitoes examined for vertebrate meals | 337 had detectable vertebrate DNA. |
+| 72 / 549 (13.1%) | Mosquitoes examined for plant meals | 72 had detectable plant DNA. |
 
-**How many species calls were correct?** The 99% figure cannot answer that. Some labels resolve only to a group or higher rank. An accuracy study would require independent identities and a stated rule for scoring partial resolution.
+**Does 99% mean the species was right 99% of the time?** No. It measures how often the researchers could assign any name, including a group of species. To measure species accuracy, we would need independent identifications and a rule for how to score broader names.
 
 ### A note on the supplementary data
 
-The article text and Figure 5 caption give 1,986 specimens. The inset in Figure 5A shows 1,987. The published [Table S1 workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx) contains 1,988 rows after the two header rows on `S1_table`. Counting exact strings in its third column gives 1,519 *Culex pipiens* complex entries and 211 *Anopheles darlingi* entries. The results text gives 1,533 and 210.
+The three totals below come from different parts of the publication. They differ even before we group the mosquitoes by name.
 
-Rows and field specimens may represent different units. The workbook alone does not explain the difference or reconstruct the published categories. The selected groups in Figure 5A also do not exhaust the assigned specimens. Use the paper's counts when citing the paper and describe any independent regrouping explicitly.
+| Source | Total | What the number describes |
+| --- | ---: | --- |
+| Article text and Figure 5 caption | 1,986 | Field specimens reported in the [results](Field-results.md) |
+| [Figure 5A](study-figure-5.jpg) | 1,987 | Total printed in the inset |
+| [Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx) | 1,988 | Distinct sample IDs in the worksheet `S1_table` after the two header rows |
+
+The article reports 1,533 *Culex pipiens* complex and 210 *Anopheles darlingi* assignments. Counting exact matches to those names in column C of the workbook gives 1,519 and 211. The sources leave these differences unexplained. The [map notes](Biogeography.md#counting-mosquitoes-and-sample-ids) show how to repeat the workbook count.
 
 The [marker table](Cytb-and-16S.md) uses detections stated in §3.5. The marker bars in [Figure 5C](study-figure-5.jpg) overlap across assays. Its rbcL subgroup labels total 70, while the caption and text report 72 plant-positive mosquitoes. [Plant count notes](Plant-DNA.md#reading-the-plant-counts) explain how these sources differ.
 
@@ -33,6 +39,7 @@ For the animal plates, §3.5 supplies the common names and Figure 5C supplies th
 | [Original public repository](https://github.com/broadinstitute/VecTreeID/tree/b95c0bb698cd8af3980c3e9c9b62ada182c49173) | The starting implementation for this extension, written by Jason Travis Mohabir and Aina Zurita Martinez. |
 | Extension 0.2.2 | Bundled COX1 placement and ITS2 similarity assignment, one marker per run. The paper's vertebrate and plant analyses are discussed here as published findings. |
 | [Included demo](../examples/ITS2/README.md) | Invented counts with sequences drawn from the reference set. It checks software behavior. |
+| [Read-length explorer](Amplicon-information.md#try-the-comparison) | Four invented labels on a 400-base fragment. The bits measure information under the stated assumptions. |
 
 The paper's Table 2 and the [current command defaults](guide.md#defaults-inherited-from-the-original-script) differ. For example, the paper describes up to two ITS2 haplotypes, while this extension reports one by default. The length conventions also differ. Running the demo cannot reproduce the original field study.
 
@@ -51,3 +58,4 @@ Cite both the study and the extension version you used. Raquel Lima-Cordón, Jas
 - The [sampling map and mosquito tree](Biogeography.md#how-to-read-the-mosquito-tree) combine Natural Earth boundaries, a reduced view of the bundled COX1 reference tree and counts from Table S1. Those counts describe the collection.
 - The [short-fragment illustration](Mosquitoes.md#what-a-short-fragment-can-miss), [placement animation](Phylogenetic-placement.md#read-the-tree) and [gene histories](Species-concepts.md#one-species-history-several-gene-histories) use invented examples. The fragment length and bases are illustrative. The animal and plant drawings are AI-generated.
 - The terminal and report animations show the [eight-sample demo](Examples.md). The demo uses fictional counts.
+- The [read-length animation](Amplicon-information.md#three-loci-with-the-same-length), [classification diagram](Information-limits.md#an-exact-limit-from-indistinguishable-labels) and [two-district comparison](Genomic-equity.md#when-the-average-hides-a-missing-district) illustrate mathematical examples. The field study did not measure these outcomes.
