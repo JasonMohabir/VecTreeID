@@ -1,0 +1,32 @@
+name: Tests
+
+on:
+  push:
+    branches: [main, fix/cli-and-results]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python 3.12 on Linux
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: mamba-org/setup-micromamba@f457c30a868e4760d3a6fcea5f25dc655b8edf39 # v3.2.1
+        with:
+          environment-file: TaxonomyAssignmentPipeline.yml
+          cache-environment: true
+          generate-run-shell: true
+      - name: Check the installation
+        shell: micromamba-shell {0}
+        run: python -m vectreeid --demo --check
+      - name: Test commands, reports and documentation
+        shell: micromamba-shell {0}
+        run: python -m unittest discover -s tests -v
