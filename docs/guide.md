@@ -99,7 +99,7 @@ For an existing installation, supply a trusted `--taxonomy_dictionary_path` and 
 | Create a new alignment and placement | `--run_msa --reference_msa PATH --run_tree --reference_tree PATH` |
 | Place using an existing alignment | `--run_tree --reference_tree PATH` |
 
-With explicit resources, omitting a stage flag requests its saved output. Use the same inputs, names, references and settings. Saved matches use `<name>_<marker>.blastn`. The script checks query identifiers and compares sequence files when available. Placements use `<name>_<marker>.epa_result.jplace` with a fallback to the original `epa_result.jplace`. Older caches without a run record have limited provenance. Regenerate them whenever their origin is uncertain.
+With explicit resources, omitting a stage flag requests its saved output. Use the same inputs, names, references and settings. Saved matches use `<name>_<marker>.blastn`. Version 0.2.1 records separate checksums for the query IDs and sequences used at the search and placement stages. A change to counts alone can reuse saved results if the stage receives the same queries. For older run records without these checksums, the original input files must match. Placements use `<name>_<marker>.epa_result.jplace` with a fallback to the original `epa_result.jplace`. Older caches without a run record have limited provenance. Regenerate them whenever their origin is uncertain.
 
 ### Changes for downstream scripts
 
@@ -131,10 +131,24 @@ The run record includes package version, Python and pandas versions, settings, c
 
 An exit code of **0** means completion, including a valid empty run or successful check. **1** indicates a runtime or input error. **2** indicates invalid command-line arguments.
 
+## What changed
+
+This extension builds on [Broad Institute VecTreeID at b95c0bb](https://github.com/broadinstitute/VecTreeID/tree/b95c0bb698cd8af3980c3e9c9b62ada182c49173), originally developed by Jason Travis Mohabir and Aina Zurita Martinez in the Neafsey Laboratory.
+
+| Area | Original public script | This extension |
+| --- | --- | --- |
+| First run | Site-specific environment and a manual ETE3 parser replacement | Portable environment file, stock ETE3 and a one-command demo |
+| COX1 | Tree parsing could stop after EPA-ng because the taxonomy argument was missing | BLAST and placement share the loaded lineage dictionary |
+| ITS2 | A fixed string slice could misread reference IDs | Handles tuple-style, whitespace-truncated and compact headers |
+| Inputs | DADA2 tables, with possible loss of sample identifiers | DADA2 or FASTA, preserved IDs and validation of table dimensions and flags |
+| Empty runs | Empty data frames could interrupt processing | Valid empty results include headers and a reason for each affected sample |
+| Ranking | Rounding could turn unequal counts into a tie | Ranking uses counts and abundance filtering uses the unrounded fraction |
+| Review and reuse | Separate result files and a shared placement filename | Searchable report, sample audit, batch-specific placements and checksums |
+
 ## Verification
 
 Run `python -m unittest discover -s tests -v` in the activated environment. Tests cover input parsing, exclusions, exact ranking, ties, missing dictionary entries, cached-file integrity, failed reruns, the demo, and real invocations of BLAST, MAFFT and EPA-ng with fictional fixtures.
 
-The demo timing used Python 3.12.16, pandas 2.3.3 and BLAST 2.17.0+ on one Apple silicon Mac. Wall time included starting Python, running the search and writing reports. The uncached run took 3.975 seconds. Creating the cache took 3.985 seconds for the complete first run. Three subsequent wall times were 0.888, 0.880 and 0.881 seconds. All five TSV files matched byte for byte across the five runs. These measurements describe the small included ITS2 demo. Runtime on larger datasets and COX1 placement workloads will differ.
+The version 0.2.0 demo timing used Python 3.12.16, pandas 2.3.3 and BLAST 2.17.0+ on one Apple silicon Mac. Wall time included starting Python, running the search and writing reports. The uncached run took 3.975 seconds. Creating the cache took 3.985 seconds for the complete first run. Three subsequent wall times were 0.888, 0.880 and 0.881 seconds. All five TSV files matched byte for byte across the five runs. These measurements describe the small included ITS2 demo. Runtime on larger datasets and COX1 placement workloads will differ.
 
 Catalog self-checks verify that known entries can be read and assigned. Independent labeled samples are needed to measure accuracy and assess the effect of missing or ambiguous references.
