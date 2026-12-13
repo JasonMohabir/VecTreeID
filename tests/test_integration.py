@@ -77,6 +77,7 @@ class PipelineTests(unittest.TestCase):
         refs = checkout / "reference_databases"
         refs.mkdir(parents=True)
         shutil.copyfile(SCRIPT, checkout / SCRIPT.name)
+        shutil.copytree(SCRIPT.parent / "vectreeid", checkout / "vectreeid")
         with zipfile.ZipFile(refs / "taxonomy.zip", "w") as archive:
             archive.writestr("taxonomy/ncbi_taxon_lineage.diptera.dict.pkl", pickle.dumps(self.tax))
         (refs / "ITS2.reference.fasta").write_text(f">Ref|('0', 'Item 0', 'species', 1)\n{self.records[0]}\n")

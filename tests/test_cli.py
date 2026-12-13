@@ -175,3 +175,38 @@ class CliTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.cli("--blast_only")
         self.assertIn("--run_blast", self.err.getvalue())
+
+    def test_incomplete_search_output_is_an_error(self):
+        self.blast.write_text(f"# Query: {QUERY}\n" + HIT)
+        with self.assertRaises(SystemExit):
+            self.cli("--blast_only")
+        self.assertIn("Incomplete BLAST", self.err.getvalue())
+
+    def test_failed_rerun_preserves_prior_results(self):
+        self.cli("--blast_only")
+        saved = (self.root / "demo_16S.run.json").read_bytes()
+        calls = self.rows()
+        self.blast.write_text("# 0 hits found\n")
+        with self.assertRaises(SystemExit):
+            self.cli("--blast_only")
+        self.assertIn("--run_blast", self.err.getvalue())
+        self.assertEqual((self.root / "demo_16S.run.json").read_bytes(), saved)
+        self.assertEqual(self.rows(), calls)
+
+    def test_cache_reuse_keeps_record(self):
+        for _ in range(3):
+            self.cli()
+            record = json.loads((self.root / "demo_16S.run.json").read_text())
+            self.assertEqual(set(record["reused_sha256"]), {"demo_16S.blastn", "epa_result.jplace"})
+
+    def test_separate_no_hit_status(self):
+        self.blast.write_text("# 0 hits found\n")
+        self.cli("--blast_only")
+        self.assertEqual(self.rows()[0]["status"], "no_hit")
+
+    def test_empty_results_keep_all_samples(self):
+        self.cli("--blast_only", "--min_sample_readcount", "999")
+        with (self.root / "demo_16S.samples.tsv").open() as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        self.assertEqual([r["sample_id"] for r in rows], ["0007", "NA"])
+        self.assertEqual([r["status"] for r in rows], ["sample_read_filter"] * 2)

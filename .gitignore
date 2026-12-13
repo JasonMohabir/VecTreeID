@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.vectreeid-cache/
+results/
+.DS_Store

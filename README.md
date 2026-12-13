@@ -1,78 +1,101 @@
-# VecTreeID
+# VecTreeID · Taxonomic assignment for DNA barcodes
 
-VecTreeID assigns taxonomic labels to DNA barcodes. It reads a DADA2 count table or a FASTA file and writes per-sequence and per-sample results. The included COX1 workflow combines BLAST with phylogenetic placement. ITS2 uses BLAST alone.
+**Extension developed by Jason T. Mohabir** · [Download ZIP](https://github.com/JasonMohabir/VecTreeID/archive/refs/heads/fix/cli-and-results.zip) · [User guide](docs/guide.md) · [Original study](https://doi.org/10.1111/1755-0998.14088)
 
-This is a development branch of [Broad Institute VecTreeID](https://github.com/broadinstitute/VecTreeID). The original pipeline was developed by Jason Travis Mohabir and Aina Zurita Martinez in the Neafsey Laboratory. See the [research paper](https://doi.org/10.1111/1755-0998.14088).
+Give VecTreeID a DADA2 folder or a FASTA file. It returns a taxonomic label for each supported assignment and accounts for **every input sample**, including those with zero reads or no usable match.
 
-## Install and check
+Two species can share a barcode. When equally supported matches have a genus in common, that genus can be the most specific defensible answer. VecTreeID reports the rank alongside the name and taxon ID so a genus call stays distinguishable from a species call.
 
-Use a fresh Conda environment. The commands below assume a Unix shell. If you downloaded the ZIP, open the extracted directory and start at the third line.
+[Install](#install) · [Try the demo](#try-the-demo) · [Run your data](#run-your-data) · [Interpret results](#interpret-results) · [What changed](#what-changed)
+
+## Install
+
+Use Conda or Mamba in a Unix shell. Clone this extension branch or extract the ZIP and open its top-level directory.
 
 ```sh
 git clone --branch fix/cli-and-results --single-branch https://github.com/JasonMohabir/VecTreeID.git
 cd VecTreeID
+```
+
+From that directory, create the environment once.
+
+```sh
 conda env create -f TaxonomyAssignmentPipeline.yml
 conda activate VecTreeID
+```
+
+The environment includes BLAST, MAFFT, EPA-ng and ETE3. The bundled workflow reads the reference archive directly. No lab server, manual indexing or edits to installed Python packages are required.
+
+## Try the demo
+
+```sh
+python -m vectreeid --demo
+```
+
+Open **`results/demo/demo_ITS2.report.html`** in a browser. Search by sample or taxon, filter by outcome, or download the sample table. The report works offline. Keep the other files beside it for the download links.
+
+![VecTreeID showing five labeled samples and three distinct reasons for exclusion](docs/report.png)
+
+**Expected result** · Five of eight samples receive a label. S05 has too few reads, S06 contains only an excluded sequence, and S07 has no reads. The [demo](examples/ITS2/README.md) uses fictional counts and known reference entries to check the installation. It cannot measure accuracy on independent samples.
+
+## Run your data
+
+Run these commands from the directory containing the `vectreeid/` package. Replace the example paths with yours.
+
+| Input | Command | Default assignment |
+| --- | --- | --- |
+| DADA2 folder containing `COX1_seqtab.tsv` | `python -m vectreeid data/COX1` | BLAST screening, then tree placement |
+| DADA2 folder containing `ITS2_seqtab.tsv` | `python -m vectreeid data/ITS2` | BLAST with shared-lineage resolution |
+| FASTA file | `python -m vectreeid queries.fa --amplicon ITS2` | One result per record, without measured read counts |
+
+A DADA2 folder also needs `ASVBimeras.txt`. The first column of the count table holds sample IDs. The remaining headers are sequences. The bimera table must include `sequence` and `bimera` columns. [See the exact file layout](docs/guide.md#input-contract).
+
+**Check before running** by adding `--check`. VecTreeID reads the inputs, reports how many samples and sequences pass the initial filters, and checks required resources without starting the analysis.
+
+```sh
+python -m vectreeid data/COX1 --check
+python -m vectreeid data/COX1 --name survey01 --out results/survey01 --threads 4
+```
+
+The short command infers the marker from a single recognized count table. If several are present, specify `--amplicon`. COX1 and ITS2 use the included references automatically. [Custom references and legacy commands](docs/guide.md#existing-workflows) remain available.
+
+## Interpret results
+
+The command prints the exact paths to the report and sample table. By default, a positional input writes to `results/<input-name>/`. Give each batch a distinct name or output folder.
+
+| Start with | What it answers |
+| --- | --- |
+| **`*.report.html`** | Which samples received labels, and why did others drop out? |
+| **`*.samples.tsv`** | What is the leading assignment for each original sample? Includes separate ID, name, rank, status and read columns. |
+| `*.batch_assignment.results.tsv` | Which sequence variants were reported for a sample, and what evidence supported each one? |
+| `*.asv_assignment.results.tsv` | Which matches passed the filters for each amplicon sequence variant (ASV)? |
+| `*.run.json` | Which settings, input checksums and output files belong to this completed run? |
+
+Read `status` and `taxon_rank` together. **Assigned** means a lineage was resolved at the displayed rank. **No hit** means the search completed without a match. A missing tool or invalid input produces a nonzero exit code. See the [decision rules and status definitions](docs/guide.md#how-a-label-is-chosen).
+
+## What changed
+
+This extension builds on [Broad Institute VecTreeID at b95c0bb](https://github.com/broadinstitute/VecTreeID/tree/b95c0bb698cd8af3980c3e9c9b62ada182c49173), originally developed by Jason Travis Mohabir and Aina Zurita Martinez in the Neafsey Laboratory.
+
+| Area | Original public script | This extension |
+| --- | --- | --- |
+| First run | Site-specific environment and a manual ETE3 parser replacement | Portable environment file, stock ETE3 and a one-command demo |
+| COX1 | Tree parsing could stop after EPA-ng because the taxonomy argument was missing | BLAST and placement share the loaded lineage dictionary |
+| ITS2 | A fixed string slice could misread reference IDs | Handles tuple-style, whitespace-truncated and compact headers |
+| Inputs | DADA2 tables, with possible loss of sample identifiers | DADA2 or FASTA, preserved IDs and validation of table dimensions and flags |
+| Empty runs | Empty data frames could interrupt processing | Valid empty results include headers and a reason for each affected sample |
+| Ranking | Rounding could turn unequal counts into a tie | Ranking uses counts and abundance filtering uses the unrounded fraction |
+| Review and reuse | Separate result files and a shared placement filename | Searchable report, sample audit, batch-specific placements and checksums |
+
+On the eight-sample demo, repeat runs took a median **0.88 seconds** with the lineage cache, compared with **3.98 seconds** without it on one Apple silicon Mac. The five TSV outputs matched byte for byte. [Benchmark scope and verification](docs/guide.md#verification).
+
+## Reproduce and cite
+
+Record the extension version and Git commit with your results. Cite the [VecTreeID study in *Molecular Ecology Resources*](https://doi.org/10.1111/1755-0998.14088) for the underlying approach and credit **Jason T. Mohabir** for this extension. This branch is maintained separately from the [upstream repository](https://github.com/broadinstitute/VecTreeID).
+
+```sh
+python -m vectreeid --version
 python -m unittest discover -s tests -v
 ```
 
-The tests create temporary, fictional inputs. They exercise the installed BLAST, MAFFT and EPA-ng programs and check the output tables. Look for `OK` at the end. No lab account or network connection is needed after installation. This version reads jplace annotations with standard ETE3. Leave the installed ETE3 files unchanged.
-
-## Run with the included references
-
-Replace the input paths with the directories containing your files. Run each command on one line. The batch name becomes part of the filenames. Use a separate output directory for each run.
-
-**COX1**
-
-```sh
-python taxon_assignment.master.py --bundled --amplicon COX1 --name batch01 --dada2_directory data/COX1 --working_directory results/COX1
-```
-
-**ITS2**
-
-```sh
-python taxon_assignment.master.py --bundled --amplicon ITS2 --name batch01 --dada2_directory data/ITS2 --working_directory results/ITS2
-```
-
-The `--bundled` option builds a temporary index from the included reference and reads the lineage dictionary directly from `reference_databases/taxonomy.zip`. It leaves the checkout unchanged. Both the original tuple-style ITS2 headers and compact pipe-separated headers are supported.
-
-### Input files
-
-* In each DADA2 directory, provide `COX1_seqtab.tsv` or `ITS2_seqtab.tsv` and `ASVBimeras.txt`. Both are tab-separated.
-* The first column of the count table contains unique sample IDs. The remaining column headings are sequence strings. Counts must be nonnegative integers. The sample heading may be named, blank or omitted by R.
-* The bimera file needs `sequence` and `bimera` columns. Use one row per sequence. Accepted flags are TRUE/FALSE, T/F and 1/0.
-* For sequences without sample counts, replace `--dada2_directory data/ITS2` with `--input_fasta queries.fa`. Use unique IDs before the first space. Each record is reported separately with a placeholder count of one. These counts carry no abundance information. FASTA mode bypasses the DADA2 filters.
-
-### Read the results
-
-Start with `batch01_COX1.asv.summary.txt` and `batch01_COX1.batch_assignment.results.tsv` or their ITS2 equivalents.
-
-| Output suffix | Contents |
-| --- | --- |
-| `.asv.summary.txt` | Input and retained counts, excluded samples and any reason for an empty run |
-| `.batch_assignment.results.tsv` | Sample ID in `batch_name`, read counts, fraction in `percent_reads`, filter flags and final `TaxonomyAssignment` |
-| `.asv_assignment.results.tsv` | One row per retained sequence, including match scores and shared lineage |
-| `.seqtab.summary.tsv` | Sequence IDs and counts for each retained sample |
-| `.blast.results.tsv` | Aggregated matches before filtering |
-| `.tree.results.tsv`, `.epa-ng.results.tsv` | Placement summaries and edge details in tree mode |
-
-A lineage tuple contains the taxon ID, name, rank and depth. A tied match can resolve to a common ancestor. A top BLAST hit alone does not establish a species call. Check the final assignment and filter flags. A missing dictionary entry is reported explicitly.
-
-The original DADA2 defaults require more than 100 reads at both the sequence and sample levels. The minimum length is inclusive and the maximum exclusive. The default ranges are 400–499 for COX1 and 100–499 for ITS2. For the full list of options, run `python taxon_assignment.master.py --help`.
-
-## Existing installations and custom references
-
-The original stage flags remain available. Omit `--bundled` and provide `--taxonomy_dictionary_path` with a trusted lineage dictionary. Use `--run_blast` with `--reference_database` pointing to an indexed database prefix. Use `--blast_only` to skip placement. For a new tree run, include `--run_msa --reference_msa PATH --run_tree --reference_tree PATH`.
-
-With explicit references, omitting a stage flag requests its cached output. Only reuse results with the same inputs, reference version and settings. The script checks query identities when available. It cannot establish the provenance of legacy caches. Placement files now use a batch-specific `.epa_result.jplace` suffix. The older `epa_result.jplace` is accepted when the named file is absent.
-
-## Troubleshooting
-
-* **No sequences passed** — Check the summary against your input lengths, counts and bimera flags. A valid empty run writes tables with headers and exits successfully.
-* **No matches** — A completed search with zero hits is reported in the summary. A missing cache or failed external command exits with an error. Discard results from failed runs.
-* **Permission denied** — Use a writable output directory and, if necessary, a writable `--temp_dir` without spaces. The bundled references only need read access.
-* **Command not found** — Activate the environment and run the tests. If the shell treats a flag as a command, copy the complete single-line example.
-
-The tests check software behavior. A new study still needs independent controls for scientific validation.
-
-© 2024 Broad Institute
+For the full command reference, run `python -m vectreeid --help`. For installation issues, empty results or migration from an earlier script, see the [troubleshooting guide](docs/guide.md#troubleshooting).
