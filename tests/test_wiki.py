@@ -27,6 +27,20 @@ class WikiTests(unittest.TestCase):
             if not name.startswith("_"):
                 self.assertIn(f"]({wiki.WIKI}{Path(name).stem})", pages["_Sidebar.md"])
 
+    def test_information_guide(self):
+        sha = "ab" * 20
+        pages = wiki.render(wiki.ROOT, sha)
+        raw = f"https://raw.githubusercontent.com/{wiki.REPO}/{sha}/docs"
+        primer = pages["Amplicon-information.md"]
+        self.assertIn(f"{raw}/read-spans.png", primer)
+        self.assertIn(f"{raw}/amplicon-bits.gif", primer)
+        self.assertIn(f"/blob/{sha}/docs/amplicon-information.html", primer)
+        self.assertIn(f"{raw}/limits.png", pages["Information-limits.md"])
+        self.assertIn(f"{raw}/access.png", pages["Genomic-equity.md"])
+        self.assertIn(f"{wiki.WIKI}Amplicon-information#try-the-comparison", pages["_Sidebar.md"])
+        for name in ("Amplicon-information", "Information-limits", "Genomic-equity"):
+            self.assertIn(f"]({wiki.WIKI}{name})", pages["Home.md"])
+
     def test_cli_from_outside_checkout(self):
         with TemporaryDirectory() as tmp:
             output = Path(tmp) / "generated"

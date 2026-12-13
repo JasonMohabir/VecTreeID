@@ -54,6 +54,8 @@ All 1,519 records labeled [*Culex pipiens* complex](Mosquitoes.md) came from Guy
 
 Traps in different habitats or seasons can turn up different mosquitoes, even a short distance apart. Comparing abundance across countries would require information about the collection sites, dates and sampling effort. These records alone cannot establish the limits of a species’ range.
 
+[How can a pooled total hide unequal access?](Genomic-equity.md#when-the-average-hides-a-missing-district) A fictional two-district example separates representation in a study from the return of usable results.
+
 ## A closer look at one record
 
 In Guyana, `mosquito-160` carried the *Culex pipiens* complex label. Both blood-meal markers detected human DNA, and the [plant marker](Plant-DNA.md) detected *Passiflora*, the passionflower genus. Those three signals connect a mosquito, a vertebrate and a plant in a single specimen. The precise feeding location remains unknown.

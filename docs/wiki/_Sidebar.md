@@ -14,6 +14,13 @@
 - [Phylogenetic placement](../Phylogenetic-placement.md)
 - [Species and gene histories](../Species-concepts.md)
 
+**Read length and surveillance**
+
+- [Amplicon information](../Amplicon-information.md)
+- [Interactive example](../Amplicon-information.md#try-the-comparison)
+- [Information limits](../Information-limits.md)
+- [Genomic equity](../Genomic-equity.md)
+
 **Explore the field study**
 
 - [Field results in one figure](../Field-results.md)

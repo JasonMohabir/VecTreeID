@@ -14,6 +14,8 @@ Count the eight green positions. The sample matches both references at all eight
 
 **Which sites does the fragment cover?** A short fragment can be decisive if it includes a difference that reliably distinguishes the species. A longer fragment can still leave the question open if the species share that sequence. Even within the same gene, different regions can carry different amounts of information.
 
+[Compare two read lengths](Amplicon-information.md) to see why a second read can matter more than a longer first read. [Calculate the limit on classification](Information-limits.md#an-exact-limit-from-indistinguishable-labels) when two names remain tied.
+
 ## What the Culex result means
 
 The [published example](https://doi.org/10.1111/1755-0998.14088) shows a perfect top match and uncertainty across branches. The illustration above gives one way this can happen. The paper does not establish that fragment length alone caused this particular result or that every plausible reference was an exact match.

@@ -3,16 +3,16 @@
   <img alt="VecTreeID" src="docs/brand/vectreeid.png" width="365">
 </picture>
 
-**DNA barcode identification for mosquitoes and other flies**<br>
-Extension developed by **Jason T. Mohabir**
+**Taxonomic assignment from DNA amplicons**<br>
+Developed for Neafsey Lab by **Jason T. Mohabir**
 
 [Download v0.2.2 (.zip)](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip) · [Quick start](docs/Getting-started.md) · [Field guide](https://github.com/JasonMohabir/VecTreeID/wiki) · [Paper](https://doi.org/10.1111/1755-0998.14088) · [Cite](docs/Study-notes.md#how-to-cite)
 
-VecTreeID assigns taxonomic names to sequences from DADA2 tables or FASTA files. It uses **phylogenetic placement for COX1** and **sequence similarity for ITS2**, one marker per run. The offline report keeps every sample ID and explains missing assignments.
+VecTreeID identifies mosquitoes and other flies from sequences in DADA2 tables or FASTA files. It uses **phylogenetic placement for COX1** and **sequence similarity for ITS2**, one marker per run. The offline report keeps every sample ID and explains missing assignments.
 
 ## 100% identity. Which species?
 
-A **100% match** means every aligned base agrees. A short DNA fragment, or **amplicon**, can miss the differences that separate close relatives.
+A **100% match** means every aligned base agrees. The reads from an **amplicon** can miss the sites that distinguish close relatives.
 
 In the field study, a COX1 fragment matched a *Culex quinquefasciatus* reference perfectly. Several branches still fit, so the authors reported **the *Culex pipiens* complex**.
 
@@ -20,7 +20,7 @@ In the field study, a COX1 fragment matched a *Culex quinquefasciatus* reference
 
 *Selected branches adapted from [Lima-Cordón et al. (2025), Fig. 6A](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The illustration is AI-generated.*
 
-[See how a short fragment hides differences](docs/Mosquitoes.md#what-a-short-fragment-can-miss) · [Read the tree](docs/Phylogenetic-placement.md#three-barcodes-from-the-field)
+[Read the tree](docs/Mosquitoes.md#read-figure-6a-from-right-to-left) · [Compare 150 and 250 bases per read](docs/Amplicon-information.md) · [Explore the math](docs/Information-limits.md)
 
 ## Run the eight-sample demo
 
@@ -60,9 +60,10 @@ The [illustrated field guide](docs/Home.md) covers the paper’s wider survey, i
 | Where did the samples come from? | [Sampling map and mosquito tree](docs/Biogeography.md) |
 | When do species share a barcode? | [Species concepts and gene histories](docs/Species-concepts.md) |
 | Which animals and plants did the team detect? | [Field results](docs/Field-results.md) · [Blood meals](docs/Cytb-and-16S.md) · [Plant DNA](docs/Plant-DNA.md) |
+| What makes genomic surveillance useful to local teams? | [Sequencing technologies and genomic equity](docs/Genomic-equity.md) |
 
 ## About the extension
 
-Jason Travis Mohabir and Aina Zurita Martinez developed the [original VecTreeID](https://github.com/broadinstitute/VecTreeID) in the Neafsey Laboratory. This extension fixes COX1 tree parsing and ITS2 reference identifiers, bundles the reference sets and adds a searchable report, a sample audit and run checksums.
+Jason Travis Mohabir and Aina Zurita Martinez developed the [original VecTreeID](https://github.com/broadinstitute/VecTreeID) in the Neafsey Laboratory. Jason T. Mohabir developed this extension. It fixes COX1 tree parsing and ITS2 reference identifiers, bundles the reference sets and adds a searchable report, a sample audit and run checksums.
 
 [Technical reference](docs/guide.md) · [Changes from upstream](docs/guide.md#what-changed) · [Tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) · [Release notes](https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.2)

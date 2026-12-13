@@ -19,6 +19,12 @@ In [Figure 6A of the study](Mosquitoes.md#read-figure-6a-from-right-to-left), th
 
 [Why amplicon length matters](Mosquitoes.md#what-a-short-fragment-can-miss) · [Compare the three field phylogenies](Phylogenetic-placement.md#three-barcodes-from-the-field)
 
+## Read length, information and equity
+
+- [What do 100 more bases per read tell us?](Amplicon-information.md) Compare iSeq 100 and MiSeq examples, then change the positions of informative sites in the offline explorer.
+- [How much can any classifier learn?](Information-limits.md) Find the best possible accuracy when several labels share a sequence.
+- [Who gets a usable result?](Genomic-equity.md) Compare sequencing options and examine how locally led surveillance can work in Guyana, Colombia and Venezuela.
+
 ## Use the software
 
 The extension supports COX1 placement and ITS2 similarity searches, one marker per run. The demo uses fictional counts. The field study below covers additional markers.
