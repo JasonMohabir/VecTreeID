@@ -2,7 +2,7 @@
 
 **What can one mosquito tell us?** In Guyana, a mosquito assigned to the *Culex pipiens* complex [carried both human and passionflower DNA](Plant-DNA.md). Each part of that observation comes from a different comparison.
 
-[Open the full-resolution figure](field-results.png) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](Study-notes.md#which-counts-are-used-here)
+[Open the full-resolution figure](field-results.png) · [Sampling map](Biogeography.md) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](Study-notes.md#which-counts-are-used-here)
 
 ![VecTreeID field findings in Colombia, Guyana and Venezuela. Of 1,986 mosquitoes, 1,966 received a taxonomic assignment. Vertebrate DNA occurred in 337 of 897 tested and plant DNA in 72 of 549. The panels below explain the different groups and measures.](field-results.png)
 
@@ -17,6 +17,12 @@
 **C · Wild mammals.** The paper also names capybara, agouti and two deer among signals from other mosquito taxa. The [animal guide](Blood-meals.md) explains why the southern pudu label requires particular caution.
 
 **D · Plant DNA.** Urticaceae was the most frequent plant family. A 99% match left several passionflower species plausible. [Explore the plant records](Plant-DNA.md) and see why rbcL can identify a genus even when it cannot resolve a species.
+
+## Where did the samples come from?
+
+![Countries of collection in northern South America. Table S1 lists 120 sample IDs from Colombia, 75 from Venezuela and 1,793 from Guyana.](sampling-map.png)
+
+Guyana contributed **90.2% of the sample IDs** in Table S1. The workbook records *Anopheles darlingi* in all three countries. [Explore the biogeography of the samples](Biogeography.md) to compare the collections and see why the workbook’s 1,988 IDs and the article’s 1,986 mosquitoes are counted separately.
 
 ## Two other field observations
 

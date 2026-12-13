@@ -31,6 +31,8 @@ The authors studied mosquitoes from Colombia, Guyana and Venezuela. The three la
 
 ![Selected assignments. Culex pipiens complex 1,533, Anopheles darlingi 210 and Aedes aegypti 8.](mosquitoes.jpg)
 
+The [sampling map and country comparison](Biogeography.md) show how often the *Anopheles darlingi* label appears in each of the three collections.
+
 The study also reports 17 other anophelines, including *Anopheles marajoara*, *A. costai*, *A. intermedius*, *A. konderi*, *A. nuneztovari* and *A. triannulatus*. These are the names used in the article. A drawing of a representative mosquito cannot resolve the differences between these taxa.
 
 ![Representatives of Aedeomyia, Coquillettidia, Mansonia and Culex, four genera in the study’s other mosquito records.](genera.jpg)

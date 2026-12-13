@@ -4,7 +4,7 @@ The VecTreeID study, the public software and the eight-sample demonstration answ
 
 ## Which counts are used here?
 
-The field counts in this guide follow the text of [Lima-Cordón et al. (2025), §§2.10 and 3.5](https://doi.org/10.1111/1755-0998.14088). The study covered Colombia, Guyana and Venezuela.
+The field counts in this guide follow the text of [Lima-Cordón et al. (2025), §§2.10 and 3.5](https://doi.org/10.1111/1755-0998.14088). The study covered Colombia, Guyana and Venezuela. The [sampling map](Biogeography.md) uses Table S1 for its country totals.
 
 | Reported result | Denominator | Interpretation |
 | --- | --- | --- |
