@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 218" width="1160" height="218" role="img" aria-labelledby="title desc">
+  <title id="title">VecTreeID</title>
+  <desc id="desc">Taxonomic assignment for DNA barcodes</desc>
+  <rect width="1160" height="218" fill="#4b1b1b"/>
+  <rect width="12" height="218" fill="#a51c30"/>
+  <text x="54" y="111" font-family="Georgia,serif" font-size="84" letter-spacing="-3" fill="#ffefd8">VecTreeID</text>
+  <text x="58" y="162" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="#fff">Taxonomic assignment for DNA barcodes</text>
+  <g transform="translate(700,24) scale(.96)">
+    <g fill="none" stroke="#ffbf88" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M6 81H46M46 39V123M46 39H106M106 19V59M106 19H151M151 9V29M151 9H202M151 29H202M106 59H166M166 49V69M166 49H202M166 69H202"/>
+      <path d="M46 123H85M85 99V147M85 99H144M144 89V109M144 89H202M144 109H202M85 147H124M124 129V159M124 129H202M124 159H172M172 149V169M172 149H202M172 169H202"/>
+    </g>
+    <g fill="#ffefd8">
+      <circle cx="202" cy="9" r="3.4"/><circle cx="202" cy="29" r="3.4"/><circle cx="202" cy="49" r="3.4"/>
+      <circle cx="202" cy="69" r="3.4"/><circle cx="202" cy="89" r="3.4"/><circle cx="202" cy="109" r="3.4"/>
+      <circle cx="202" cy="129" r="3.4"/><circle cx="202" cy="149" r="3.4"/><circle cx="202" cy="169" r="3.4"/>
+    </g>
+    <g stroke-width="13" fill="none" stroke-dasharray="8 4">
+      <path stroke="#a64146" d="M218 9H396 M218 29H396 M218 49H396 M218 69H396 M218 89H396 M218 109H396 M218 129H396 M218 149H396 M218 169H396"/>
+      <path stroke="#ffbf88" d="M218 9h32 M218 29h32 M230 49h20 M230 69h20 M290 9h8 M290 29h8 M302 49h20 M302 69h20 M350 9h8 M350 29h8 M266 89h20 M266 109h20 M266 129h20 M266 149h20 M266 169h20 M338 89h20 M338 109h20 M350 129h8 M350 149h8 M350 169h8"/>
+      <path stroke="#ffefd8" d="M266 9h8 M266 29h8 M266 49h8 M266 69h8 M314 9h8 M314 29h8 M374 49h8 M374 69h8 M218 89h8 M218 109h8 M218 129h8 M218 149h8 M218 169h8 M314 89h8 M314 109h8 M302 129h8 M302 149h8 M302 169h8 M374 149h20 M374 169h20"/>
+      <path stroke="#ed5360" d="M386 9h8 M374 29h20 M338 49h8 M338 69h8 M374 89h20 M386 109h8 M242 129h8 M242 149h8 M242 169h8 M326 149h8 M326 169h8"/>
+    </g>
+  </g>
+</svg>

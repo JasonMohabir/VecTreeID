@@ -1,4 +1,4 @@
-# VecTreeID · Taxonomic assignment for DNA barcodes
+# ![VecTreeID · Taxonomic assignment for DNA barcodes](docs/vectreeid.svg)
 
 **Extension developed by Jason T. Mohabir** · [Download ZIP](https://github.com/JasonMohabir/VecTreeID/archive/refs/heads/fix/cli-and-results.zip) · [User guide](docs/guide.md) · [Original study](https://doi.org/10.1111/1755-0998.14088)
 
