@@ -15,6 +15,8 @@
 
 ## Three placements from the paper
 
+[View the three simplified phylogenies together](Phylogenetic-placement.md#three-barcodes-from-the-field). Each diagram shows four reference tips alongside the name that the authors reported.
+
 | Panel | Question | Similarity result | Placement summary |
 | --- | --- | --- | --- |
 | A · COX1 | Which mosquito? | *Culex quinquefasciatus*, 100% | *Culex pipiens* complex |

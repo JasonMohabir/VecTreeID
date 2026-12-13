@@ -1,14 +1,16 @@
 # VecTreeID
 
-[Field results in one figure](Field-results.md) · [Sampling map](Biogeography.md) · [Blood meals by marker](Cytb-and-16S.md) · [Plant DNA](Plant-DNA.md)
+[Field results in one figure](Field-results.md) · [Map and mosquito tree](Biogeography.md) · [Blood meals by marker](Cytb-and-16S.md) · [Plant DNA](Plant-DNA.md)
 
 **How can a barcode match a mosquito perfectly and still leave its species uncertain?**
 
 In Figure 6A of [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), a short COX1 sequence matched *Culex quinquefasciatus* at every aligned position. Several branches of the reference tree could explain that sequence. The researchers reported the *Culex pipiens* complex.
 
-![Selected mosquito assignments in Figure 5A. The study reports 1,533 Culex pipiens complex, 210 Anopheles darlingi and 8 Aedes aegypti.](mosquitoes.jpg)
+![The COX1 tree shows Culex pipiens and Culex quinquefasciatus references interspersed. A 100% match led to a Culex pipiens complex assignment.](culex-tree.png)
 
-*Selected field results. The AI-generated drawings illustrate the groups. [How to read these counts](Study-notes.md#which-counts-are-used-here).*
+*Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6A](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamond marks the closest sequence match. Placement weights are omitted. The illustration is AI-generated.*
+
+[Compare all three field phylogenies](Phylogenetic-placement.md#three-barcodes-from-the-field) · [See the mosquito counts](Mosquitoes.md#what-was-found-in-the-field)
 
 ## Use the software
 

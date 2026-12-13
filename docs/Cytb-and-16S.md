@@ -36,6 +36,10 @@ One mosquito can also contribute several host names. In Table S1, the cytb entry
 
 ## How specific is the chicken identification?
 
+![A cytb sequence matched Gallus gallus at 98% identity. The selected reference branches also include Gallus sonneratii. The reported identification was Gallus.](gallus-tree.png)
+
+*Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6B](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamond marks the closest sequence match. Placement weights are omitted. The illustration is AI-generated.*
+
 [Figure 6B](study-figure-6.jpg) illustrates a cytb sequence whose closest match was *Gallus gallus* at **98% sequence identity**. Its [placement on the tree](Phylogenetic-placement.md) supported the genus *Gallus*. The percentage describes how closely the sequences match. It gives no probability that the host was a particular species.
 
 [Animals behind the blood-meal names](Blood-meals.md) · [Plant DNA and rbcL](Plant-DNA.md) · [All field results](Field-results.md)

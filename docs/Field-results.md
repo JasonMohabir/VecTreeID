@@ -2,7 +2,7 @@
 
 **What can one mosquito tell us?** In Guyana, a mosquito assigned to the *Culex pipiens* complex [carried both human and passionflower DNA](Plant-DNA.md). Each part of that observation comes from a different comparison.
 
-[Open the full-resolution figure](field-results.png) · [Sampling map](Biogeography.md) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](Study-notes.md#which-counts-are-used-here)
+[Open the full-resolution figure](field-results.png) · [Map and mosquito tree](Biogeography.md) · [Three field phylogenies](Phylogenetic-placement.md#three-barcodes-from-the-field) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](Study-notes.md#which-counts-are-used-here)
 
 ![VecTreeID field findings in Colombia, Guyana and Venezuela. Of 1,986 mosquitoes, 1,966 received a taxonomic assignment. Vertebrate DNA occurred in 337 of 897 tested and plant DNA in 72 of 549. The panels below explain the different groups and measures.](field-results.png)
 
@@ -20,7 +20,9 @@
 
 ## Where did the samples come from?
 
-![Countries of collection in northern South America. Table S1 lists 120 sample IDs from Colombia, 75 from Venezuela and 1,793 from Guyana.](sampling-map.png)
+![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](sampling-phylogeny.png)
+
+The tree shows how ten selected COX1 references branch. The numbers beside them count exact matches to species names in Table S1. [Check the reference IDs and read the counts](Biogeography.md#how-to-read-the-mosquito-tree).
 
 Guyana contributed **90.2% of the sample IDs** in Table S1. The workbook records *Anopheles darlingi* in all three countries. [Explore the biogeography of the samples](Biogeography.md) to compare the collections and see why the workbook’s 1,988 IDs and the article’s 1,986 mosquitoes are counted separately.
 

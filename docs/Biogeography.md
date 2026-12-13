@@ -2,11 +2,39 @@
 
 **Where did the mosquitoes come from?** The survey covered Colombia, Venezuela and Guyana. Guyana contributed **90.2%** of the sample IDs in the supplementary table. That uneven sampling gives Guyana the greatest weight when we combine the three collections.
 
-![Map of northern South America highlighting the countries of origin in Table S1. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793.](sampling-map.png)
+![Map and COX1 reference tree. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793. The table below the map compares the counts for ten selected mosquito labels.](sampling-phylogeny.png)
 
-[Open the full-resolution map](sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
+[Open the map and tree](sampling-phylogeny.png) · [Map alone](sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
 
 The inset locates the three countries within South America. Table S1 gives no coordinates, so the shading cannot tell us which parts of each country the team sampled.
+
+## How to read the mosquito tree
+
+Start with *Anopheles triannulatus* and *Anopheles marajoara*. Their branches meet at the same fork in this reduced COX1 tree. Their records come from different collections. Table S1 has four *An. triannulatus* IDs from Guyana and eight *An. marajoara* IDs from Venezuela.
+
+**The branches show relationships among reference sequences.** The three columns count exact species labels in the workbook. The tree cannot establish migration routes or the ancestry of individual field mosquitoes.
+
+<details>
+<summary>View all ten reference IDs and country counts</summary>
+
+The diagram retains one tip per selected species from the [VecTreeID COX1 reference tree](https://github.com/JasonMohabir/VecTreeID/blob/7d27e8c6a635f18bca3e715401261673d6bbe0da/reference_databases/COX1.reference.resolved.nwk). For each name, the tip with the smallest numeric reference ID was kept. The diagram preserves branching order and omits branch lengths. Which tips are included can affect the pattern you see.
+
+| Reference name | Tree tip | Colombia | Venezuela | Guyana |
+| --- | --- | ---: | ---: | ---: |
+| *Aedeomyia squamipennis* | `Reference_5474` | 0 | 0 | 1 |
+| *Aedes aegypti* | `Reference_2632` | 0 | 0 | 8 |
+| *Culex coronator* | `Reference_3417` | 0 | 0 | 2 |
+| *Culex nigripalpus* | `Reference_3750` | 0 | 0 | 1 |
+| *Coquillettidia nigricans* | `Reference_3787` | 0 | 0 | 27 |
+| *Anopheles braziliensis* | `Reference_3438` | 0 | 0 | 4 |
+| *Anopheles triannulatus* | `Reference_3386` | 0 | 0 | 4 |
+| *Anopheles marajoara* | `Reference_2212` | 0 | 8 | 0 |
+| *Anopheles darlingi* | `Reference_2333` | 117 | 50 | 44 |
+| *Anopheles costai* | `Reference_2214` | 0 | 0 | 1 |
+
+The ten names form a subset of the workbook. Higher-level labels such as the *Culex pipiens* complex are counted separately below.
+
+</details>
 
 ## Which mosquitoes appear in each collection?
 
