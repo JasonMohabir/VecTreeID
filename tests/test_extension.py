@@ -49,11 +49,28 @@ class ExtensionTests(unittest.TestCase):
         self.assertIn("5 of 8", stdout.getvalue())
         self.assertFalse(self.out.exists())
 
+    def test_two_asv_example_preserves_sample_count(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            main(["--demo", "--max_haplotypes_per_sample", "2", "--out", str(self.out)])
+        with (self.out / "demo_ITS2.samples.tsv").open() as stream:
+            samples = list(csv.DictReader(stream, delimiter="\t"))
+        self.assertEqual(len(samples), 8)
+        self.assertEqual(sum(int(row["assigned_asvs"]) > 0 for row in samples), 5)
+        with (self.out / "demo_ITS2.batch_assignment.results.tsv").open() as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        self.assertEqual(len(rows), 7)
+        for sample, expected in {"S04": [502, 145], "S08": [470, 154]}.items():
+            reads = [int(row["ASV_ReadCount"]) for row in rows if row["batch_name"] == sample]
+            self.assertEqual(reads, expected)
+
     def test_demo_outputs_and_manifest(self):
         with contextlib.redirect_stdout(io.StringIO()):
             main(["--demo", "--out", str(self.out)])
         with (self.out / "demo_ITS2.samples.tsv").open() as stream:
             rows = list(csv.DictReader(stream, delimiter="\t"))
+        with (self.example / "expected.samples.tsv").open() as stream:
+            expected = list(csv.DictReader(stream, delimiter="\t"))
+        self.assertEqual(rows, expected)
         self.assertEqual(len(rows), 8)
         self.assertEqual(sum(r["status"] == "assigned" for r in rows), 5)
         self.assertEqual([r["status"] for r in rows[4:7]], ["sample_read_filter", "no_eligible_asvs", "no_reads"])

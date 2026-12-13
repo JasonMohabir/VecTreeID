@@ -1,0 +1,9 @@
+sample_id	status	input_reads	retained_reads	reported_asvs	assigned_asvs	top_asv	top_status	taxon_id	taxon_name	taxon_rank
+S01	assigned	820	820	1	1	ASV_ITS2_demo_1	assigned	112268	Anopheles minimus	species
+S02	assigned	784	760	1	1	ASV_ITS2_demo_2	assigned	131314	Anopheles minimus E	species
+S03	assigned	345	345	1	1	ASV_ITS2_demo_3	assigned	93950	Anopheles minimus A	species
+S04	assigned	647	647	1	1	ASV_ITS2_demo_2	assigned	131314	Anopheles minimus E	species
+S05	sample_read_filter	38	0	0	0					
+S06	no_eligible_asvs	384	0	0	0					
+S07	no_reads	0	0	0	0					
+S08	assigned	624	624	1	1	ASV_ITS2_demo_3	assigned	93950	Anopheles minimus A	species

@@ -1,0 +1,2 @@
+# Blank final columns in TSV rows must retain their tab separators.
+*.tsv whitespace=-blank-at-eol

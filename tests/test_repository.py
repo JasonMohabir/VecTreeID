@@ -5,6 +5,8 @@ import re
 import unittest
 from urllib.parse import unquote, urlsplit
 
+from vectreeid import __version__
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,11 +28,13 @@ def heading_ids(text):
 class RepositoryTests(unittest.TestCase):
     def test_distribution_files(self):
         for name in (
-            "README.md", "docs/guide.md", "docs/report.png",
+            "README.md", "CITATION.cff", "docs/Home.md", "docs/Getting-started.md",
+            "docs/Examples.md", "docs/Reading-results.md", "docs/guide.md", "docs/report.png",
             "TaxonomyAssignmentPipeline.yml", "taxon_assignment.master.py",
             "vectreeid/__main__.py", "vectreeid/report.html",
             "examples/ITS2/README.md", "examples/ITS2/ITS2_seqtab.tsv",
-            "examples/ITS2/ASVBimeras.txt", "reference_databases/taxonomy.zip",
+            "examples/ITS2/ASVBimeras.txt", "examples/ITS2/expected.samples.tsv",
+            "reference_databases/taxonomy.zip",
             "reference_databases/ITS2.reference.fasta",
             "reference_databases/COX1.reference.msa",
             "reference_databases/COX1.reference.resolved.nwk",
@@ -39,6 +43,11 @@ class RepositoryTests(unittest.TestCase):
                 path = ROOT / name
                 self.assertTrue(path.is_file(), f"Missing {name}")
                 self.assertGreater(path.stat().st_size, 0)
+
+    def test_citation_version(self):
+        citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+        versions = re.findall(r"""^version:[ \t]*["']?([^"'\s]+)""", citation, re.M)
+        self.assertEqual(versions, [__version__])
 
     def test_local_links_and_images(self):
         pages = {}

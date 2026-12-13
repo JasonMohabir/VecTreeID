@@ -1,6 +1,6 @@
 # VecTreeID extension guide
 
-[Quick start](../README.md) · [Input contract](#input-contract) · [Decision rules](#how-a-label-is-chosen) · [Existing workflows](#existing-workflows) · [Troubleshooting](#troubleshooting)
+[Wiki overview](Home.md) · [Quick start](Getting-started.md) · [Examples](Examples.md) · [Input contract](#input-contract) · [Decision rules](#how-a-label-is-chosen) · [Existing workflows](#existing-workflows) · [Troubleshooting](#troubleshooting)
 
 ## Input contract
 
@@ -37,6 +37,8 @@ The check validates the table structure, calculates initial retention and checks
 
 ## How a label is chosen
 
+For the biology behind the rules, see [phylogenetic placement](Phylogenetic-placement.md) and [the mosquito case study](Mosquitoes.md).
+
 1. **DADA2 filtering.** Keep sequences marked as non-bimeras within the marker length interval. Compute each sample total and each sequence total independently on this table. Both totals must exceed their respective thresholds. An ASV must have positive counts in at least one retained sample.
 2. **BLAST screening.** A candidate must exceed the artefact cutoff for both coverage and identity. The species flag requires at least one such candidate to exceed both stricter thresholds.
 3. **BLAST-only assignment.** Rank passing candidates by descending coverage, descending identity and ascending E-value. For ties, report the deepest lineage entry shared by the tied IDs. An artefact-passing query with no species-level candidate keeps its diagnostic scores but fails the species threshold for a final BLAST-only call.
@@ -57,6 +59,8 @@ The check validates the table structure, calculates initial retention and checks
 | `--max_haplotypes_per_sample` | Report one ASV by default. The detailed batch table contains one row per reported ASV. |
 
 ### Sample outcomes
+
+[Follow a sample through its result files](Reading-results.md) or compare your demo with [the expected table](../examples/ITS2/expected.samples.tsv).
 
 The **sample table** has one row per input ID. Read `reported_asvs` and `assigned_asvs` for the totals. The fields `top_asv`, `top_status`, `taxon_id`, `taxon_name` and `taxon_rank` describe the most abundant reported ASV. In a partially assigned sample, the top ASV may have no label. The HTML report counts a sample as labeled if at least one reported ASV has a label.
 
@@ -149,6 +153,6 @@ This extension builds on [Broad Institute VecTreeID at b95c0bb](https://github.c
 
 Run `python -m unittest discover -s tests -v` in the activated environment. Tests cover input parsing, exclusions, exact ranking, ties, missing dictionary entries, cached-file integrity, failed reruns, the demo, and real invocations of BLAST, MAFFT and EPA-ng with fictional fixtures.
 
-The version 0.2.0 demo timing used Python 3.12.16, pandas 2.3.3 and BLAST 2.17.0+ on one Apple silicon Mac. Wall time included starting Python, running the search and writing reports. The uncached run took 3.975 seconds. Creating the cache took 3.985 seconds for the complete first run. Three subsequent wall times were 0.888, 0.880 and 0.881 seconds. All five TSV files matched byte for byte across the five runs. These measurements describe the small included ITS2 demo. Runtime on larger datasets and COX1 placement workloads will differ.
+The [automated test run](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) checks a clean Linux installation. The demo test compares all eight rows to the expected table, including unassigned samples.
 
 Catalog self-checks verify that known entries can be read and assigned. Independent labeled samples are needed to measure accuracy and assess the effect of missing or ambiguous references.

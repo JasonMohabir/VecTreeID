@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the extension version you used and the original VecTreeID study (https://doi.org/10.1111/1755-0998.14088)."
+title: "VecTreeID extension for COX1 and ITS2 barcode assignment"
+type: software
+authors:
+  - family-names: Mohabir
+    given-names: Jason T.
+version: "0.2.1"
+date-released: 2026-12-12
+repository-code: "https://github.com/JasonMohabir/VecTreeID"
+url: "https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.1"
