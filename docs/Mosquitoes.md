@@ -1,6 +1,26 @@
 # Mosquitoes and ambiguous names
 
-**Would you report a species if its barcode matched perfectly?** In a field sample from the VecTreeID study, every aligned COX1 base matched a reference labeled *Culex quinquefasciatus*. The decisive question was whether the same stretch of DNA distinguished that species from its relatives.
+**Why did a 100% match yield a species complex?** Every aligned base of a field mosquito’s COX1 fragment matched a reference labeled *Culex quinquefasciatus*. Yet the sample sequence fit several branches carrying different names. The narrowest name the authors could support was **the *Culex pipiens* complex**.
+
+## What a short fragment can miss
+
+A **locus** is a region of the genome. An **amplicon** is the stretch of DNA copied for sequencing. When an amplicon covers only part of a gene, some differences between species may lie outside it.
+
+![In an invented alignment, species A and B differ on either side of the sequenced fragment. Both match all eight sample bases.](fragment.gif)
+
+[Still image](fragment.png) · *The sequences and fragment length are invented for illustration.*
+
+Count the eight green positions. The sample matches both references at all eight, giving **8/8 = 100% identity** to each. The two red positions distinguish the references, but neither was sequenced in the sample. From the green positions alone, either species could explain the data.
+
+**Which sites does the fragment cover?** A short fragment can be decisive if it includes a difference that reliably distinguishes the species. A longer fragment can still leave the question open if the species share that sequence. Even within the same gene, different regions can carry different amounts of information.
+
+## What the Culex result means
+
+The [published example](https://doi.org/10.1111/1755-0998.14088) shows a perfect top match and uncertainty across branches. The illustration above gives one way this can happen. The paper does not establish that fragment length alone caused this particular result or that every plausible reference was an exact match.
+
+Closely related species can inherit the same sequence from a common ancestor or share it through gene flow. A reference collection can also lack a close relative. The [species concepts guide](Species-concepts.md) explains how those possibilities affect what a gene tree can tell us.
+
+**Sequence identity** asks how many aligned positions agree with a particular reference. **Phylogenetic placement** asks which branches can account for the fragment. The 100% in Figure 6A answers the first question. It gives no probability that the species name is correct.
 
 ## Read Figure 6A from right to left
 
@@ -11,7 +31,7 @@
 1. **Start in the green box.** BLAST reports 100% identity across the alignment. This measures agreement between two strings over the region compared. Other species can carry the same sequence.
 2. **Follow the green arrow.** It marks one top reference. Read the neighboring tips. Several carry different names within the *Culex pipiens* complex.
 3. **Follow the purple circles.** Their sizes encode relative support for attaching the query to different branches. All those circles refer to one query sequence.
-4. **Read the purple bar.** It spans the references used to summarize the placement. The supported shared label is the ***Culex pipiens* complex**. Calling this individual *C. quinquefasciatus* would add precision the marker did not establish.
+4. **Read the purple bar.** It spans the references used to summarize the placement. The supported shared label is **the *Culex pipiens* complex**. Calling this individual *C. quinquefasciatus* would add precision the marker did not establish.
 
 ## Three placements from the paper
 

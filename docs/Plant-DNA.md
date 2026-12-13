@@ -24,7 +24,7 @@ The study used **rbcL**, a chloroplast gene, to recognize plant DNA. [Lima-Cord√
 
 *Selected branches redrawn from [Lima-Cord√≥n et al. (2025), Figure 6C](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamonds mark the closest sequence matches. Placement weights are omitted. The illustration is AI-generated.*
 
-In [Figure 6C](study-figure-6.jpg), an rbcL sequence matched three references at **99% identity**. The figure lists *Passiflora odontophylla*, *Passiflora* sp. SH-2010 and *Passiflora edulis*. Follow the purple placement marks across the tree. The alternatives agree on *Passiflora* and leave the species open. [How placement works](Phylogenetic-placement.md).
+In [Figure 6C](study-figure-6.jpg), an rbcL sequence matched three references at **99% identity**. The figure lists *Passiflora odontophylla*, *Passiflora* sp. SH-2010 and *Passiflora edulis*. The red diamonds above mark the three tied matches. The purple circles in the [original figure](study-figure-6.jpg) show support for alternative placements. The alternatives agree on *Passiflora* and leave the species open. [How placement works](Phylogenetic-placement.md).
 
 The nettle-family result invites the same question. The authors suggested *Cecropia* as a possible source. That suggestion is why the illustration shows a *Cecropia* leaf. **Urticaceae** is the family supported by the published summary.
 

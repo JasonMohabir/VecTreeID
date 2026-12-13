@@ -42,4 +42,10 @@ The paper's Table 2 and the [current command defaults](guide.md#defaults-inherit
 
 **Software.** Mohabir, Jason T. (2026). [VecTreeID extension for COX1 and ITS2 barcode assignment, version 0.2.1](https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.1). Record the version or commit, reference release and run settings alongside the [software citation](../CITATION.cff).
 
-**Figures.** [Figure 5](study-figure-5.jpg) and [Figure 6](study-figure-6.jpg) are reproduced unchanged from Lima-Cordón et al. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The natural history plates are AI-generated teaching illustrations for this extension. They do not depict individual specimens. The animations of placement and gene histories use invented examples. The other two animations show the included demo.
+## How the figures were made
+
+- [Figure 5](study-figure-5.jpg) and [Figure 6](study-figure-6.jpg) are unchanged images from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- The [three simplified phylogenies](field-phylogenies.png) and the separate [mosquito](culex-tree.png), [blood-meal](gallus-tree.png) and [plant](passiflora-tree.png) panels adapt Figure 6 under the same license. Each retains four reference tips. The diamonds mark similarity hits. Branch lengths and placement weights are omitted.
+- The [sampling map and mosquito tree](Biogeography.md#how-to-read-the-mosquito-tree) combine Natural Earth boundaries, a reduced view of the bundled COX1 reference tree and counts from Table S1. Those counts describe the collection.
+- The [short-fragment illustration](Mosquitoes.md#what-a-short-fragment-can-miss), [placement animation](Phylogenetic-placement.md#read-the-tree) and [gene histories](Species-concepts.md#one-species-history-several-gene-histories) use invented examples. The fragment length and bases are illustrative. The animal and plant drawings are AI-generated.
+- The terminal and report animations use the eight-sample demo. The online guide and current report styling have been updated since the 0.2.1 release.

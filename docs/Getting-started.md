@@ -6,6 +6,8 @@ The demo uses fictional sample counts and four sequences from the bundled ITS2 c
 
 Install [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Use a macOS or Linux terminal. Download the [0.2.1 ZIP](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.1/VecTreeID-0.2.1.zip), extract it and open the `VecTreeID` folder in your terminal. Keep the package, examples and databases together.
 
+The ZIP contains the released software. The [online field guide](https://github.com/JasonMohabir/VecTreeID/wiki) includes newer figures. The report preview shows the current main branch. The release uses an earlier layout.
+
 ### Clone the repository
 
 If you already extracted the ZIP, skip this step.

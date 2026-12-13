@@ -1,6 +1,6 @@
 # Phylogenetic placement
 
-Suppose a barcode fits two branches of a tree almost equally well. The better scoring branch tells you where the sequence fits best. The other branch tells you how specific a name you can defend.
+A perfect match can leave several branches plausible. The [fragment you sequenced](Mosquitoes.md#what-a-short-fragment-can-miss) may contain no differences that reliably separate close relatives. Placement shows how the evidence is distributed across a reference tree.
 
 ## Three barcodes from the field
 

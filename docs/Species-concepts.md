@@ -2,6 +2,16 @@
 
 **What would persuade you that two mosquitoes belong to different species?** A difference in appearance, a barrier to gene flow and a split in a genealogy each tell us something different. They need not appear at the same point in a population's history.
 
+## Can this fragment tell the species apart?
+
+Suppose two species differ at several sites in one gene. A short amplicon might fall entirely between those sites. Both species would then match the sequenced bases perfectly. This is a question about **which differences we observed**, even if the species boundaries themselves are clear.
+
+![The sample covers eight identical positions. Two differences between the reference sequences fall outside the fragment.](fragment.png)
+
+*Invented sequences. [Watch the comparison](Mosquitoes.md#what-a-short-fragment-can-miss) and see how it relates to the published mosquito result.*
+
+In [Figure 6A](study-figure-6.jpg), the best match was *Culex quinquefasciatus* at 100% identity. The tree still supported several placements within the *Culex pipiens* complex. A more complete account also has to consider the history of that locus. Even an entire gene can have a genealogy that differs from the history of the species.
+
 ## Three ways to ask the question
 
 | Perspective | Evidence to look for | Where interpretation gets difficult |

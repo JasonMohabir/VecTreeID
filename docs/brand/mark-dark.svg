@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="VecTreeID">
+<title>VecTreeID</title>
+<g>
+<defs>
+<mask id="wing" x="-5" y="-5" width="170" height="170" maskUnits="userSpaceOnUse">
+<rect x="-5" y="-5" width="170" height="170" fill="white"/>
+<g fill="none" stroke="black" stroke-linecap="round" stroke-width="4.9" stroke-linejoin="round">
+<path d="M67 81L48 64H25M48 64V48H18M34 48V35M48 48V45"/>
+<g transform="translate(160 0) scale(-1 1)">
+<path d="M67 81L48 64H25M48 64V48H18M34 48V35M48 48V45"/>
+</g>
+</g>
+</mask>
+</defs>
+<g stroke="#87d0b9" fill="none" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72 80L48 102L36 136M71 83L23 96L10 114M71 65L60 23L48 10"/>
+<g transform="translate(160 0) scale(-1 1)">
+<path d="M72 80L48 102L36 136M71 83L23 96L10 114M71 65L60 23L48 10"/>
+</g>
+</g>
+<g fill="#87d0b9" mask="url(#wing)">
+<path d="M71 87C60 63 32 21 13 21C-4 21 7 54 23 70Q36 83 71 87Z"/>
+<g transform="translate(160 0) scale(-1 1)">
+<path d="M71 87C60 63 32 21 13 21C-4 21 7 54 23 70Q36 83 71 87Z"/>
+</g>
+</g>
+<path fill="#f8f5ef" d="M78 28L80 2L82 28ZM80 54C66 61 69 79 73 94L75 115H85L87 94C91 79 94 61 80 54ZM75 120L76 132H84L85 120ZM76 137L80 154L84 137Z"/>
+<path fill="#ff889a" d="M80 25L92 37L80 49L68 37Z"/>
+</g>
+</svg>

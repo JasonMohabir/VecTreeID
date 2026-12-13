@@ -44,6 +44,20 @@ class RepositoryTests(unittest.TestCase):
                 self.assertTrue(path.is_file(), f"Missing {name}")
                 self.assertGreater(path.stat().st_size, 0)
 
+    def test_logo_variants(self):
+        for name in ("README.md", "docs/Home.md"):
+            page = ROOT / name
+            html = page.read_text(encoding="utf-8")
+            self.assertIn('alt="VecTreeID"', html)
+            assets = re.findall(r'(?:src|srcset)="([^"]+)"', html)
+            self.assertEqual(
+                {Path(asset).name for asset in assets if "brand/" in asset},
+                {"vectreeid.png", "vectreeid-dark.png"},
+            )
+            for asset in assets:
+                if "brand/" in asset:
+                    self.assertTrue((page.parent / asset).is_file(), asset)
+
     def test_citation_version(self):
         citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
         versions = re.findall(r"""^version:[ \t]*["']?([^"'\s]+)""", citation, re.M)

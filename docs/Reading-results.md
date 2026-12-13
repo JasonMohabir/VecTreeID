@@ -15,6 +15,10 @@ Start with one row in `*.samples.tsv`. In the [example table](../examples/ITS2/e
 
 **Try it.** Search for `ASV_ITS2_demo_1` in the demo batch table. With the default settings it appears for S01. In the [two-ASV example](Examples.md) the same ASV also appears in S04 and S08. Its reference label stays the same while its share of each sample changes.
 
+## What if the best match and the final name differ?
+
+Compare the rank as well as the name. In [the published COX1 example](Mosquitoes.md#what-the-culex-result-means), every aligned base matched a reference for *Culex quinquefasciatus*, but placement supported the *Culex pipiens* complex. The match describes the fragment. The reported name reflects the uncertainty across branches. The ITS2 demo uses similarity alone.
+
 ## Three distinctions that matter
 
 * **Label and rank.** `assigned` can mean a species, a complex or a higher taxon. Keep `taxon_name`, `taxon_id` and `taxon_rank` together. A lineage entry can also have no formal rank.

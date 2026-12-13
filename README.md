@@ -1,14 +1,30 @@
-# VecTreeID
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/vectreeid-dark.png">
+  <img alt="VecTreeID" src="docs/brand/vectreeid.png" width="365">
+</picture>
 
-**Extension developed by Jason T. Mohabir**
+**DNA barcode identification for mosquitoes and other flies**<br>
+Extension developed by **Jason T. Mohabir**
 
-Assign taxonomic labels to COX1 or ITS2 DNA barcodes from DADA2 tables or FASTA. VecTreeID keeps every sample ID, shows why a sample received no label and saves the evidence behind each assignment.
+[Download 0.2.1](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.1/VecTreeID-0.2.1.zip) · [Quick start](docs/Getting-started.md) · [Field guide](https://github.com/JasonMohabir/VecTreeID/wiki) · [Paper](https://doi.org/10.1111/1755-0998.14088)
 
-[Download 0.2.1](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.1/VecTreeID-0.2.1.zip) · [Wiki](https://github.com/JasonMohabir/VecTreeID/wiki) · [Examples](docs/Examples.md) · [Reference](docs/guide.md) · [Paper](https://doi.org/10.1111/1755-0998.14088)
+VecTreeID assigns taxonomic names to sequences from DADA2 tables or FASTA files. It uses **phylogenetic placement for COX1** and **sequence similarity for ITS2**, one marker per run. The offline report keeps every sample ID and explains missing assignments.
 
-## Try the eight-sample demo
+## 100% identity. Which species?
 
-You need [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Extract the ZIP and open a terminal in the folder containing `TaxonomyAssignmentPipeline.yml`. [Prefer Git?](docs/Getting-started.md#clone-the-repository)
+A **100% match** means every aligned base agrees. A short DNA fragment, or **amplicon**, can miss the differences that separate close relatives.
+
+In the field study, a COX1 fragment matched a *Culex quinquefasciatus* reference perfectly. Several branches still fit, so the authors reported **the *Culex pipiens* complex**.
+
+![Four COX1 references. The diamond highlights the perfect match to Culex quinquefasciatus. The tree supported the Culex pipiens complex.](docs/culex-tree.png)
+
+*Selected branches adapted from [Lima-Cordón et al. (2025), Fig. 6A](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The illustration is AI-generated.*
+
+[See how a short fragment hides differences](docs/Mosquitoes.md#what-a-short-fragment-can-miss) · [Read the tree](docs/Phylogenetic-placement.md#three-barcodes-from-the-field)
+
+## Run the eight-sample demo
+
+On macOS or Linux, install [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Extract the ZIP or [clone the repository](docs/Getting-started.md#clone-the-repository). Open the folder containing `TaxonomyAssignmentPipeline.yml` in a terminal.
 
 ```sh
 conda env create -f TaxonomyAssignmentPipeline.yml
@@ -17,11 +33,11 @@ python -m vectreeid --demo --check
 python -m vectreeid --demo
 ```
 
-Open `results/demo/demo_ITS2.report.html` in a browser. Five samples have labels. Search for `S05` to see why its 38 reads fell below the cutoff.
+Open `results/demo/demo_ITS2.report.html` in a browser. The demo uses fictional counts. Five of eight samples receive a label. Search for `S05` to see why its 38 reads fell below the cutoff.
 
 ![Offline demo report showing all eight samples, the exclusion reason for S05 and the five assigned samples](docs/report.gif)
 
-[Static preview](docs/report.png) · [Expected sample table](examples/ITS2/expected.samples.tsv) · [Troubleshooting](docs/guide.md#troubleshooting)
+[Still image](docs/report.png) · [Examples](docs/Examples.md) · [Expected sample table](examples/ITS2/expected.samples.tsv) · [Troubleshooting](docs/guide.md#troubleshooting)
 
 ## Use your own data
 
@@ -33,12 +49,20 @@ python -m vectreeid data/COX1
 python -m vectreeid queries.fa --amplicon ITS2
 ```
 
-Use `*.samples.tsv` for one row per sample. Read `taxon_name` alongside `taxon_rank`. In the [published mosquito study](docs/Mosquitoes.md), even a 100% COX1 match left several species plausible.
+Start with `*.samples.tsv`. Read `taxon_name` and `taxon_rank` together. The [results guide](docs/Reading-results.md) explains how to trace an assignment to the supporting evidence.
 
-[How placement works](docs/Phylogenetic-placement.md) · [Species concepts](docs/Species-concepts.md) · [Illustrated results](docs/Field-results.md) · [Blood meals](docs/Cytb-and-16S.md) · [Plants](docs/Plant-DNA.md)
+## Explore the field study
+
+The [illustrated field guide](docs/Home.md) covers the paper’s wider survey, including the blood-meal and plant markers. The downloadable extension bundles COX1 and ITS2.
+
+| Question | Guide |
+| --- | --- |
+| Where did the samples come from? | [Sampling map and mosquito tree](docs/Biogeography.md) |
+| When do species share a barcode? | [Species concepts and gene histories](docs/Species-concepts.md) |
+| Which animals and plants did the team detect? | [Field results](docs/Field-results.md) · [Blood meals](docs/Cytb-and-16S.md) · [Plant DNA](docs/Plant-DNA.md) |
 
 ## About the extension
 
-Jason Travis Mohabir and Aina Zurita Martinez developed the [original VecTreeID](https://github.com/broadinstitute/VecTreeID) in the Neafsey Laboratory. This extension fixes COX1 tree parsing and ITS2 reference identifiers, bundles both reference sets and adds an offline report, sample audit and run checksums.
+Jason Travis Mohabir and Aina Zurita Martinez developed the [original VecTreeID](https://github.com/broadinstitute/VecTreeID) in the Neafsey Laboratory. This extension fixes COX1 tree parsing and ITS2 reference identifiers, bundles the reference sets and adds a searchable report, a sample audit and run checksums.
 
-[Changes from upstream](docs/guide.md#what-changed) · [Tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) · [Study methods and citation](docs/Study-notes.md)
+[Technical reference](docs/guide.md) · [Changes from upstream](docs/guide.md#what-changed) · [Tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) · [How to cite](docs/Study-notes.md#how-to-cite)

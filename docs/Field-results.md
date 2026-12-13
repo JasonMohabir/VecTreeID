@@ -10,7 +10,7 @@
 
 ## Read the four panels
 
-**A · Mosquito identity.** The authors assigned 99% of specimens to a taxonomic group. That includes assignments above species level. A COX1 sequence matched *Culex quinquefasciatus* perfectly, yet the placement supported only the [*Culex pipiens* complex](Mosquitoes.md). The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
+**A · Mosquito identity.** The authors assigned 99% of specimens to a taxonomic group. That includes assignments above species level. A COX1 fragment matched *Culex quinquefasciatus* perfectly. [The fragment left several branches plausible](Mosquitoes.md#what-the-culex-result-means), so the authors reported the *Culex pipiens* complex. The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
 
 **B · Vertebrate DNA.** Follow one column down the [cytb and 16S table](Cytb-and-16S.md). In the *Culex pipiens* complex the authors reported 138 human detections by cytb and 100 by 16S. A specimen can contribute to both counts. Human DNA was the most frequent vertebrate signal.
 

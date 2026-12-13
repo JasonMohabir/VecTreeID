@@ -1,6 +1,6 @@
 # Examples
 
-Run these from the project folder after [installation](Getting-started.md). The eight sample IDs and read counts are fictional. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. One sample can contain several ASVs.
+Run these from the project folder after [installation](Getting-started.md). The eight sample IDs and read counts are fictional. The previews show the current report design. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. One sample can contain several ASVs.
 
 ## 1. Find the three samples without labels
 
@@ -12,7 +12,7 @@ Open `results/demo/demo_ITS2.report.html`. Search for `S05`, clear the search, t
 
 ![The offline report filters eight rows by sample ID and assignment status.](report.gif)
 
-[Static view](report.png) · [All eight rows](../examples/ITS2/expected.samples.tsv)
+[Still image](report.png) · [All eight rows](../examples/ITS2/expected.samples.tsv)
 
 | ID | Input reads | What happened |
 | --- | ---: | --- |
