@@ -7,6 +7,9 @@ from itertools import chain
 import re
 
 
+_SEQUENCE = re.compile("[ACGTURYSWKMBDHVNX]+")
+
+
 @dataclass
 class InputBatch:
     sequences: dict[str, str]
@@ -36,7 +39,7 @@ def _read_fasta(path):
                 if not key or key in sequences:
                     raise ValueError(f"{path.name} line {number} has a blank or duplicate FASTA ID {key!r}")
                 lines = []
-            elif key is None or not re.fullmatch("[ACGTURYSWKMBDHVNX]+", line.upper()):
+            elif key is None or not _SEQUENCE.fullmatch(line.upper()):
                 raise ValueError(f"{path.name} line {number} is not a valid FASTA sequence line")
             else:
                 lines.append(line.upper())
@@ -96,12 +99,21 @@ def _read_table(path, flags, args):
     if not implicit and header[0] in flags:
         raise ValueError(f"{path.name} has an ambiguous sample heading or a missing count")
     columns = header if implicit else header[1:]
+    if not columns:
+        # A genuine zero-ASV table may contain only the sample ID column.
+        # A comma or space before a sequence instead suggests a misread file.
+        parts = re.split(r"[,;|\s]+", header[0])
+        if len(parts) > 1 and (parts[-1] in flags or re.search(r"[,;|]", header[0])):
+            raise ValueError(f"{path.name} appears to use the wrong delimiter. Separate columns with tabs.")
     if "" in columns or len(set(columns)) != len(columns):
         raise ValueError(f"{path.name} has blank or duplicate sequence columns")
     missing = set(columns).difference(flags)
     if missing:
         raise ValueError(f"{path.name} has {len(missing)} columns missing from ASVBimeras.txt. "
                          "Check the sample heading and input files.")
+    for column, seq in enumerate(columns, start=1 if implicit else 2):
+        if not _SEQUENCE.fullmatch(seq):
+            raise ValueError(f"{path.name} header column {column} contains invalid sequence characters")
 
     eligible = {seq for seq in columns if not flags[seq] and args.min_length <= len(seq) < args.max_length}
     totals, samples = Counter(), {}

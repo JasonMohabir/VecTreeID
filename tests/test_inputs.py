@@ -1,10 +1,13 @@
 """Input integrity, filter boundaries and per-sample accounting."""
 
+from contextlib import redirect_stderr
+from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 
+from vectreeid.cli import arguments
 from vectreeid.inputs import read_counts
 
 
@@ -32,8 +35,8 @@ class InputTests(unittest.TestCase):
                                                  ("007", "ASV_test_demo_2", 130)])
 
     def test_filter_status_and_totals(self):
-        self.flags.write_text("sequence\tbimera\nXXX\t0\nYYY\tF\nZZZ\tFalse\nTTT\t1\nXXXXX\tF\n")
-        self.table.write_text("sample\tXXX\tYYY\tZZZ\tTTT\tXXXXX\n"
+        self.flags.write_text("sequence\tbimera\nXXX\t0\nYYY\tF\nMMM\tFalse\nTTT\t1\nXXXXX\tF\n")
+        self.table.write_text("sample\tXXX\tYYY\tMMM\tTTT\tXXXXX\n"
                               "zero\t0\t0\t0\t0\t0\n"
                               "ineligible\t0\t0\t0\t10\t50\n"
                               "low_sample\t100\t0\t0\t0\t0\n"
@@ -57,6 +60,27 @@ class InputTests(unittest.TestCase):
         batch = read_counts(self.args)
         self.assertEqual(batch.samples, [])
         self.assertEqual(batch.sequences, {})
+
+    def test_sample_only_table_preserves_ids(self):
+        for heading in ("sample", "Sample ID", "Sample tag", '""'):
+            with self.subTest(heading=heading):
+                self.table.write_text(f"{heading}\n001\nsite 2\n")
+                batch = read_counts(self.args)
+                self.assertEqual([r["sample_id"] for r in batch.samples], ["001", "site 2"])
+                self.assertEqual([r["status"] for r in batch.samples], ["no_reads", "no_reads"])
+
+    def test_wrong_delimiter_is_not_a_zero_read_sample(self):
+        for sep in (",", " ", ";"):
+            with self.subTest(sep=sep), self.assertRaisesRegex(ValueError, "seqtab.*tabs"):
+                self.table.write_text(f"sample{sep}XXX\n001{sep}650\n")
+                read_counts(self.args)
+
+    def test_malformed_sequences_even_when_both_tables_agree(self):
+        for heading, column in (("sample\t", 2), ("", 1)):
+            with self.subTest(heading=heading), self.assertRaisesRegex(ValueError, f"seqtab.*column {column}"):
+                self.flags.write_text("sequence\tbimera\nX?X\tFALSE\n")
+                self.table.write_text(f"{heading}X?X\n001\t650\n")
+                read_counts(self.args)
 
     def test_wrong_column_counts(self):
         for table in ("sample\tXXX\nA\t100\t110\n", "XXX\tYYYY\nA\t100\n",
@@ -85,6 +109,23 @@ class InputTests(unittest.TestCase):
         self.assertEqual(batch.records, [("one", "one", 1), ("002", "002", 1)])
         self.assertEqual(batch.samples, [dict(sample_id=k, input_reads=None, retained_reads=None,
                                               status="retained") for k in ("one", "002")])
+
+    def test_fasta_warns_only_for_explicit_count_options(self):
+        base = ["--amplicon", "ITS2", "--input_fasta", str(self.table)]
+        with redirect_stderr(StringIO()) as warnings:
+            defaults = arguments(base)
+            custom = arguments(["--demo", "--min_sample_readcount", "0"])
+        self.assertEqual(warnings.getvalue(), "")
+        self.assertEqual((defaults.min_asv_readcount, defaults.min_sample_readcount), (100, 100))
+        self.assertEqual(custom.min_sample_readcount, 0)
+        with redirect_stderr(StringIO()) as warnings:
+            arguments(base + ["--min_asv_readcount", "100", "--min_sample_readcount", "0"])
+        self.assertEqual(len(warnings.getvalue().splitlines()), 1)
+        self.assertIn("--min_sample_readcount", warnings.getvalue())
+        self.assertIn("--min_asv_readcount", warnings.getvalue())
+        with redirect_stderr(StringIO()) as warnings:
+            arguments(base + ["--min_asv_readcount", "500"])
+        self.assertNotIn("--min_sample_readcount", warnings.getvalue())
 
     def test_malformed_fasta(self):
         self.args.input_fasta = self.table

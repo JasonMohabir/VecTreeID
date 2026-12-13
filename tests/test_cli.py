@@ -210,3 +210,78 @@ class CliTests(unittest.TestCase):
             rows = list(csv.DictReader(stream, delimiter="\t"))
         self.assertEqual([r["sample_id"] for r in rows], ["0007", "NA"])
         self.assertEqual([r["status"] for r in rows], ["sample_read_filter"] * 2)
+
+    def test_saved_matches_require_same_query_content(self):
+        self.cli("--blast_only")
+        new = "Y" * len(SEQ)
+        self.counts.write_text(f"sample\t{new}\n0007\t120\nNA\t130\n")
+        (self.root / "ASVBimeras.txt").write_text(f"sequence\tbimera\n{new}\tFalse\n")
+        with self.assertRaises(SystemExit):
+            self.cli("--blast_only")
+        self.assertIn("--run_blast", self.err.getvalue())
+        self.assertEqual(self.rows("asv_assignment")[0]["ASVSeq"], SEQ)
+
+    def test_changed_counts_can_reuse_identical_queries(self):
+        self.cli("--blast_only")
+        self.counts.write_text(f"sample\t{SEQ}\nA\t177\n")
+        self.cli("--blast_only")
+        self.assertEqual(self.rows()[0]["ASV_ReadCount"], "177")
+
+    def test_changed_placement_queries_rejected(self):
+        self.cli()
+        path = self.root / "demo_16S.run.json"
+        record = json.loads(path.read_text())
+        record["query_sha256"]["placement"] = "f" * 64
+        path.write_text(json.dumps(record))
+        with self.assertRaises(SystemExit):
+            self.cli()
+        self.assertIn("--run_tree", self.err.getvalue())
+
+    def test_reference_is_never_overwritten(self):
+        original = self.tax.read_bytes()
+        self.tax = self.root / "demo_16S.samples.tsv"
+        self.tax.write_bytes(original)
+        with self.assertRaises(SystemExit):
+            self.cli("--blast_only")
+        self.assertIn("--out", self.err.getvalue())
+        self.assertEqual(self.tax.read_bytes(), original)
+
+    def test_malformed_manifest_is_an_actionable_error(self):
+        path = self.root / "demo_16S.run.json"
+        for invalid in ["[]", "{", '{"parameters":[],"output_sha256":{}}', '{"reused_sha256":null}']:
+            path.write_text(invalid)
+            with self.subTest(invalid=invalid), self.assertRaises(SystemExit):
+                self.cli("--blast_only")
+            self.assertIn(path.name, self.err.getvalue())
+            self.assertIn("--run_blast", self.err.getvalue())
+
+    def test_input_hashes_preserved_with_duplicate_basenames(self):
+        folder = self.root / "references"
+        folder.mkdir()
+        self.tax = folder / self.counts.name
+        self.tax.write_bytes(pickle.dumps({"42": [("42", "Example", "species", 1)]}))
+        self.cli("--blast_only")
+        record = json.loads((self.root / "demo_16S.run.json").read_text())
+        self.assertEqual(len(set(record["input_sha256"].values())), 3)
+
+    def test_check_rejects_stale_query(self):
+        self.cli("--blast_only")
+        other = "Y" * len(SEQ)
+        self.counts.write_text(f"sample\t{other}\nsample_1\t200\n")
+        (self.root / "ASVBimeras.txt").write_text(f"sequence\tbimera\n{other}\tFalse\n")
+        with self.assertRaises(SystemExit):
+            self.cli("--blast_only", "--check")
+        self.assertIn("Queries changed", self.err.getvalue())
+
+    def test_previous_version_requires_unchanged_inputs(self):
+        self.cli("--blast_only")
+        path = self.root / "demo_16S.run.json"
+        old = json.loads(path.read_text())
+        del old["query_sha256"]
+        path.write_text(json.dumps(old))
+        self.cli("--blast_only")
+        path.write_text(json.dumps(old))
+        self.counts.write_text(f"sample\t{SEQ}\nsample_1\t201\n")
+        with self.assertRaises(SystemExit):
+            self.cli("--blast_only")
+        self.assertIn("--run_blast", self.err.getvalue())

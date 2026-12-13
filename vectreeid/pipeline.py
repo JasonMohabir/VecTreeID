@@ -23,7 +23,30 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def check_previous(args, stem, *, placement=False):
+def query_digest(queries):
+    """Bind saved results to both the IDs and the exact sequence strings."""
+    checksum = hashlib.sha256()
+    for key in sorted(queries):
+        checksum.update(f">{key}\n{queries[key]}\n".encode())
+    return checksum.hexdigest()
+
+
+def read_record(path, flag):
+    problem = f"Invalid run record {path.name}. Use a fresh --out directory and regenerate with {flag}."
+    try:
+        record = json.loads(path.read_text())
+    except ValueError as error:
+        raise ValueError(problem) from error
+    required = ("parameters", "output_sha256")
+    optional = ("reused_sha256", "query_sha256", "input_sha256")
+    if (not isinstance(record, dict)
+            or any(not isinstance(record.get(key), dict) for key in required)
+            or any(not isinstance(record.get(key, {}), dict) for key in optional)):
+        raise ValueError(problem)
+    return record
+
+
+def check_previous(args, stem, query_hash, *, placement=False):
     """Verify a requested intermediate and record its checksum, including legacy inputs."""
     out = args.working_directory
     if not placement and not args.run_blast:
@@ -42,7 +65,16 @@ def check_previous(args, stem, *, placement=False):
     checksum = digest(path)
     previous = out / f"{stem}.run.json"
     if previous.exists():
-        record = json.loads(previous.read_text())
+        record = read_record(previous, flag)
+        if "query_sha256" in record:
+            key = "placement" if placement else "blast"
+            if record["query_sha256"].get(key) != query_hash:
+                raise ValueError(f"Queries changed since {filename} was saved. Regenerate with {flag}.")
+        else:
+            # Older records lack per-stage hashes. Require unchanged original inputs.
+            hashes = record.get("input_sha256", {})
+            if any(hashes.get(p.name) != digest(p) for p in input_paths(args)):
+                raise ValueError(f"Cannot verify saved queries for {filename}. Regenerate with {flag}.")
         known = {**record.get("reused_sha256", {}), **record["output_sha256"]}
         if option and record["parameters"].get(option) != getattr(args, option):
             raise ValueError(f"--{option} changed. Regenerate {filename} with {flag}.")
@@ -76,7 +108,8 @@ def placement_table(args, prefix, queries, taxonomy):
 
 
 def assignments(args, data, prefix):
-    reused = check_previous(args, prefix.name) if data.sequences else {}
+    hashes = {"blast": query_digest(data.sequences)}
+    reused = check_previous(args, prefix.name, hashes["blast"]) if data.sequences else {}
     if data.sequences:
         print("Searching the reference database…" if args.run_blast else "Reading saved matches…", flush=True)
     stats = parse_blast(execute_blast(args, prefix, data.sequences), data.sequences)
@@ -86,7 +119,8 @@ def assignments(args, data, prefix):
                      & (passed["percent identity"] > args.min_identity)]
     queries = {key: data.sequences[key] for key in passed["query id"].unique()}
     if queries and not args.blast_only:
-        reused.update(check_previous(args, prefix.name, placement=True))
+        hashes["placement"] = query_digest(queries)
+        reused.update(check_previous(args, prefix.name, hashes["placement"], placement=True))
     if queries:
         print("Reading reference lineages…", flush=True)
     taxonomy = load_taxonomy(args) if queries else {}
@@ -113,7 +147,7 @@ def assignments(args, data, prefix):
               f"{len(batch)} batch rows written",
               f"{n_assigned} of {len(rows)} samples received at least one assignment"]
     Path(f"{prefix}.asv.summary.txt").write_text("\n".join(notes) + "\n")
-    return rows, notes, reused
+    return rows, notes, reused, hashes
 
 
 def input_paths(args):
@@ -122,7 +156,7 @@ def input_paths(args):
     return [args.dada2_directory / f"{args.amplicon}_seqtab.tsv", args.dada2_directory / "ASVBimeras.txt"]
 
 
-def manifest(args, rows, prefix, start):
+def source_files(args):
     sources = input_paths(args)
     if args.bundled:
         sources.extend([REFERENCES / "taxonomy.zip", REFERENCES / (
@@ -130,7 +164,25 @@ def manifest(args, rows, prefix, start):
     else:
         sources.append(args.taxonomy_dictionary_path)
     sources.extend(p for p in (args.reference_msa, args.reference_tree) if p)
-    sources = set(sources)
+    return list(dict.fromkeys(sources))
+
+
+def input_hashes(paths):
+    # Different directories can contain identically named files. Do not disclose absolute paths.
+    counts = Counter(p.name for p in paths)
+    return {p.name if counts[p.name] == 1 else f"{i}/{p.name}": digest(p)
+            for i, p in enumerate(paths, 1) if p.is_file()}
+
+
+def protect_sources(sources, stage, destination):
+    existing = {p.resolve() for p in sources if p.is_file()}
+    for item in stage.iterdir():
+        target = destination / item.name
+        if target.exists() and any(target.samefile(p) for p in existing):
+            raise ValueError(f"Results would overwrite an input or reference at {target}. Choose another --out.")
+
+
+def manifest(args, rows, prefix, start):
     return {
         "extension_version": __version__, "python": sys.version.split()[0], "pandas": pd.__version__,
         "completed_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -138,7 +190,7 @@ def manifest(args, rows, prefix, start):
         "parameters": {key: value.name if isinstance(value, Path) else value for key, value in vars(args).items()
                        if key not in {"input", "working_directory", "temp_dir", "cache_dir", "dada2_directory"}},
         "sample_status_counts": Counter(r["status"] for r in rows),
-        "input_sha256": {p.name: digest(p) for p in sources if p.is_file()},
+        "input_sha256": input_hashes(source_files(args)),
         "output_sha256": {p.name: digest(p) for p in sorted(prefix.parent.iterdir()) if p.is_file()},
     }
 
@@ -177,14 +229,13 @@ def run(args, data):
     print(f"VecTreeID {__version__}  |  {args.amplicon}  |  {mode}  |  {len(data.samples)} samples", flush=True)
     with tempfile.TemporaryDirectory(dir=out) as stage:
         prefix = Path(stage) / stem
-        rows, notes, reused = assignments(args, data, prefix)
+        rows, notes, reused, hashes = assignments(args, data, prefix)
         write_report(prefix, rows, args)
         record = manifest(args, rows, prefix, start)
         record["reused_sha256"] = reused
+        record["query_sha256"] = hashes
         Path(f"{prefix}.run.json").write_text(json.dumps(record, indent=2, sort_keys=True) + "\n")
-        inputs = {p.resolve() for p in input_paths(args)}
-        if any((out / p.name).resolve() in inputs for p in prefix.parent.iterdir()):
-            raise ValueError("Results would overwrite an input. Choose a different --out directory.")
+        protect_sources(source_files(args), prefix.parent, out)
         publish(prefix, out)
     print("\n".join(notes))
     print(f"Sample table  {out / stem}.samples.tsv\nReport        {out / stem}.report.html")

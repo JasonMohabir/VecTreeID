@@ -51,8 +51,8 @@ def arguments(argv=None):
     thresholds = parser.add_argument_group("Filtering and reporting")
     thresholds.add_argument("--min_length", type=int, help="Minimum DADA2 length, inclusive")
     thresholds.add_argument("--max_length", type=int, help="Upper DADA2 length bound, exclusive")
-    thresholds.add_argument("--min_asv_readcount", type=int, default=100, help="ASV count must exceed this")
-    thresholds.add_argument("--min_sample_readcount", type=int, default=100, help="Sample count must exceed this")
+    thresholds.add_argument("--min_asv_readcount", type=int, help="DADA2 ASV count must exceed this (default 100)")
+    thresholds.add_argument("--min_sample_readcount", type=int, help="DADA2 sample count must exceed this (default 100)")
     thresholds.add_argument("--max_target_seq", type=int, default=150, help="BLAST target limit")
     thresholds.add_argument("--max_haplotypes_per_sample", type=int, default=1, help="Maximum rows per sample")
     for key, value in [("artefact_cutoff", 0.80), ("min_coverage", 0.95), ("min_identity", 0.97),
@@ -61,6 +61,13 @@ def arguments(argv=None):
     args = parser.parse_args(argv)
     resolve_input(parser, args)
     resolve_options(parser, args)
+    count_flags = ("min_asv_readcount", "min_sample_readcount")
+    supplied = [f"--{key}" for key in count_flags if getattr(args, key) is not None]
+    if args.input_fasta and supplied:
+        print(f"VecTreeID warning: FASTA has no read counts. Ignoring {', '.join(supplied)}.", file=sys.stderr)
+    for key in count_flags:
+        if getattr(args, key) is None:
+            setattr(args, key, 100)
     return args
 
 
@@ -160,6 +167,9 @@ def main(argv=None):
             from .preflight import check
             plan = check(args, batch, REFERENCES)
         if args.check:
+            if batch.sequences and not args.run_blast:
+                from .pipeline import check_previous, query_digest
+                check_previous(args, f"{args.name}_{args.amplicon}", query_digest(batch.sequences))
             for line in plan:
                 print(line)
             print("Check complete. No analysis was run.")
