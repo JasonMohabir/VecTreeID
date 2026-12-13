@@ -6,7 +6,7 @@ In [§3.5 of the VecTreeID paper](https://doi.org/10.1111/1755-0998.14088), the 
 
 ## Four wild mammals
 
-![Capybara, southern pudu, red brocket deer and Central American agouti. The southern pudu label requires geographic verification.](wildlife.jpg)
+![Capybara, southern pudu, male red brocket deer with two short spike antlers, and Central American agouti. The southern pudu label requires geographic verification.](wildlife.jpg)
 
 The species names below come from the **article text**. Figure 5C uses broader groups. The drawings illustrate the reported names. They are neither vouchers nor independent evidence of an animal's presence.
 
