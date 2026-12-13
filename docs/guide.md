@@ -103,7 +103,7 @@ For an existing installation, supply a trusted `--taxonomy_dictionary_path` and 
 | Create a new alignment and placement | `--run_msa --reference_msa PATH --run_tree --reference_tree PATH` |
 | Place using an existing alignment | `--run_tree --reference_tree PATH` |
 
-With explicit resources, omitting a stage flag requests its saved output. Use the same inputs, names, references and settings. Saved matches use `<name>_<marker>.blastn`. Version 0.2.1 records separate checksums for the query IDs and sequences used at the search and placement stages. A change to counts alone can reuse saved results if the stage receives the same queries. For older run records without these checksums, the original input files must match. Placements use `<name>_<marker>.epa_result.jplace` with a fallback to the original `epa_result.jplace`. Older caches without a run record have limited provenance. Regenerate them whenever their origin is uncertain.
+With explicit resources, omitting a stage flag requests its saved output. Use the same inputs, names, references and settings. Saved matches use `<name>_<marker>.blastn`. VecTreeID records separate checksums for the query IDs and sequences used at the search and placement stages. A change to counts alone can reuse saved results if the stage receives the same queries. For older run records without these checksums, the original input files must match. Placements use `<name>_<marker>.epa_result.jplace` with a fallback to the original `epa_result.jplace`. Older caches without a run record have limited provenance. Regenerate them whenever their origin is uncertain.
 
 ### Changes for downstream scripts
 
@@ -153,6 +153,6 @@ This extension builds on [Broad Institute VecTreeID at b95c0bb](https://github.c
 
 Run `python -m unittest discover -s tests -v` in the activated environment. Tests cover input parsing, exclusions, exact ranking, ties, missing dictionary entries, cached-file integrity, failed reruns, the demo, and real invocations of BLAST, MAFFT and EPA-ng with fictional fixtures.
 
-The [automated test run](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) checks a clean Linux installation. The demo test compares all eight rows to the expected table, including unassigned samples.
+The [automated tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) build one ZIP and verify its checksum on Linux and Apple Silicon macOS. Each runner installs from the extracted archive in a fresh environment. The demo test compares all eight rows to the expected table, including unassigned samples.
 
 Catalog self-checks verify that known entries can be read and assigned. Independent labeled samples are needed to measure accuracy and assess the effect of missing or ambiguous references.

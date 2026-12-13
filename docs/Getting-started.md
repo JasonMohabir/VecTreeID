@@ -4,9 +4,9 @@ The demo uses fictional sample counts and four sequences from the bundled ITS2 c
 
 ## Get the files
 
-Install [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Use a macOS or Linux terminal. Download the [0.2.1 ZIP](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.1/VecTreeID-0.2.1.zip), extract it and open the `VecTreeID` folder in your terminal. Keep the package, examples and databases together.
+Install [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Use a macOS or Linux terminal. Download the [0.2.2 ZIP](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip), extract it and open the `VecTreeID` folder in your terminal. Keep the package, examples and databases together.
 
-The ZIP contains the released software. The [online field guide](https://github.com/JasonMohabir/VecTreeID/wiki) includes newer figures. The report preview shows the current main branch. The release uses an earlier layout.
+The ZIP includes the [field guide](Home.md), references, tests and an example. To verify the download, save [SHA256SUMS](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/SHA256SUMS) beside the ZIP and run `shasum -a 256 -c SHA256SUMS` in that folder. The result should end in `OK`.
 
 ### Clone the repository
 
@@ -27,7 +27,7 @@ conda activate VecTreeID
 python -m vectreeid --version
 ```
 
-In a new terminal, return to the project folder and run `conda activate VecTreeID` again. The published ZIP should print `VecTreeID extension 0.2.1`.
+In a new terminal, return to the project folder and run `conda activate VecTreeID` again. The published ZIP should print `VecTreeID extension 0.2.2`.
 
 ## Check and run
 

@@ -3,3 +3,5 @@ __pycache__/
 .vectreeid-cache/
 results/
 .DS_Store
+
+/dist/

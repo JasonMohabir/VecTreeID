@@ -7,7 +7,7 @@
 
 ## A field guide to DNA barcodes
 
-[Quick start](Getting-started.md) · [Read a report](Reading-results.md) · [Field results](Field-results.md) · [Sampling map and mosquito tree](Biogeography.md)
+[Download v0.2.2 (.zip)](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip) · [Quick start](Getting-started.md) · [Read a report](Reading-results.md) · [Field results](Field-results.md) · [Sampling map](Biogeography.md)
 
 **What does a perfect match tell us?** It tells us that every aligned base agrees. To name a species, we also need to know whether that stretch of DNA separates it from its closest relatives.
 

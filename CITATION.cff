@@ -1,11 +1,67 @@
 cff-version: 1.2.0
-message: "Please cite the extension version you used and the original VecTreeID study (https://doi.org/10.1111/1755-0998.14088)."
+message: "Please cite the version of Jason T. Mohabir’s extension you used and the original VecTreeID study (https://doi.org/10.1111/1755-0998.14088)."
 title: "VecTreeID extension for COX1 and ITS2 barcode assignment"
 type: software
 authors:
   - family-names: Mohabir
     given-names: Jason T.
-version: "0.2.1"
-date-released: 2026-12-12
+    orcid: "https://orcid.org/0000-0001-5300-9824"
+version: "0.2.2"
+date-released: 2026-12-13
 repository-code: "https://github.com/JasonMohabir/VecTreeID"
-url: "https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.1"
+url: "https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.2"
+references:
+  - type: article
+    scope: "Original VecTreeID method and field study"
+    title: >-
+      A Short‐Read Amplicon Sequencing Protocol and Bioinformatic Pipeline for
+      Ecological Surveillance of Dipteran Disease Vectors
+    authors:
+      - family-names: Lima‐Cordón
+        given-names: Raquel
+        orcid: "https://orcid.org/0000-0003-0697-3594"
+      - family-names: Mohabir
+        given-names: Jason Travis
+        orcid: "https://orcid.org/0000-0001-5300-9824"
+      - family-names: Sooklall
+        given-names: Mohini
+      - family-names: Zurita
+        given-names: Aina Martinez
+      - family-names: Shieh
+        given-names: Meg
+      - family-names: Knox
+        given-names: Cheyenne
+      - family-names: Gobran
+        given-names: Sabrina
+      - family-names: Johnson
+        given-names: Zachary
+      - family-names: Laws
+        given-names: Margaret
+      - family-names: Panchal
+        given-names: Ruchit
+        orcid: "https://orcid.org/0000-0002-4664-4501"
+      - family-names: Niles‐Robin
+        given-names: Reza
+      - family-names: Cox
+        given-names: Horace
+      - family-names: Grillet
+        given-names: Maria Eugenia
+      - family-names: Moreno
+        given-names: Jorge E.
+      - family-names: Herrera
+        given-names: Socrates
+      - family-names: Quinones
+        given-names: Martha
+      - family-names: Early
+        given-names: Angela M.
+      - family-names: Tennessen
+        given-names: Jacob A.
+      - family-names: Neafsey
+        given-names: Daniel E.
+    notes: "Raquel Lima‐Cordón, Jason Travis Mohabir and Mohini Sooklall are co‐first authors."
+    journal: Molecular Ecology Resources
+    year: 2025
+    volume: 25
+    issue: 6
+    start: e14088
+    doi: "10.1111/1755-0998.14088"

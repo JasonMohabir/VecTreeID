@@ -6,7 +6,7 @@
 **DNA barcode identification for mosquitoes and other flies**<br>
 Extension developed by **Jason T. Mohabir**
 
-[Download 0.2.1](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.1/VecTreeID-0.2.1.zip) · [Quick start](docs/Getting-started.md) · [Field guide](https://github.com/JasonMohabir/VecTreeID/wiki) · [Paper](https://doi.org/10.1111/1755-0998.14088)
+[Download v0.2.2 (.zip)](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip) · [Quick start](docs/Getting-started.md) · [Field guide](https://github.com/JasonMohabir/VecTreeID/wiki) · [Paper](https://doi.org/10.1111/1755-0998.14088) · [Cite](docs/Study-notes.md#how-to-cite)
 
 VecTreeID assigns taxonomic names to sequences from DADA2 tables or FASTA files. It uses **phylogenetic placement for COX1** and **sequence similarity for ITS2**, one marker per run. The offline report keeps every sample ID and explains missing assignments.
 
@@ -65,4 +65,4 @@ The [illustrated field guide](docs/Home.md) covers the paper’s wider survey, i
 
 Jason Travis Mohabir and Aina Zurita Martinez developed the [original VecTreeID](https://github.com/broadinstitute/VecTreeID) in the Neafsey Laboratory. This extension fixes COX1 tree parsing and ITS2 reference identifiers, bundles the reference sets and adds a searchable report, a sample audit and run checksums.
 
-[Technical reference](docs/guide.md) · [Changes from upstream](docs/guide.md#what-changed) · [Tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) · [How to cite](docs/Study-notes.md#how-to-cite)
+[Technical reference](docs/guide.md) · [Changes from upstream](docs/guide.md#what-changed) · [Tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) · [Release notes](https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.2)

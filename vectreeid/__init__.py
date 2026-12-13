@@ -2,6 +2,6 @@
 
 from pathlib import Path
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCES = ROOT / "reference_databases"

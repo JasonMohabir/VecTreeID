@@ -43,7 +43,7 @@ These weights depend on the alignment, reference tree and model. If a close rela
 
 ## How VecTreeID turns edges into a name
 
-In bundled COX1 runs, EPA-ng returns a filtered set of placements. Version 0.2.1 requests cumulative weight 0.99 and caps the output at 50 placements. Filtering and the cap can leave less weight in the file. **0.99 is a retention setting. It gives no guarantee of 99% species accuracy.**
+In bundled COX1 runs, EPA-ng returns a filtered set of placements. The bundled configuration requests cumulative weight 0.99 and caps the output at 50 placements. Filtering and the cap can leave less weight in the file. **0.99 is a retention setting. It gives no guarantee of 99% species accuracy.**
 
 For each returned edge, VecTreeID collects the reference tips below that edge. An internal edge can contribute several tips even if it is the only retained placement. The program looks up their taxonomic lineages and reports the deepest entry they share. This is a taxonomic summary of the retained tips. The monophyly check is reported separately.
 

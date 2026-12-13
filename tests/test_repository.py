@@ -63,6 +63,19 @@ class RepositoryTests(unittest.TestCase):
         versions = re.findall(r"""^version:[ \t]*["']?([^"'\s]+)""", citation, re.M)
         self.assertEqual(versions, [__version__])
 
+    def test_release_links(self):
+        release = f"https://github.com/JasonMohabir/VecTreeID/releases"
+        download = f"{release}/download/v{__version__}"
+        tag = f"{release}/tag/v{__version__}"
+        for name in ("README.md", "docs/Home.md", "docs/Getting-started.md"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(f"{download}/VecTreeID-{__version__}.zip", text, name)
+        guide = (ROOT / "docs/Getting-started.md").read_text(encoding="utf-8")
+        self.assertIn(f"{download}/SHA256SUMS", guide)
+        self.assertIn(f"VecTreeID extension {__version__}", guide)
+        for name in ("CITATION.cff", "docs/Study-notes.md", "README.md"):
+            self.assertIn(tag, (ROOT / name).read_text(encoding="utf-8"), name)
+
     def test_local_links_and_images(self):
         pages = {}
         for pattern in ("*.md", "docs/**/*.md", "examples/**/*.md"):
