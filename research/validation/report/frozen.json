@@ -1,0 +1,20 @@
+{
+  "gappa": null,
+  "information": {
+    "cutoff": 0.9845859650520151,
+    "calls": 6,
+    "correct": 6,
+    "missing_calls": 0,
+    "precision": 1.0,
+    "coverage": 0.004858299595141701
+  },
+  "agreement": null,
+  "separation": {
+    "cutoff": 21.0,
+    "calls": 106,
+    "correct": 106,
+    "missing_calls": 0,
+    "precision": 1.0,
+    "coverage": 0.08582995951417004
+  }
+}

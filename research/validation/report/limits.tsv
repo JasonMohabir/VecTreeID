@@ -1,0 +1,321 @@
+panel	arm	method	n	floor_calls	condition	cutoff	calls	correct	missing_calls	precision	coverage
+independent	release	gappa	817	530	at_99						
+independent	release	gappa	817	530	at_98						
+independent	release	gappa	817	530	at_95	0.4842	621	590	3	0.9500805152979066	0.7600979192166463
+independent	release	gappa	817	530	keep_coverage	0.6857	546	520	1	0.9523809523809523	0.6682986536107711
+independent	release	information	817	530	at_99	0.990746380679018	30	30	0	1.0	0.03671970624235006
+independent	release	information	817	530	at_98	0.990746380679018	30	30	0	1.0	0.03671970624235006
+independent	release	information	817	530	at_95	0.8948190525352919	135	129	1	0.9555555555555556	0.16523867809057527
+independent	release	information	817	530	keep_coverage	0.22883007974496591	556	494	5	0.8884892086330936	0.6805385556915544
+independent	release	agreement	817	530	at_99						
+independent	release	agreement	817	530	at_98						
+independent	release	agreement	817	530	at_95						
+independent	release	agreement	817	530	keep_coverage	0.2976743230371481	572	522	2	0.9125874125874126	0.7001223990208079
+independent	release	separation	817	530	at_99	37.0	22	22	0	1.0	0.02692778457772338
+independent	release	separation	817	530	at_98	37.0	22	22	0	1.0	0.02692778457772338
+independent	release	separation	817	530	at_95	1.0	541	515	1	0.9519408502772643	0.6621787025703795
+independent	release	separation	817	530	keep_coverage	1.0	541	515	1	0.9519408502772643	0.6621787025703795
+independent	refit	gappa	817	530	at_99						
+independent	refit	gappa	817	530	at_98						
+independent	refit	gappa	817	530	at_95	0.4924	627	596	3	0.9505582137161085	0.7674418604651163
+independent	refit	gappa	817	530	keep_coverage	0.7393	547	521	1	0.9524680073126143	0.6695226438188494
+independent	refit	information	817	530	at_99	0.990746380679018	30	30	0	1.0	0.03671970624235006
+independent	refit	information	817	530	at_98	0.990746380679018	30	30	0	1.0	0.03671970624235006
+independent	refit	information	817	530	at_95	0.8948190525352919	135	129	1	0.9555555555555556	0.16523867809057527
+independent	refit	information	817	530	keep_coverage	0.22883007974496591	556	494	5	0.8884892086330936	0.6805385556915544
+independent	refit	agreement	817	530	at_99						
+independent	refit	agreement	817	530	at_98						
+independent	refit	agreement	817	530	at_95						
+independent	refit	agreement	817	530	keep_coverage	0.2976743230371481	585	545	2	0.9316239316239316	0.7160342717258262
+independent	refit	separation	817	530	at_99	37.0	22	22	0	1.0	0.02692778457772338
+independent	refit	separation	817	530	at_98	37.0	22	22	0	1.0	0.02692778457772338
+independent	refit	separation	817	530	at_95	1.0	526	500	1	0.9505703422053232	0.6438188494492044
+independent	refit	separation	817	530	keep_coverage						
+independent	backed	gappa	817	530	at_99						
+independent	backed	gappa	817	530	at_98						
+independent	backed	gappa	817	530	at_95	0.3761	660	627	2	0.95	0.8078335373317014
+independent	backed	gappa	817	530	keep_coverage	0.4678	635	606	1	0.9543307086614173	0.7772337821297429
+independent	backed	information	817	530	at_99	0.9905920157382833	28	28	0	1.0	0.03427172582619339
+independent	backed	information	817	530	at_98	0.9905920157382833	28	28	0	1.0	0.03427172582619339
+independent	backed	information	817	530	at_95	0.8870346684931636	140	133	1	0.95	0.17135862913096694
+independent	backed	information	817	530	keep_coverage	0.1699819112806077	672	526	9	0.7827380952380952	0.8225214198286414
+independent	backed	agreement	817	530	at_99						
+independent	backed	agreement	817	530	at_98						
+independent	backed	agreement	817	530	at_95						
+independent	backed	agreement	817	530	keep_coverage	0.2833031854676795	562	521	2	0.9270462633451957	0.6878824969400245
+independent	backed	separation	817	530	at_99	37.0	21	21	0	1.0	0.025703794369645042
+independent	backed	separation	817	530	at_98	37.0	21	21	0	1.0	0.025703794369645042
+independent	backed	separation	817	530	at_95	1.0	529	503	1	0.9508506616257089	0.6474908200734394
+independent	backed	separation	817	530	keep_coverage						
+independent	extended	gappa	817	530	at_99						
+independent	extended	gappa	817	530	at_98						
+independent	extended	gappa	817	530	at_95	0.3441	674	641	0	0.9510385756676558	0.824969400244798
+independent	extended	gappa	817	530	keep_coverage	0.7905	569	543	0	0.9543057996485061	0.6964504283965728
+independent	extended	information	817	530	at_99	0.9748315432566448	31	31	0	1.0	0.037943696450428395
+independent	extended	information	817	530	at_98	0.8572166608675128	265	260	0	0.9811320754716981	0.3243574051407589
+independent	extended	information	817	530	at_95	0.8537495035278432	266	260	0	0.9774436090225563	0.32558139534883723
+independent	extended	information	817	530	keep_coverage	0.2242815705479042	591	464	3	0.7851099830795262	0.7233782129742962
+independent	extended	agreement	817	530	at_99						
+independent	extended	agreement	817	530	at_98						
+independent	extended	agreement	817	530	at_95						
+independent	extended	agreement	817	530	keep_coverage	0.2979754942665686	540	509	0	0.9425925925925925	0.6609547123623011
+independent	extended	separation	817	530	at_99	16.0	281	279	0	0.9928825622775801	0.34394124847001223
+independent	extended	separation	817	530	at_98	16.0	281	279	0	0.9928825622775801	0.34394124847001223
+independent	extended	separation	817	530	at_95	1.0	568	541	0	0.9524647887323944	0.6952264381884945
+independent	extended	separation	817	530	keep_coverage	1.0	568	541	0	0.9524647887323944	0.6952264381884945
+independent	traceable	gappa	817	530	at_99						
+independent	traceable	gappa	817	530	at_98						
+independent	traceable	gappa	817	530	at_95						
+independent	traceable	gappa	817	530	keep_coverage	0.973	567	499	58	0.8800705467372134	0.6940024479804161
+independent	traceable	information	817	530	at_99	0.9853558692003885	132	132	0	1.0	0.16156670746634028
+independent	traceable	information	817	530	at_98	0.9853558692003885	132	132	0	1.0	0.16156670746634028
+independent	traceable	information	817	530	at_95	0.9853558692003885	132	132	0	1.0	0.16156670746634028
+independent	traceable	information	817	530	keep_coverage	0.8481453884318018	534	471	53	0.8820224719101124	0.653610771113831
+independent	traceable	agreement	817	530	at_99						
+independent	traceable	agreement	817	530	at_98						
+independent	traceable	agreement	817	530	at_95						
+independent	traceable	agreement	817	530	keep_coverage	0.8850526315789474	545	476	59	0.8733944954128441	0.6670746634026927
+independent	traceable	separation	817	530	at_99	55.0	2	2	0	1.0	0.0024479804161566705
+independent	traceable	separation	817	530	at_98	55.0	2	2	0	1.0	0.0024479804161566705
+independent	traceable	separation	817	530	at_95	48.0	135	132	3	0.9777777777777777	0.16523867809057527
+independent	traceable	separation	817	530	keep_coverage	6.0	554	490	57	0.8844765342960289	0.6780905752753978
+voucher	release	gappa	55	22	at_99	0.5838	24	24	0	1.0	0.43636363636363634
+voucher	release	gappa	55	22	at_98	0.5838	24	24	0	1.0	0.43636363636363634
+voucher	release	gappa	55	22	at_95	0.5039	26	25	1	0.9615384615384616	0.4727272727272727
+voucher	release	gappa	55	22	keep_coverage	0.5838	24	24	0	1.0	0.43636363636363634
+voucher	release	information	55	22	at_99	0.4756293590482027	22	22	0	1.0	0.4
+voucher	release	information	55	22	at_98	0.4756293590482027	22	22	0	1.0	0.4
+voucher	release	information	55	22	at_95	0.2629778936776529	23	22	0	0.9565217391304348	0.41818181818181815
+voucher	release	information	55	22	keep_coverage	0.4756293590482027	22	22	0	1.0	0.4
+voucher	release	agreement	55	22	at_99	0.7927155984136712	21	21	0	1.0	0.38181818181818183
+voucher	release	agreement	55	22	at_98	0.7927155984136712	21	21	0	1.0	0.38181818181818183
+voucher	release	agreement	55	22	at_95	0.43829648946275485	22	21	0	0.9545454545454546	0.4
+voucher	release	agreement	55	22	keep_coverage	0.43829648946275485	22	21	0	0.9545454545454546	0.4
+voucher	release	separation	55	22	at_99	2.0	22	22	0	1.0	0.4
+voucher	release	separation	55	22	at_98	2.0	22	22	0	1.0	0.4
+voucher	release	separation	55	22	at_95	2.0	22	22	0	1.0	0.4
+voucher	release	separation	55	22	keep_coverage	2.0	22	22	0	1.0	0.4
+voucher	refit	gappa	55	22	at_99	0.588	25	25	0	1.0	0.45454545454545453
+voucher	refit	gappa	55	22	at_98	0.588	25	25	0	1.0	0.45454545454545453
+voucher	refit	gappa	55	22	at_95	0.5455	26	25	1	0.9615384615384616	0.4727272727272727
+voucher	refit	gappa	55	22	keep_coverage	0.588	25	25	0	1.0	0.45454545454545453
+voucher	refit	information	55	22	at_99	0.4756293590482027	22	22	0	1.0	0.4
+voucher	refit	information	55	22	at_98	0.4756293590482027	22	22	0	1.0	0.4
+voucher	refit	information	55	22	at_95	0.2629778936776529	23	22	0	0.9565217391304348	0.41818181818181815
+voucher	refit	information	55	22	keep_coverage	0.4756293590482027	22	22	0	1.0	0.4
+voucher	refit	agreement	55	22	at_99	0.7927155984136712	21	21	0	1.0	0.38181818181818183
+voucher	refit	agreement	55	22	at_98	0.7927155984136712	21	21	0	1.0	0.38181818181818183
+voucher	refit	agreement	55	22	at_95	0.43829648946275485	22	21	0	0.9545454545454546	0.4
+voucher	refit	agreement	55	22	keep_coverage	0.43829648946275485	22	21	0	0.9545454545454546	0.4
+voucher	refit	separation	55	22	at_99	2.0	22	22	0	1.0	0.4
+voucher	refit	separation	55	22	at_98	2.0	22	22	0	1.0	0.4
+voucher	refit	separation	55	22	at_95	2.0	22	22	0	1.0	0.4
+voucher	refit	separation	55	22	keep_coverage	2.0	22	22	0	1.0	0.4
+voucher	backed	gappa	55	22	at_99	0.4678	26	26	0	1.0	0.4727272727272727
+voucher	backed	gappa	55	22	at_98	0.4678	26	26	0	1.0	0.4727272727272727
+voucher	backed	gappa	55	22	at_95	0.4609	27	26	0	0.9629629629629629	0.4909090909090909
+voucher	backed	gappa	55	22	keep_coverage	0.4678	26	26	0	1.0	0.4727272727272727
+voucher	backed	information	55	22	at_99	0.6155662244369733	21	21	0	1.0	0.38181818181818183
+voucher	backed	information	55	22	at_98	0.6155662244369733	21	21	0	1.0	0.38181818181818183
+voucher	backed	information	55	22	at_95	0.4755775877882893	23	22	0	0.9565217391304348	0.41818181818181815
+voucher	backed	information	55	22	keep_coverage	0.4755775877882893	23	22	0	0.9565217391304348	0.41818181818181815
+voucher	backed	agreement	55	22	at_99	0.7926293129804822	21	21	0	1.0	0.38181818181818183
+voucher	backed	agreement	55	22	at_98	0.7926293129804822	21	21	0	1.0	0.38181818181818183
+voucher	backed	agreement	55	22	at_95	0.39176398185989175	23	22	0	0.9565217391304348	0.41818181818181815
+voucher	backed	agreement	55	22	keep_coverage	0.39176398185989175	23	22	0	0.9565217391304348	0.41818181818181815
+voucher	backed	separation	55	22	at_99	2.0	22	22	0	1.0	0.4
+voucher	backed	separation	55	22	at_98	2.0	22	22	0	1.0	0.4
+voucher	backed	separation	55	22	at_95	2.0	22	22	0	1.0	0.4
+voucher	backed	separation	55	22	keep_coverage	2.0	22	22	0	1.0	0.4
+voucher	extended	gappa	55	22	at_99	0.5225	30	30	0	1.0	0.5454545454545454
+voucher	extended	gappa	55	22	at_98	0.5225	30	30	0	1.0	0.5454545454545454
+voucher	extended	gappa	55	22	at_95	0.5225	30	30	0	1.0	0.5454545454545454
+voucher	extended	gappa	55	22	keep_coverage	0.5225	30	30	0	1.0	0.5454545454545454
+voucher	extended	information	55	22	at_99	0.6301482962418538	25	25	0	1.0	0.45454545454545453
+voucher	extended	information	55	22	at_98	0.6301482962418538	25	25	0	1.0	0.45454545454545453
+voucher	extended	information	55	22	at_95	0.3398308949256121	28	27	0	0.9642857142857143	0.509090909090909
+voucher	extended	information	55	22	keep_coverage	0.6301482962418538	25	25	0	1.0	0.45454545454545453
+voucher	extended	agreement	55	22	at_99	0.7774953371522778	26	26	0	1.0	0.4727272727272727
+voucher	extended	agreement	55	22	at_98	0.7774953371522778	26	26	0	1.0	0.4727272727272727
+voucher	extended	agreement	55	22	at_95	0.3915194820665303	28	27	0	0.9642857142857143	0.509090909090909
+voucher	extended	agreement	55	22	keep_coverage	0.7774953371522778	26	26	0	1.0	0.4727272727272727
+voucher	extended	separation	55	22	at_99	2.0	27	27	0	1.0	0.4909090909090909
+voucher	extended	separation	55	22	at_98	2.0	27	27	0	1.0	0.4909090909090909
+voucher	extended	separation	55	22	at_95	2.0	27	27	0	1.0	0.4909090909090909
+voucher	extended	separation	55	22	keep_coverage	2.0	27	27	0	1.0	0.4909090909090909
+voucher	traceable	gappa	55	22	at_99						
+voucher	traceable	gappa	55	22	at_98						
+voucher	traceable	gappa	55	22	at_95						
+voucher	traceable	gappa	55	22	keep_coverage	0.4092	34	26	8	0.7647058823529411	0.6181818181818182
+voucher	traceable	information	55	22	at_99	0.9952280517740951	6	6	0	1.0	0.10909090909090909
+voucher	traceable	information	55	22	at_98	0.9952280517740951	6	6	0	1.0	0.10909090909090909
+voucher	traceable	information	55	22	at_95	0.9058657813348333	20	19	1	0.95	0.36363636363636365
+voucher	traceable	information	55	22	keep_coverage	0.8420272812102635	22	19	3	0.8636363636363636	0.4
+voucher	traceable	agreement	55	22	at_99						
+voucher	traceable	agreement	55	22	at_98						
+voucher	traceable	agreement	55	22	at_95						
+voucher	traceable	agreement	55	22	keep_coverage	0.4307368421052632	33	25	8	0.7575757575757576	0.6
+voucher	traceable	separation	55	22	at_99	48.0	4	4	0	1.0	0.07272727272727272
+voucher	traceable	separation	55	22	at_98	48.0	4	4	0	1.0	0.07272727272727272
+voucher	traceable	separation	55	22	at_95	48.0	4	4	0	1.0	0.07272727272727272
+voucher	traceable	separation	55	22	keep_coverage	11.75	22	19	3	0.8636363636363636	0.4
+distinct451	release	gappa	353	241	at_99						
+distinct451	release	gappa	353	241	at_98						
+distinct451	release	gappa	353	241	at_95	0.4606	265	252	3	0.9509433962264151	0.7507082152974505
+distinct451	release	gappa	353	241	keep_coverage	0.6857	254	246	1	0.968503937007874	0.7195467422096318
+distinct451	release	information	353	241	at_99	0.990746380679018	24	24	0	1.0	0.0679886685552408
+distinct451	release	information	353	241	at_98	0.990746380679018	24	24	0	1.0	0.0679886685552408
+distinct451	release	information	353	241	at_95	0.8976831947307506	75	72	1	0.96	0.21246458923512748
+distinct451	release	information	353	241	keep_coverage	0.1981713293052139	241	207	10	0.8589211618257261	0.6827195467422096
+distinct451	release	agreement	353	241	at_99						
+distinct451	release	agreement	353	241	at_98						
+distinct451	release	agreement	353	241	at_95	0.4466819799003899	174	166	1	0.9540229885057471	0.49291784702549574
+distinct451	release	agreement	353	241	keep_coverage	0.19157894736842104	242	221	5	0.9132231404958677	0.6855524079320113
+distinct451	release	separation	353	241	at_99	37.0	17	17	0	1.0	0.04815864022662889
+distinct451	release	separation	353	241	at_98	37.0	17	17	0	1.0	0.04815864022662889
+distinct451	release	separation	353	241	at_95	1.0	250	242	1	0.968	0.7082152974504249
+distinct451	release	separation	353	241	keep_coverage	1.0	250	242	1	0.968	0.7082152974504249
+distinct451	refit	gappa	353	241	at_99						
+distinct451	refit	gappa	353	241	at_98						
+distinct451	refit	gappa	353	241	at_95	0.463	266	253	4	0.9511278195488722	0.7535410764872521
+distinct451	refit	gappa	353	241	keep_coverage	0.7393	252	244	1	0.9682539682539683	0.7138810198300283
+distinct451	refit	information	353	241	at_99	0.990746380679018	24	24	0	1.0	0.0679886685552408
+distinct451	refit	information	353	241	at_98	0.990746380679018	24	24	0	1.0	0.0679886685552408
+distinct451	refit	information	353	241	at_95	0.8976831947307506	75	72	1	0.96	0.21246458923512748
+distinct451	refit	information	353	241	keep_coverage	0.1981713293052139	241	207	10	0.8589211618257261	0.6827195467422096
+distinct451	refit	agreement	353	241	at_99						
+distinct451	refit	agreement	353	241	at_98						
+distinct451	refit	agreement	353	241	at_95	0.41447978798320706	188	179	1	0.9521276595744681	0.5325779036827195
+distinct451	refit	agreement	353	241	keep_coverage	0.2633829701126334	242	226	2	0.9338842975206612	0.6855524079320113
+distinct451	refit	separation	353	241	at_99	37.0	17	17	0	1.0	0.04815864022662889
+distinct451	refit	separation	353	241	at_98	37.0	17	17	0	1.0	0.04815864022662889
+distinct451	refit	separation	353	241	at_95	1.0	244	236	1	0.9672131147540983	0.6912181303116147
+distinct451	refit	separation	353	241	keep_coverage	1.0	244	236	1	0.9672131147540983	0.6912181303116147
+distinct451	backed	gappa	353	241	at_99						
+distinct451	backed	gappa	353	241	at_98						
+distinct451	backed	gappa	353	241	at_95	0.3841	275	262	2	0.9527272727272728	0.7790368271954674
+distinct451	backed	gappa	353	241	keep_coverage	0.5841	257	249	1	0.9688715953307393	0.7280453257790368
+distinct451	backed	information	353	241	at_99	0.9905920157382833	22	22	0	1.0	0.06232294617563739
+distinct451	backed	information	353	241	at_98	0.9905920157382833	22	22	0	1.0	0.06232294617563739
+distinct451	backed	information	353	241	at_95	0.888116588367535	80	76	1	0.95	0.22662889518413598
+distinct451	backed	information	353	241	keep_coverage	0.2173382534895903	242	180	8	0.743801652892562	0.6855524079320113
+distinct451	backed	agreement	353	241	at_99						
+distinct451	backed	agreement	353	241	at_98						
+distinct451	backed	agreement	353	241	at_95						
+distinct451	backed	agreement	353	241	keep_coverage	0.04643157894736843	241	219	6	0.9087136929460581	0.6827195467422096
+distinct451	backed	separation	353	241	at_99	37.0	16	16	0	1.0	0.0453257790368272
+distinct451	backed	separation	353	241	at_98	37.0	16	16	0	1.0	0.0453257790368272
+distinct451	backed	separation	353	241	at_95	1.0	246	238	1	0.967479674796748	0.6968838526912181
+distinct451	backed	separation	353	241	keep_coverage	1.0	246	238	1	0.967479674796748	0.6968838526912181
+distinct451	extended	gappa	353	241	at_99						
+distinct451	extended	gappa	353	241	at_98						
+distinct451	extended	gappa	353	241	at_95	0.3441	293	279	0	0.9522184300341296	0.830028328611898
+distinct451	extended	gappa	353	241	keep_coverage	0.7905	272	264	0	0.9705882352941176	0.7705382436260623
+distinct451	extended	information	353	241	at_99	0.9748315432566448	27	27	0	1.0	0.0764872521246459
+distinct451	extended	information	353	241	at_98	0.9748315432566448	27	27	0	1.0	0.0764872521246459
+distinct451	extended	information	353	241	at_95	0.8462868910045883	100	95	0	0.95	0.28328611898017
+distinct451	extended	information	353	241	keep_coverage	0.21773740655790824	241	182	3	0.7551867219917012	0.6827195467422096
+distinct451	extended	agreement	353	241	at_99						
+distinct451	extended	agreement	353	241	at_98						
+distinct451	extended	agreement	353	241	at_95	1.049263157894737	120	114	0	0.95	0.33994334277620397
+distinct451	extended	agreement	353	241	keep_coverage	0.07473684210526316	241	222	2	0.921161825726141	0.6827195467422096
+distinct451	extended	separation	353	241	at_99	26.0	55	55	0	1.0	0.1558073654390935
+distinct451	extended	separation	353	241	at_98	16.0	85	84	0	0.9882352941176471	0.24079320113314448
+distinct451	extended	separation	353	241	at_95	1.0	272	263	0	0.9669117647058824	0.7705382436260623
+distinct451	extended	separation	353	241	keep_coverage	1.0	272	263	0	0.9669117647058824	0.7705382436260623
+distinct451	traceable	gappa	353	241	at_99						
+distinct451	traceable	gappa	353	241	at_98						
+distinct451	traceable	gappa	353	241	at_95						
+distinct451	traceable	gappa	353	241	keep_coverage	0.8256	241	196	40	0.8132780082987552	0.6827195467422096
+distinct451	traceable	information	353	241	at_99	0.9853558692003885	17	17	0	1.0	0.04815864022662889
+distinct451	traceable	information	353	241	at_98	0.9853558692003885	17	17	0	1.0	0.04815864022662889
+distinct451	traceable	information	353	241	at_95	0.9810730015866866	21	20	1	0.9523809523809523	0.059490084985835696
+distinct451	traceable	information	353	241	keep_coverage	0.3633695489418711	241	196	32	0.8132780082987552	0.6827195467422096
+distinct451	traceable	agreement	353	241	at_99						
+distinct451	traceable	agreement	353	241	at_98						
+distinct451	traceable	agreement	353	241	at_95						
+distinct451	traceable	agreement	353	241	keep_coverage	0.45039158998919965	244	198	35	0.8114754098360656	0.6912181303116147
+distinct451	traceable	separation	353	241	at_99	55.0	1	1	0	1.0	0.0028328611898017
+distinct451	traceable	separation	353	241	at_98	55.0	1	1	0	1.0	0.0028328611898017
+distinct451	traceable	separation	353	241	at_95	24.0	84	80	4	0.9523809523809523	0.23796033994334279
+distinct451	traceable	separation	353	241	keep_coverage	0.3333333333333333	253	215	28	0.849802371541502	0.71671388101983
+unmatched451	release	gappa	142	52	at_99						
+unmatched451	release	gappa	142	52	at_98						
+unmatched451	release	gappa	142	52	at_95						
+unmatched451	release	gappa	142	52	keep_coverage	0.5838	55	43	1	0.7818181818181819	0.3873239436619718
+unmatched451	release	information	142	52	at_99						
+unmatched451	release	information	142	52	at_98						
+unmatched451	release	information	142	52	at_95						
+unmatched451	release	information	142	52	keep_coverage	0.2628900513432919	76	62	3	0.8157894736842105	0.5352112676056338
+unmatched451	release	agreement	142	52	at_99						
+unmatched451	release	agreement	142	52	at_98						
+unmatched451	release	agreement	142	52	at_95						
+unmatched451	release	agreement	142	52	keep_coverage	0.6217894736842106	54	42	1	0.7777777777777778	0.38028169014084506
+unmatched451	release	separation	142	52	at_99						
+unmatched451	release	separation	142	52	at_98						
+unmatched451	release	separation	142	52	at_95						
+unmatched451	release	separation	142	52	keep_coverage	1.1818181818181819	53	41	1	0.7735849056603774	0.3732394366197183
+unmatched451	refit	gappa	142	52	at_99						
+unmatched451	refit	gappa	142	52	at_98						
+unmatched451	refit	gappa	142	52	at_95						
+unmatched451	refit	gappa	142	52	keep_coverage	0.3254	81	66	4	0.8148148148148148	0.5704225352112676
+unmatched451	refit	information	142	52	at_99						
+unmatched451	refit	information	142	52	at_98						
+unmatched451	refit	information	142	52	at_95						
+unmatched451	refit	information	142	52	keep_coverage	0.2628900513432919	76	62	3	0.8157894736842105	0.5352112676056338
+unmatched451	refit	agreement	142	52	at_99						
+unmatched451	refit	agreement	142	52	at_98						
+unmatched451	refit	agreement	142	52	at_95						
+unmatched451	refit	agreement	142	52	keep_coverage	0.31090675283783226	78	65	2	0.8333333333333334	0.5492957746478874
+unmatched451	refit	separation	142	52	at_99						
+unmatched451	refit	separation	142	52	at_98						
+unmatched451	refit	separation	142	52	at_95						
+unmatched451	refit	separation	142	52	keep_coverage	1.1818181818181819	53	41	1	0.7735849056603774	0.3732394366197183
+unmatched451	backed	gappa	142	52	at_99						
+unmatched451	backed	gappa	142	52	at_98						
+unmatched451	backed	gappa	142	52	at_95						
+unmatched451	backed	gappa	142	52	keep_coverage	0.3067	82	68	2	0.8292682926829268	0.5774647887323944
+unmatched451	backed	information	142	52	at_99						
+unmatched451	backed	information	142	52	at_98						
+unmatched451	backed	information	142	52	at_95						
+unmatched451	backed	information	142	52	keep_coverage	0.2638606790882447	77	63	3	0.8181818181818182	0.5422535211267606
+unmatched451	backed	agreement	142	52	at_99						
+unmatched451	backed	agreement	142	52	at_98						
+unmatched451	backed	agreement	142	52	at_95						
+unmatched451	backed	agreement	142	52	keep_coverage	0.3228421052631579	79	66	2	0.8354430379746836	0.5563380281690141
+unmatched451	backed	separation	142	52	at_99						
+unmatched451	backed	separation	142	52	at_98						
+unmatched451	backed	separation	142	52	at_95						
+unmatched451	backed	separation	142	52	keep_coverage	1.1818181818181819	54	42	1	0.7777777777777778	0.38028169014084506
+unmatched451	extended	gappa	142	52	at_99						
+unmatched451	extended	gappa	142	52	at_98						
+unmatched451	extended	gappa	142	52	at_95						
+unmatched451	extended	gappa	142	52	keep_coverage	0.9993	64	56	0	0.875	0.4507042253521127
+unmatched451	extended	information	142	52	at_99	0.9859479587272857	1	1	0	1.0	0.007042253521126761
+unmatched451	extended	information	142	52	at_98	0.9859479587272857	1	1	0	1.0	0.007042253521126761
+unmatched451	extended	information	142	52	at_95	0.9859479587272857	1	1	0	1.0	0.007042253521126761
+unmatched451	extended	information	142	52	keep_coverage	0.8181635169493932	53	47	0	0.8867924528301887	0.3732394366197183
+unmatched451	extended	agreement	142	52	at_99						
+unmatched451	extended	agreement	142	52	at_98						
+unmatched451	extended	agreement	142	52	at_95						
+unmatched451	extended	agreement	142	52	keep_coverage	0.32079201027339915	78	65	0	0.8333333333333334	0.5492957746478874
+unmatched451	extended	separation	142	52	at_99	26.0	9	9	0	1.0	0.06338028169014084
+unmatched451	extended	separation	142	52	at_98	26.0	9	9	0	1.0	0.06338028169014084
+unmatched451	extended	separation	142	52	at_95	26.0	9	9	0	1.0	0.06338028169014084
+unmatched451	extended	separation	142	52	keep_coverage	5.25	71	64	0	0.9014084507042254	0.5
+unmatched451	traceable	gappa	142	52	at_99						
+unmatched451	traceable	gappa	142	52	at_98						
+unmatched451	traceable	gappa	142	52	at_95						
+unmatched451	traceable	gappa	142	52	keep_coverage	0.997	56	51	0	0.9107142857142857	0.39436619718309857
+unmatched451	traceable	information	142	52	at_99	0.970776944607551	3	3	0	1.0	0.02112676056338028
+unmatched451	traceable	information	142	52	at_98	0.970776944607551	3	3	0	1.0	0.02112676056338028
+unmatched451	traceable	information	142	52	at_95	0.970776944607551	3	3	0	1.0	0.02112676056338028
+unmatched451	traceable	information	142	52	keep_coverage	0.8117119346860466	55	47	0	0.8545454545454545	0.3873239436619718
+unmatched451	traceable	agreement	142	52	at_99						
+unmatched451	traceable	agreement	142	52	at_98						
+unmatched451	traceable	agreement	142	52	at_95						
+unmatched451	traceable	agreement	142	52	keep_coverage	0.6011578947368422	65	55	0	0.8461538461538461	0.45774647887323944
+unmatched451	traceable	separation	142	52	at_99	8.0	36	36	0	1.0	0.2535211267605634
+unmatched451	traceable	separation	142	52	at_98	8.0	36	36	0	1.0	0.2535211267605634
+unmatched451	traceable	separation	142	52	at_95	6.0	50	48	0	0.96	0.352112676056338
+unmatched451	traceable	separation	142	52	keep_coverage	5.25	63	59	0	0.9365079365079365	0.44366197183098594

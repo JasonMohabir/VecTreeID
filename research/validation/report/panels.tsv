@@ -1,0 +1,10 @@
+panel	n	taxa	sources	observations	countries	vouchers	flagged	largest_taxon
+independent	817	82	97	345	33	55	0	223
+voucher	55	31	8	42	4	55	0	5
+distinct451	353	82	77	345	25	36	0	74
+unmatched641	175	42	37	111	21	26	0	48
+unmatched451	142	38	32	103	20	23	0	41
+brazil	14	6	1	12	1	14	0	3
+foster_shared	89	38	1	78	0	89	0	12
+all_new_accessions	1608	169	116	625	53	363	0	425
+same_source	550	73	19	226	23	243	0	151

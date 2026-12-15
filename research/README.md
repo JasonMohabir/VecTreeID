@@ -4,6 +4,10 @@ An insect barcode can attach confidently beside a close relative even when its s
 
 **Start with the [findings and recommendations](FINDINGS.md).** See the [literature and derivations](literature.md), [primary comparison](evidence/placement/report/species.tsv) and [frozen transfer test](evidence/placement/transfer/species.tsv). Download the [placement explorer](evidence/placement/explorer.html) and open it locally to inspect the 460 public queries, alternative edges and neighboring tips. It works offline. GitHub displays the HTML source.
 
+## Reference expansion and independent testing
+
+The [follow-up study](validation/README.md) tests EPA-ng with Gappa and the information-weighted comparator on two further accession panels. It adds 400 nonredundant sequences and 209 mosquito species IDs to an experimental library. See the [1,144-record comparison](validation/report/combined.tsv) and [source dependence checks](validation/report/stress.tsv) before choosing a cutoff.
+
 ## What is here
 
 | Phase | Implementation | Evidence |
