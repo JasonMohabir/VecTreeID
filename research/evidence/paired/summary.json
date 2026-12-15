@@ -1,0 +1,47 @@
+{
+  "columns": "A:D",
+  "counts": {
+    "COX1_single_taxon": 1500,
+    "COX1_species": 84,
+    "ITS2_single_taxon": 1016,
+    "ITS2_species": 287,
+    "archive_single_taxon": 1966,
+    "archive_species": 247,
+    "archive_species_outside_strict": 180,
+    "both_single_taxon": 678,
+    "both_species": 78,
+    "distinct_sample_ids": 1987,
+    "either_species": 293,
+    "excluded_without_id": 0,
+    "repeated_id_rows": 0,
+    "rows": 1987,
+    "strict_not_same_archive_species": 0,
+    "strict_same_archive_species": 67,
+    "strict_species": 67
+  },
+  "notes": [
+    "Unit is an archived row with a nonempty sample ID. Repeated IDs remain separate.",
+    "Archive is column B, COX1 tree is C and ITS2 BLAST is D. The joint rule is not reconstructed.",
+    "One unique taxon tuple, including a singleton wrapper, counts as one call at its recorded rank.",
+    "Species requires rank species. Subspecies, complexes and groups remain separate from species.",
+    "Strict requires two single species calls with the same taxon ID. Empty cells, multiple labels, mixed statuses and unparsed values are unresolved.",
+    "A set of recognized failure messages alone is a no-call. Unknown strings remain unparsed.",
+    "ID matches compare exact IDs of single calls. Different IDs need not imply incompatible lineages.",
+    "Rates use all included rows except agreement_given_both_species, which conditions on two species calls.",
+    "There is no independent truth or per-marker weight distribution. These are reporting and agreement rates only."
+  ],
+  "pairs": {
+    "neither_called": 21,
+    "one_other_rank": 182,
+    "one_species_other_no_call": 168,
+    "one_species_other_rank": 36,
+    "other_ranks_different_ids": 33,
+    "other_ranks_same_id": 531,
+    "species_agree": 67,
+    "species_disagree": 11,
+    "unresolved": 938
+  },
+  "sha256": "2d1d4fb79b02a4f7728e3bdc646aa7108924a6393dd279adce9737235f5bdd6a",
+  "sheet": "S1_Table",
+  "source": "assignment_results/S1_Field_Sample_Assessment_Table.xlsx"
+}

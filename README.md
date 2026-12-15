@@ -12,6 +12,8 @@ VecTreeID helps identify mosquitoes and other flies from short stretches of DNA 
 
 Start with a DADA2 table or FASTA file for one DNA marker. For **COX1**, VecTreeID asks where the sequence fits on a reference tree. For **ITS2**, it compares the sequence with labeled references. [See how to read either result](docs/Reading-results.md).
 
+> **Research branch** · [Can a placement justify a species name?](https://github.com/JasonMohabir/VecTreeID/tree/research/open-set-placement/research) Compare the released COX1 method with Gappa, distance, word-based and open-set classifiers on two public panels. The study and its commands are separate from the release.
+
 ## 100% identity. Which species?
 
 Every aligned base in one mosquito’s COX1 fragment matched a reference named *Culex quinquefasciatus*. Could the researchers name the species?

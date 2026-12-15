@@ -1,0 +1,465 @@
+accession	scientific_name	tax_id	first_public	study_accession	sample_accession	specimen_voucher	country
+ON254135	Aedes lineatopennis	869251	2025-08-21				China
+ON254139	Ochlerotatus punctor	46209	2025-08-21				China
+PQ588172	Ochlerotatus cantans	120869	2025-05-01			Ae_can_2	Germany
+PQ588185	Culex modestus	545656	2025-05-01			Cx_mod_2	Germany
+PV176462	Culex quinquefasciatus	7176	2025-03-12				Indian Ocean
+PV191289	Ochlerotatus intrudens	228921	2026-01-20				
+PX852260	Coquillettidia perturbans	329111	2026-01-19				
+PX852266	Orthopodomyia anopheloides	325430	2026-01-19				
+PX852268	Orthopodomyia siamensis	3569223	2026-01-19				
+PZ453683	Psorophora ferox	7183	2026-06-01	PRJNA1463107	SAMN59248819	2G177-B	Peru
+PQ588180	Aedes rossicus	761982	2025-05-01			Ae_ross_1	Germany
+PQ588191	Coquillettidia richiardii	1245328	2025-05-01			Cq_rich_2	Germany
+PQ587032	Psorophora discolor	1206287	2025-07-16				USA
+PQ587048	Orthopodomyia signifera	665339	2025-07-16				USA
+PQ613909	Ochlerotatus sollicitans	310513	2025-09-04				USA
+PZ824777	Ochlerotatus ashworthi	71822	2026-08-22			ANIC:29-062658	Australia
+PZ824798	Ochlerotatus clelandi	1969955	2026-08-22			ANIC:29-062700	Australia
+PZ824802	Ochlerotatus culiciformis	3740414	2026-08-22			ANIC:29-062741	Australia
+PZ824804	Ochlerotatus eidsvoldensis	2654761	2026-08-22				Australia
+PZ824819	Ochlerotatus luteifemur	3740410	2026-08-22			ANIC:29-062714	Australia
+PZ824821	Ochlerotatus multiplex	2321074	2026-08-22			ANIC:29-062742	Australia
+PZ824844	Aedes purpureus	3740393	2026-08-22			ANIC:29-062641	Australia
+PZ824861	Ochlerotatus theobaldi	1197337	2026-08-22			ANIC:29-062592	Australia
+PZ824894	Coquillettidia variegata	3073409	2026-08-22			ANIC:29-062767	Australia
+PZ824895	Coquillettidia xanthogaster	569586	2026-08-22				Australia
+PZ824903	Culex annulirostris	162997	2026-08-22			ANIC:29-058373	Australia
+PZ824908	Culex annulirostris	162997	2026-08-22				Australia
+PZ824919	Culex australicus	260110	2026-08-22				Australia
+PZ824979	Culiseta inconspicua	1806175	2026-08-22			ANIC:29-062755	Australia
+PZ824989	Uranotaenia argyrotarsis	3740469	2026-08-22				Australia
+PZ825000	Verrallina reesi	3740475	2026-08-22				Australia
+PZ825027	Tripteroides microlepis	3740465	2026-08-22			ANIC:29-062611	Indonesia
+PZ825030	Tripteroides tasmaniensis	1806187	2026-08-22			ANIC:29-062614	Australia
+PP068256	Anopheles pharoensis	221566	2025-12-02				Zambia
+PQ585798	Anopheles tenebrosus	345579	2025-11-11				Zambia
+PQ613902	Anopheles quadrimaculatus	7166	2025-09-04				USA
+PV094673	Aedes vexans	7163	2025-03-12	PRJNA1219649	SAMN46588103	RMNH.INS.1271304	Netherlands
+PX852270	Heizmannia lii	1245366	2026-01-19				
+PZ824772	Aedes alboscutellatus	3740382	2026-08-22				Australia
+PZ824795	Ochlerotatus clelandi	1969955	2026-08-22			ANIC:29-062697	Australia
+OZ475378	Anopheles funestus	62324	2026-05-27	PRJEB113524	SAMEA12928226		Gabon
+OZ492285	Anopheles rufipes	1141472	2026-07-08	PRJEB116806	SAMEA115888522		Madagascar
+PP068257	Anopheles pretoriensis	1141471	2025-12-02				Zambia
+PP068258	Anopheles pretoriensis	1141471	2025-12-02				Zambia
+PP375116	Anopheles paludis	345577	2025-03-22				Zambia
+PQ587026	Culex coronator	526217	2025-07-16				USA
+PQ587039	Anopheles coustani	139045	2025-11-11				Zambia
+PQ588195	Anopheles plumbeus	227531	2025-05-01			An_plum_2	Germany
+PQ613904	Ochlerotatus canadensis	228917	2025-09-04				USA
+PV094691	Culiseta longiareolata	1206072	2025-03-12	PRJNA1219649	SAMN46588121	RMNH.INS.1271322	Netherlands
+PV094692	Culiseta longiareolata	1206072	2025-03-12	PRJNA1219649	SAMN46588122	RMNH.INS.1271323	Netherlands
+PV094704	Ochlerotatus communis	329099	2025-03-12	PRJNA1219649	SAMN46588134	RMNH.INS.1271335	Netherlands
+PV094706	Ochlerotatus punctor	46209	2025-03-12	PRJNA1219649	SAMN46588136	RMNH.INS.1271337	Netherlands
+PV094733	Ochlerotatus caspius	120870	2025-03-12	PRJNA1219649	SAMN46588163	RMNH.INS.1271369	Netherlands
+PV094748	Culiseta ochroptera	866105	2025-03-12	PRJNA1219649	SAMN46588178	RMNH.INS.1271389	Netherlands
+PV191282	Aedes sasai	3402266	2026-01-20				
+PV199093	Armigeres subalbatus	124917	2026-01-20				
+PV252388	Aedes albopictus	7160	2025-07-17			Ab21KAHENA104	USA
+PX852257	Tripteroides bambusa	53568	2026-01-19				
+PZ453678	Culex iolambdis	1085689	2026-06-01	PRJNA1463107	SAMN59248826	2G605-B	Peru
+PZ824786	Ochlerotatus calcariae	3740405	2026-08-22			ANIC:29-062689	Australia
+PZ824797	Ochlerotatus clelandi	1969955	2026-08-22			ANIC:29-062699	Australia
+PZ824805	Ochlerotatus elchoensis	3114449	2026-08-22			ANIC:29-062625	Australia
+PZ824809	Ochlerotatus imperfectus	3740408	2026-08-22			ANIC:29-062710	Australia
+PZ824823	Ochlerotatus nigrithorax	2792478	2026-08-22			ANIC:29-062717	Australia
+PZ824838	Ochlerotatus postspiraculosis	3740399	2026-08-22			ANIC:29-062744	Australia
+PZ824859	Aedes subauridorsum	3740386	2026-08-22			ANIC:29-062654	Australia
+PZ824862	Ochlerotatus theobaldi	1197337	2026-08-22			ANIC:29-062593	Australia
+PZ824866	Aedes tremulus	1806181	2026-08-22				Australia
+PZ824880	Anopheles annulipes	376584	2026-08-22			ANIC:29-062557	Australia
+PZ824882	Anopheles annulipes	376584	2026-08-22			ANIC:29-062558	Australia
+PZ824884	Anopheles atratipes	3061999	2026-08-22			ANIC:29-062582	Australia
+PZ824885	Anopheles colledgei	3740453	2026-08-22				Australia
+PZ824887	Anopheles hilli	27470	2026-08-22			ANIC:29-062564	Australia
+PZ824892	Coquillettidia linealis	1806174	2026-08-22				Australia
+PZ824927	Culex gelidus	308713	2026-08-22				Australia
+PZ824934	Culex insequens	3740458	2026-08-22				Australia
+PZ824937	Culex palpalis	163000	2026-08-22			ANIC:29-061046	Australia
+PZ824949	Culex sitiens	162998	2026-08-22				Australia
+PZ824950	Culex sitiens	162998	2026-08-22				Australia
+PZ824953	Culex sitiens	162998	2026-08-22				Australia
+PZ824977	Culiseta frenchii	3740447	2026-08-22				Australia
+PZ824978	Culiseta frenchii	3740447	2026-08-22			ANIC:29-062707	Australia
+PZ824991	Uranotaenia lateralis	1055898	2026-08-22			ANIC:29-062778	Australia
+PZ825001	Verrallina reesi	3740475	2026-08-22				Australia
+PZ825003	Verrallina reesi	3740475	2026-08-22				Australia
+PZ825007	Aedes rupestris	3014961	2026-08-22				Australia
+PZ825012	Aedes rubrithorax	1806179	2026-08-22			ANIC:29-062650	Australia
+PZ825023	Aedes palmarum	508666	2026-08-22				Australia
+PZ825032	Tripteroides tasmaniensis	1806187	2026-08-22			ANIC:29-062613	Australia
+OZ246922	Anopheles pharoensis	221566	2025-03-29	PRJEB87755	SAMEA115888520		Madagascar
+OZ475382	Anopheles funestus	62324	2026-05-27	PRJEB113520	SAMEA12928223		Gabon
+OZ591234	Anopheles ziemanni	345580	2026-12-02	PRJEB131316	SAMEA12928295		Gabon
+PQ539600	Aedes vittatus	317808	2026-01-19				Jamaica
+PQ587027	Culex erraticus	42427	2025-07-16				USA
+PQ587035	Culex nigripalpus	42429	2025-07-16				USA
+PQ587046	Coquillettidia perturbans	329111	2025-07-16				USA
+PQ587051	Psorophora cyanescens	869072	2025-07-16				USA
+PQ588174	Ochlerotatus cataphylla	120871	2025-05-01			102L	Latvia
+PQ588183	Culex hortensis	1464559	2025-05-01			NE_5678	Germany
+PQ588184	Culex territans	42431	2025-05-01			Cx_terr_1	Germany
+PV094667	Anopheles messeae	41430	2025-03-12	PRJNA1219649	SAMN46588097	RMNH.INS.1271298	Netherlands
+PV094674	Aedes vexans	7163	2025-03-12	PRJNA1219649	SAMN46588104	RMNH.INS.1271305	Netherlands
+PV094712	Culiseta subochrea	1788510	2025-03-12	PRJNA1219649	SAMN46588142	RMNH.INS.1271344	Netherlands
+PV177057	Aedes albopictus	7160	2025-03-12				Indian Ocean
+PV191288	Aedes japonicus	140438	2026-01-20				
+PV252393	Aedes albopictus	7160	2025-07-17			Ab21HONO002	USA
+PX852249	Maorigoeldia argyropus	704167	2026-01-19				
+PX852256	Heizmannia reidi	1245369	2026-01-19				
+PZ453674	Anopheles triannulatus	58253	2026-06-01	PRJNA1463107	SAMN59248828	1G218-B	Peru
+PZ824849	Ochlerotatus sagax	1806184	2026-08-22			ANIC:29-062734	Australia
+PZ824857	Aedes stoneorum	3740388	2026-08-22			ANIC:29-062672	Australia
+PZ824867	Ochlerotatus turneri	3114453	2026-08-22			ANIC:29-062591	Australia
+PZ825034	Tripteroides atripes	1806186	2026-08-22				Australia
+OZ248577	Anopheles pauliani	1620269	2025-04-04	PRJEB88034	SAMEA116048921		Madagascar
+OZ475337	Anopheles aquasalis	42839	2026-05-27	PRJEB113508	SAMEA12928205		French Guiana
+PV094711	Aedes geniculatus	120874	2025-03-12	PRJNA1219649	SAMN46588141	RMNH.INS.1271342	Netherlands
+PV094742	Aedes japonicus	140438	2025-03-12	PRJNA1219649	SAMN46588172	RMNH.INS.1271380	Netherlands
+PZ824793	Ochlerotatus camptorhynchus	644619	2026-08-22			ANIC:29-062695	Australia
+PZ824794	Ochlerotatus candidoscutellum	3014953	2026-08-22				Australia
+PZ824815	Ochlerotatus lineatopennis	3740416	2026-08-22			ANIC:29-062680	Australia
+PZ824816	Ochlerotatus lineatopennis	3740416	2026-08-22			ANIC:29-062681	Australia
+PZ824879	Anopheles annulipes	376584	2026-08-22				Australia
+PZ824982	Culiseta weindorferi	3740449	2026-08-22			ANIC:29-062758	Australia
+PZ825037	Aedes alternans	569587	2026-08-22			ANIC:29-062679	Australia
+ON254136	Heizmannia achaetae	2587275	2025-08-21				China
+PQ585801	Culex tarsalis	7177	2025-07-16				USA
+PQ588178	Ochlerotatus pulcritarsis	1529939	2025-05-01			MD_0226	Moldova
+PV094709	Aedes geniculatus	120874	2025-03-12	PRJNA1219649	SAMN46588139	RMNH.INS.1271340	Netherlands
+PV094710	Aedes geniculatus	120874	2025-03-12	PRJNA1219649	SAMN46588140	RMNH.INS.1271341	Netherlands
+PV094736	Ochlerotatus flavescens	662894	2025-03-12	PRJNA1219649	SAMN46588166	RMNH.INS.1271372	Netherlands
+PV094737	Ochlerotatus leucomelas	1788511	2025-03-12	PRJNA1219649	SAMN46588167	RMNH.INS.1271375	Netherlands
+PZ824801	Ochlerotatus continentalis	3740406	2026-08-22			ANIC:29-062701	Australia
+PZ824806	Ochlerotatus flavifrons	2321073	2026-08-22				Australia
+PZ824813	Ochlerotatus keefei	3740409	2026-08-22				Australia
+PZ824832	Aedes notoscriptus	508665	2026-08-22			ANIC:29-062633	Australia
+PZ824923	Culex cubiculi	3014970	2026-08-22			ANIC:29-061257	Australia
+PP385945	Anopheles tenebrosus	345579	2025-03-05				Zambia
+PQ585800	Mansonia titillans	869066	2025-07-16				USA
+PQ587033	Psorophora longipalpus	1206013	2025-07-16				USA
+PQ587045	Culex territans	42431	2025-07-16				USA
+PQ587050	Psorophora ciliata	329106	2025-07-16				USA
+PQ588177	Ochlerotatus rusticus	120877	2025-05-01			Ae_rust_1	Germany
+PQ588179	Aedes cinereus	120872	2025-05-01			Ae_cin_1	Germany
+PQ588186	Culex pipiens	7175	2025-05-01			Cx_pip_2	Germany
+PQ588190	Coquillettidia buxtoni	2547966	2025-05-01			MD_0127	Moldova
+PQ613911	Aedes vexans	7163	2025-09-04				USA
+PQ635975	Aedes aegypti	7159	2025-12-25				Cote d'Ivoire
+PQ997926	Coquillettidia venezuelensis	2488822	2025-02-11	PRJNA1211099	SAMN46265288		Brazil
+PV094693	Culiseta longiareolata	1206072	2025-03-12	PRJNA1219649	SAMN46588123	RMNH.INS.1271324	Netherlands
+PV094703	Ochlerotatus communis	329099	2025-03-12	PRJNA1219649	SAMN46588133	RMNH.INS.1271334	Netherlands
+PV094713	Culiseta annulata	332058	2025-03-12	PRJNA1219649	SAMN46588143	RMNH.INS.1271345	Netherlands
+PV094719	Anopheles plumbeus	227531	2025-03-12	PRJNA1219649	SAMN46588149	RMNH.INS.1271351	Netherlands
+PV094722	Culex pipiens	7175	2025-03-12	PRJNA1219649	SAMN46588152	RMNH.INS.1271355	Netherlands
+PV176439	Culex quinquefasciatus	7176	2025-03-12				Indian Ocean
+PV252384	Aedes albopictus	7160	2025-07-17			Ab21KALAPA103	USA
+PX852271	Ficalbia minima	308731	2026-01-19				
+PZ349609	Culex bicornutus	1214264	2026-06-30				China
+PZ824780	Ochlerotatus australis	71823	2026-08-22			ANIC:29-062664	Australia
+PZ824828	Ochlerotatus normanensis	666361	2026-08-22			ANIC:29-062723	Australia
+PZ824845	Ochlerotatus purpuriventris	3740411	2026-08-22			ANIC:29-062732	Australia
+PZ824875	Ochlerotatus wardangensis	71824	2026-08-22			ANIC:29-062659	Australia
+PZ824896	Coquillettidia xanthogaster	569586	2026-08-22				Australia
+PZ824911	Culex australicus	260110	2026-08-22			ANIC:29-058789	Australia
+PZ824928	Culex globocoxitus	1806176	2026-08-22			ANIC:29-058946	Australia
+PZ824933	Culex insequens	3740458	2026-08-22				Australia
+PZ824988	Toxorhynchites speciosus	2681096	2026-08-22			ANIC:29-062127	Australia
+PZ825020	Aedes subbasalis	3014963	2026-08-22			ANIC:29-062656	Australia
+PQ587040	Anopheles ziemanni	345580	2025-11-11				Zambia
+PQ588182	Aedes koreicus	586676	2025-05-01			Ae_kor2	Germany
+PQ588196	Uranotaenia unguiculata	559294	2025-05-01			Ur_ung_2	Germany
+PQ613901	Anopheles crucians	869064	2025-09-04				USA
+PV094686	Culex territans	42431	2025-03-12	PRJNA1219649	SAMN46588116	RMNH.INS.1271317	Netherlands
+PV094702	Ochlerotatus rusticus	120877	2025-03-12	PRJNA1219649	SAMN46588132	RMNH.INS.1271333	Netherlands
+PV176464	Culex quinquefasciatus	7176	2025-03-12				Indian Ocean
+PV541697	Culex tritaeniorhynchus	7178	2025-12-11				
+PV541699	Culex tritaeniorhynchus	7178	2025-12-11				
+PZ824771	Aedes alboscutellatus	3740382	2026-08-22			ANIC:29-062666	Australia
+PZ824814	Aedes kochi	3014957	2026-08-22				Australia
+PZ824851	Ochlerotatus silvestris	3014955	2026-08-22			ANIC:29-062737	Australia
+PZ824860	Ochlerotatus theobaldi	1197337	2026-08-22			ANIC:29-058192	Australia
+PZ824935	Culex orbostiensis	1806177	2026-08-22			ANIC:29-062265	Australia
+PZ824939	Culex palpalis	163000	2026-08-22				Australia
+PZ824990	Uranotaenia diagonalis	3740466	2026-08-22			ANIC:29-062776	Papua New Guinea
+PZ824997	Verrallina funerea	1590998	2026-08-22				Australia
+PZ825028	Tripteroides splendens	3740479	2026-08-22			ANIC:29-062619	Papua New Guinea
+CM211625	Anopheles plumbeus	227531	2026-12-07	PRJNA1297088	SAMN50208545		Russia
+PP068259	Anopheles rufipes	1141472	2025-12-02				Zambia
+PP385943	Anopheles tenebrosus	345579	2025-03-05				Zambia
+PP385944	Anopheles tenebrosus	345579	2025-03-05				Zambia
+PQ164519	Culex mimulus	308722	2025-08-21				
+PQ539599	Aedes vittatus	317808	2026-01-19				Jamaica
+PQ587041	Anopheles ziemanni	345580	2025-11-11				Zambia
+PQ587047	Culiseta inornata	704160	2025-07-16				USA
+PQ588188	Culex theileri	561267	2025-05-01			FR_0002	France
+PQ588189	Culiseta annulata	332058	2025-05-01			Cs_ann_1	Germany
+PQ588192	Anopheles claviger	120868	2025-05-01			An_clav_1	Germany
+PQ613903	Ochlerotatus atlanticus	1205936	2025-09-04				USA
+PV094669	Anopheles messeae	41430	2025-03-12	PRJNA1219649	SAMN46588099	RMNH.INS.1271300	Netherlands
+PV094670	Coquillettidia richiardii	1245328	2025-03-12	PRJNA1219649	SAMN46588100	RMNH.INS.1271301	Netherlands
+PV094672	Coquillettidia richiardii	1245328	2025-03-12	PRJNA1219649	SAMN46588102	RMNH.INS.1271303	Netherlands
+PV094675	Aedes vexans	7163	2025-03-12	PRJNA1219649	SAMN46588105	RMNH.INS.1271306	Netherlands
+PV094677	Culiseta annulata	332058	2025-03-12	PRJNA1219649	SAMN46588107	RMNH.INS.1271308	Netherlands
+PV094679	Anopheles claviger	120868	2025-03-12	PRJNA1219649	SAMN46588109	RMNH.INS.1271310	Netherlands
+PV094682	Culex modestus	545656	2025-03-12	PRJNA1219649	SAMN46588112	RMNH.INS.1271313	Netherlands
+PV094683	Culex modestus	545656	2025-03-12	PRJNA1219649	SAMN46588113	RMNH.INS.1271314	Netherlands
+PV094701	Ochlerotatus rusticus	120877	2025-03-12	PRJNA1219649	SAMN46588131	RMNH.INS.1271332	Netherlands
+PV094714	Ochlerotatus caspius	120870	2025-03-12	PRJNA1219649	SAMN46588144	RMNH.INS.1271346	Netherlands
+PV094718	Anopheles plumbeus	227531	2025-03-12	PRJNA1219649	SAMN46588148	RMNH.INS.1271350	Netherlands
+PV094721	Culiseta annulata	332058	2025-03-12	PRJNA1219649	SAMN46588151	RMNH.INS.1271354	Netherlands
+PV191283	Aedes koreicus	586676	2026-01-20				
+PX852262	Toxorhynchites christophi	1310325	2026-01-19				
+PZ060327	Culex tarsalis	7177	2026-03-05	PRJNA1189153	SAMN55064978		
+PZ824766	Ochlerotatus aculeatus	1914896	2026-08-22				Australia
+PZ824773	Ochlerotatus andersoni	3740403	2026-08-22			ANIC:29-062683	Australia
+PZ824782	Ochlerotatus biocellatus	3740413	2026-08-22			ANIC:29-062638	Australia
+PZ824787	Ochlerotatus camptorhynchus	644619	2026-08-22			ANIC:29-062693	Australia
+PZ824790	Ochlerotatus camptorhynchus	644619	2026-08-22			ANIC:29-062694	Australia
+PZ824810	Ochlerotatus imperfectus	3740408	2026-08-22			ANIC:29-062711	Australia
+PZ824818	Ochlerotatus luteifemur	3740410	2026-08-22			ANIC:29-062712	Australia
+PZ824826	Ochlerotatus nivalis	3014954	2026-08-22				Australia
+PZ824827	Ochlerotatus nivalis	3014954	2026-08-22			ANIC:29-062721	Australia
+PZ824847	Aedes quinquelineatus	3014960	2026-08-22				Australia
+PZ824863	Aedes tremulus	1806181	2026-08-22				Australia
+PZ824874	Ochlerotatus vittiger	1806185	2026-08-22			ANIC:29-062599	Australia
+PZ824877	Anopheles amictus	59117	2026-08-22			ANIC:29-062551	Australia
+PZ824883	Anopheles atratipes	3061999	2026-08-22			ANIC:29-062581	Australia
+PZ824890	Anopheles stigmaticus	3014965	2026-08-22				Australia
+PZ824930	Culex globocoxitus	1806176	2026-08-22				Australia
+PZ824931	Culex globocoxitus	1806176	2026-08-22				Australia
+PZ824985	Mansonia septempunctata	663930	2026-08-22			ANIC:29-062771	Papua New Guinea
+PZ824992	Uranotaenia nivipes	3740470	2026-08-22			ANIC:29-062780	Australia
+PZ825017	Aedes rubrithorax	1806179	2026-08-22			ANIC:29-062648	Australia
+PZ825022	Aedes novalbitarsis	3740396	2026-08-22			ANIC:29-062628	Indonesia
+OZ248581	Anopheles pretoriensis	1141471	2025-04-04	PRJEB88035	SAMEA116048911		Madagascar
+OZ253852	Anopheles mascarensis	2259328	2025-04-29	PRJEB88952	SAMEA116048918		Madagascar
+OZ475226	Anopheles gambiae	7165	2026-05-27	PRJEB113531	SAMEA12928231		Gabon
+OZ475342	Anopheles gambiae	7165	2026-05-27	PRJEB113534	SAMEA12928233		Gabon
+PQ587024	Ochlerotatus taeniorhynchus	329105	2025-07-16				USA
+PQ588193	Anopheles hyrcanus	138534	2025-05-01			MD_0228	Moldova
+PQ613905	Ochlerotatus epactius	173086	2025-09-04				USA
+PQ635941	Aedes aegypti	7159	2025-12-25				Burkina Faso
+PQ997927	Uranotaenia calosomata	1426908	2025-02-11	PRJNA1211099	SAMN46265289		Brazil
+PV094687	Culex territans	42431	2025-03-12	PRJNA1219649	SAMN46588117	RMNH.INS.1271318	Netherlands
+PV094731	Ochlerotatus detritus	120873	2025-03-12	PRJNA1219649	SAMN46588161	RMNH.INS.1271367	France
+PV094741	Aedes japonicus	140438	2025-03-12	PRJNA1219649	SAMN46588171	RMNH.INS.1271379	Netherlands
+PV176470	Culex quinquefasciatus	7176	2025-03-12				Indian Ocean
+PV191290	Aedes antuensis	3402264	2026-01-20				
+PX852250	Psorophora columbiae	869070	2026-01-19				
+PX852254	Uranotaenia nivipleura	1245378	2026-01-19				
+PZ824775	Ochlerotatus andersoni	3740403	2026-08-22			ANIC:29-062685	Australia
+PZ824783	Ochlerotatus burpengaryensis	3048044	2026-08-22				Australia
+PZ824789	Ochlerotatus camptorhynchus	644619	2026-08-22				Australia
+PZ824811	Ochlerotatus imperfectus	3740408	2026-08-22				Australia
+PZ824870	Ochlerotatus vigilax	569589	2026-08-22			ANIC:29-062598	Australia
+PZ824886	Anopheles corethroides	3740454	2026-08-22				Australia
+PZ824891	Coquillettidia aurata	3740445	2026-08-22			ANIC:29-062765	Australia
+PZ824899	Culex annulirostris	162997	2026-08-22			ANIC:29-058358	Australia
+PZ824920	Culex bitaeniorhynchus	69822	2026-08-22			ANIC:29-058858	Australia
+PZ824924	Culex cylindricus	1808015	2026-08-22				Australia
+PZ824925	Culex douglasi	3014971	2026-08-22				Australia
+PZ824952	Culex sitiens	162998	2026-08-22				Australia
+PZ824973	Culex squamosus	1905333	2026-08-22				Australia
+PZ824981	Culiseta weindorferi	3740449	2026-08-22			ANIC:29-062757	Australia
+PZ824995	Verrallina funerea	1590998	2026-08-22				Australia
+PZ825009	Aedes alboannulatus	1806178	2026-08-22			ANIC:29-062573	Australia
+PZ825014	Aedes rubrithorax	1806179	2026-08-22			ANIC:29-062620	Australia
+PZ825024	Tripteroides argenteiventris	3740463	2026-08-22			ANIC:29-062610	Indonesia
+PQ587028	Psorophora ferox	7183	2025-07-16				USA
+PQ587043	Culex restuans	38742	2025-07-16				USA
+PQ588175	Ochlerotatus communis	329099	2025-05-01			Ae_com_2	Germany
+PQ613907	Ochlerotatus hendersoni	104516	2025-09-04				USA
+PV094668	Anopheles messeae	41430	2025-03-12	PRJNA1219649	SAMN46588098	RMNH.INS.1271299	Netherlands
+PV094681	Anopheles claviger	120868	2025-03-12	PRJNA1219649	SAMN46588111	RMNH.INS.1271312	Netherlands
+PX852267	Uranotaenia macfarlanei	1245377	2026-01-19				
+PZ824800	Ochlerotatus continentalis	3740406	2026-08-22			ANIC:29-062703	Australia
+PZ824822	Ochlerotatus multiplex	2321074	2026-08-22			ANIC:29-062743	Australia
+PZ824837	Aedes notoscriptus	508665	2026-08-22				Australia
+PZ824868	Ochlerotatus vigilax	569589	2026-08-22			ANIC:29-062595	Australia
+PZ824986	Mansonia uniformis	308735	2026-08-22			ANIC:29-062773	Australia
+PZ825002	Verrallina reesi	3740475	2026-08-22				Australia
+PZ825029	Tripteroides tasmaniensis	1806187	2026-08-22			ANIC:29-062616	Australia
+OZ248561	Anopheles minimus	112268	2025-04-04	PRJEB88031	SAMEA114089976		Thailand
+CM169863	Anopheles quadrimaculatus	7166	2026-05-01	PRJNA1433450	SAMN56366256		
+ON254138	Toxorhynchites edwardsi	1245332	2025-08-21				China
+ON254140	Collessius hatorii	706477	2025-08-21				China
+PQ164520	Culex mimeticus	421623	2025-08-21				
+PQ588170	Aedes vexans	7163	2025-05-01			Ae_vex_2	Germany
+PQ588194	Anopheles maculipennis	41429	2025-05-01			An_mac_1	Germany
+PQ588197	Ochlerotatus sticticus	120878	2025-05-01			Ae_stic_1	Germany
+PQ635997	Aedes aegypti	7159	2025-12-25				Cote d'Ivoire
+PQ997925	Trichoprosopon digitatum	704163	2025-02-11	PRJNA1211099	SAMN46265287		Brazil
+PV094671	Coquillettidia richiardii	1245328	2025-03-12	PRJNA1219649	SAMN46588101	RMNH.INS.1271302	Netherlands
+PV094700	Ochlerotatus rusticus	120877	2025-03-12	PRJNA1219649	SAMN46588130	RMNH.INS.1271331	Netherlands
+PV094708	Ochlerotatus punctor	46209	2025-03-12	PRJNA1219649	SAMN46588138	RMNH.INS.1271339	Netherlands
+PV094720	Culiseta annulata	332058	2025-03-12	PRJNA1219649	SAMN46588150	RMNH.INS.1271352	Netherlands
+PV094727	Culiseta morsitans	329107	2025-03-12	PRJNA1219649	SAMN46588157	RMNH.INS.1271360	Netherlands
+PV094732	Ochlerotatus detritus	120873	2025-03-12	PRJNA1219649	SAMN46588162	RMNH.INS.1271368	France
+PV094735	Ochlerotatus flavescens	662894	2025-03-12	PRJNA1219649	SAMN46588165	RMNH.INS.1271371	Netherlands
+PV191291	Aedes mubiensis	3402265	2026-01-20				
+PV541696	Culex tritaeniorhynchus	7178	2025-12-11				
+PX852269	Uranotaenia ryukyuana	3569225	2026-01-19				
+PZ349610	Culex pallidothorax	345924	2026-06-30				China
+PZ576756	Anopheles stephensi	30069	2026-07-01				India
+PZ824763	Aedeomyia catasticta	308708	2026-08-22			ANIC:29-062665	Australia
+PZ824776	Ochlerotatus andersoni	3740403	2026-08-22			ANIC:29-062684	Australia
+PZ824785	Ochlerotatus calcariae	3740405	2026-08-22			ANIC:29-062690	Australia
+PZ824812	Ochlerotatus keefei	3740409	2026-08-22				Australia
+PZ824841	Ochlerotatus procax	1197336	2026-08-22				Australia
+PZ824858	Ochlerotatus stricklandi	3114452	2026-08-22			ANIC:29-062590	Australia
+PZ824881	Anopheles annulipes	376584	2026-08-22				Australia
+PZ824888	Anopheles pseudostigmaticus	3740456	2026-08-22				Australia
+PZ824910	Culex australicus	260110	2026-08-22			ANIC:29-058728	Australia
+PZ824932	Culex hilli	3114454	2026-08-22			ANIC:29-062247	Australia
+PZ824942	Culex pullus	1905332	2026-08-22			ANIC:29-061106	Australia
+PZ824993	Verrallina carmenti	3014973	2026-08-22			ANIC:29-062749	Australia
+PZ824996	Verrallina funerea	1590998	2026-08-22			ANIC:29-062751	Australia
+PZ824998	Verrallina lineata	569591	2026-08-22				Australia
+PZ824999	Verrallina reesi	3740475	2026-08-22			ANIC:29-062753	Australia
+PZ825010	Aedes milsoni	3014958	2026-08-22			ANIC:29-062577	Australia
+PQ588171	Ochlerotatus annulipes	866103	2025-05-01			Ae_ann_2	Germany
+PQ588200	Ochlerotatus caspius	120870	2025-05-01			Ae_casp_2	Germany
+PV094705	Ochlerotatus communis	329099	2025-03-12	PRJNA1219649	SAMN46588135	RMNH.INS.1271336	Netherlands
+PV094715	Ochlerotatus caspius	120870	2025-03-12	PRJNA1219649	SAMN46588145	RMNH.INS.1271347	Netherlands
+PV094728	Ochlerotatus sticticus	120878	2025-03-12	PRJNA1219649	SAMN46588158	RMNH.INS.1271361	Netherlands
+PZ824779	Ochlerotatus australis	71823	2026-08-22			ANIC:29-062660	Australia
+PZ824824	Ochlerotatus nivalis	3014954	2026-08-22			ANIC:29-062719	Australia
+PZ824833	Aedes notoscriptus	508665	2026-08-22			ANIC:29-062636	Australia
+PZ824840	Ochlerotatus postspiraculosis	3740399	2026-08-22			ANIC:29-062746	Australia
+PZ824843	Aedes purpureus	3740393	2026-08-22			ANIC:29-062642	Australia
+PZ824864	Aedes tremulus	1806181	2026-08-22			ANIC:29-062673	Australia
+PZ824917	Culex australicus	260110	2026-08-22			ANIC:29-060589	Australia
+PZ824938	Culex palpalis	163000	2026-08-22				Australia
+PZ824951	Culex sitiens	162998	2026-08-22				Australia
+PZ825011	Aedes milsoni	3014958	2026-08-22			ANIC:29-062578	Australia
+PZ825021	Aedes mackerrasi	3740395	2026-08-22			ANIC:29-062627	Australia
+OZ475275	Anopheles gambiae	7165	2026-05-27	PRJEB113533	SAMEA12928232		Gabon
+OZ484916	Anopheles dirus	7168	2026-06-20	PRJEB115127	SAMEA117642617		Thailand
+QB179903	Aedes togoi	55967	2026-11-03	PRJNA1370975	SAMN53488104		Canada
+CM127247	Aedes mascarensis	590165	2025-09-12	PRJNA1199517	SAMN45876825		Mauritius
+PP385940	Anopheles coustani	139045	2025-03-05				Zambia
+PP385942	Anopheles coustani	139045	2025-03-05				Zambia
+PQ588181	Aedes japonicus	140438	2025-05-01			Ae_jap_1	Germany
+PV094723	Culex pipiens	7175	2025-03-12	PRJNA1219649	SAMN46588153	RMNH.INS.1271356	Netherlands
+PV094726	Culiseta morsitans	329107	2025-03-12	PRJNA1219649	SAMN46588156	RMNH.INS.1271359	Netherlands
+PV550474	Anopheles stephensi	30069	2025-04-28				
+PX852258	Mansonia titillans	869066	2026-01-19				
+PZ824792	Ochlerotatus camptorhynchus	644619	2026-08-22			ANIC:29-062691	Australia
+PZ824803	Ochlerotatus cunabulanus	3740407	2026-08-22			ANIC:29-062705	Australia
+PZ824829	Ochlerotatus normanensis	666361	2026-08-22			ANIC:29-062724	Australia
+PZ824835	Aedes notoscriptus	508665	2026-08-22			ANIC:29-062632	Australia
+PZ824842	Ochlerotatus pseudonormanensis	2654760	2026-08-22				Australia
+PZ824871	Ochlerotatus vigilax	569589	2026-08-22				Australia
+PZ824921	Culex crinicauda	2821046	2026-08-22			ANIC:29-058900	Australia
+PZ824929	Culex globocoxitus	1806176	2026-08-22			ANIC:29-058979	Australia
+PZ824975	Culex tritaeniorhynchus	7178	2026-08-22				Australia
+PZ824980	Culiseta inconspicua	1806175	2026-08-22			ANIC:29-062756	Australia
+PZ825013	Aedes rubrithorax	1806179	2026-08-22			ANIC:29-062649	Australia
+PZ825025	Tripteroides atripes	1806186	2026-08-22			ANIC:29-062775	Australia
+PZ825031	Tripteroides tasmaniensis	1806187	2026-08-22			ANIC:29-062615	Australia
+QB318467	Culex murrelli	314561	2026-11-18			MG1	China
+PQ587049	Uranotaenia lowii	190385	2025-07-16				USA
+PV094725	Culiseta morsitans	329107	2025-03-12	PRJNA1219649	SAMN46588155	RMNH.INS.1271358	Netherlands
+PV191286	Aedes elsiae	159648	2026-01-20				
+PX852251	Deinocerites cancer	53525	2026-01-19				
+PX852261	Coquillettidia ochracea	1771330	2026-01-19				
+CM169867	Anopheles quadrimaculatus	7166	2026-05-01	PRJNA1433452	SAMN56366255		
+PV094730	Ochlerotatus sticticus	120878	2025-03-12	PRJNA1219649	SAMN46588160	RMNH.INS.1271363	Netherlands
+PV191285	Aedes albolateralis	1245338	2026-01-20				
+PX852259	Culiseta inornata	704160	2026-01-19				
+PZ201019	Aedes albopictus	7160	2026-04-03				Turkey
+PZ349608	Culex pseudovishnui	100677	2026-06-30				China
+PZ824778	Aedes auridorsum	3740394	2026-08-22			ANIC:29-062626	Australia
+PZ824817	Ochlerotatus longirostris	2900298	2026-08-22			ANIC:29-062747	Australia
+PZ824830	Ochlerotatus normanensis	666361	2026-08-22				Australia
+PZ824834	Aedes notoscriptus	508665	2026-08-22			ANIC:29-062637	Australia
+PZ824846	Ochlerotatus purpuriventris	3740411	2026-08-22			ANIC:29-062731	Australia
+PZ824914	Culex australicus	260110	2026-08-22			ANIC:29-058394	Australia
+PZ825008	Aedes rubrithorax	1806179	2026-08-22				Australia
+PZ825033	Tripteroides apicotriangulatus	3740462	2026-08-22				Australia
+OZ248585	Anopheles squamosus	911292	2025-04-04	PRJEB88038	SAMEA116048910		Madagascar
+OZ475284	Anopheles funestus	62324	2026-05-27	PRJEB113527	SAMEA12928241		Cameroon
+OZ475440	Anopheles funestus	62324	2026-05-27	PRJEB113515	SAMEA12928220		Gabon
+OZ521185	Ochlerotatus rusticus	120877	2026-08-19	PRJEB123840	SAMEA112232579		United Kingdom
+ON254141	Aedes elsiae	159648	2025-08-21				China
+PQ587044	Culex salinarius	38743	2025-07-16				USA
+PQ588173	Ochlerotatus flavescens	662894	2025-05-01			MD_0229	Moldova
+PQ591851	Psorophora horrida	2067438	2025-07-16				USA
+PQ635937	Aedes aegypti	7159	2025-12-25				Burkina Faso
+PV094680	Anopheles claviger	120868	2025-03-12	PRJNA1219649	SAMN46588110	RMNH.INS.1271311	Netherlands
+PV094685	Culex territans	42431	2025-03-12	PRJNA1219649	SAMN46588115	RMNH.INS.1271316	Netherlands
+PV094716	Ochlerotatus caspius	120870	2025-03-12	PRJNA1219649	SAMN46588146	RMNH.INS.1271348	Netherlands
+PV094717	Anopheles plumbeus	227531	2025-03-12	PRJNA1219649	SAMN46588147	RMNH.INS.1271349	Netherlands
+PV094729	Ochlerotatus sticticus	120878	2025-03-12	PRJNA1219649	SAMN46588159	RMNH.INS.1271362	Netherlands
+PV094734	Ochlerotatus flavescens	662894	2025-03-12	PRJNA1219649	SAMN46588164	RMNH.INS.1271370	Netherlands
+PV176432	Culex quinquefasciatus	7176	2025-03-12				Indian Ocean
+PV541698	Culex tritaeniorhynchus	7178	2025-12-11				
+PX852253	Orthopodomyia andamanensis	3569222	2026-01-19				
+PX852263	Armigeres omissus	3569224	2026-01-19				
+PZ453677	Culex iolambdis	1085689	2026-06-01	PRJNA1463107	SAMN59248825	4G81-B	Peru
+PZ824768	Aedes albolineatus	1245349	2026-08-22			ANIC:29-062748	Papua New Guinea
+PZ824774	Ochlerotatus andersoni	3740403	2026-08-22			ANIC:29-062682	Australia
+PZ824781	Ochlerotatus bancroftianus	856742	2026-08-22				Australia
+PZ824820	Aedes mallochi	1806183	2026-08-22			ANIC:29-062640	Australia
+PZ824825	Ochlerotatus nivalis	3014954	2026-08-22			ANIC:29-062722	Australia
+PZ824839	Ochlerotatus postspiraculosis	3740399	2026-08-22			ANIC:29-062745	Australia
+PZ824848	Ochlerotatus ratcliffei	3114451	2026-08-22			ANIC:29-062733	Australia
+PZ824865	Aedes tremulus	1806181	2026-08-22				Australia
+PZ824878	Anopheles annulipes	376584	2026-08-22				Australia
+PZ824897	Coquillettidia xanthogaster	569586	2026-08-22				Australia
+PZ824907	Culex annulirostris	162997	2026-08-22				Australia
+PZ824922	Culex crinicauda	2821046	2026-08-22				Australia
+PZ824926	Culex edwardsi	1041092	2026-08-22			ANIC:29-058906	Papua New Guinea
+PZ824936	Culex palpalis	163000	2026-08-22				Australia
+PZ824941	Culex pseudomelanoconia	3740461	2026-08-22				Australia
+PZ824976	Culex vicinus	3740457	2026-08-22				Australia
+PZ824984	Lutzia halifaxii	1245329	2026-08-22				Australia
+PZ824994	Verrallina funerea	1590998	2026-08-22			ANIC:29-062750	Australia
+PZ825019	Aedes subbasalis	3014963	2026-08-22			ANIC:29-062655	Australia
+PZ825038	Aedes alternans	569587	2026-08-22			ANIC:29-062678	Australia
+PQ587034	Psorophora mathesoni	3014950	2025-07-16				USA
+OZ475270	Anopheles gambiae	7165	2026-05-27	PRJEB113536	SAMEA12928235		Tanzania
+OZ475328	Anopheles funestus	62324	2026-05-27	PRJEB113522	SAMEA12928225		Gabon
+ON254137	Toxorhynchites gravelyi	1245333	2025-08-21				China
+OZ475558	Anopheles coluzzii	1518534	2026-05-27	PRJEB113510	SAMEA12928261		United Kingdom
+PP068255	Anopheles squamosus	911292	2025-12-02				Zambia
+PP385941	Anopheles coustani	139045	2025-03-05				Zambia
+PQ510210	Ochlerotatus dorsalis	663928	2025-01-09				
+PQ585799	Toxorhynchites rutilus	53553	2025-07-16				USA
+PQ587025	Anopheles punctipennis	102899	2025-07-16				USA
+PQ587031	Psorophora columbiae	869070	2025-07-16				USA
+PQ588176	Ochlerotatus punctor	46209	2025-05-01			Ae_punc_1	Germany
+PQ588187	Culex torrentium	42433	2025-05-01			2A1	Germany
+PQ588198	Aedes geniculatus	120874	2025-05-01			Ae_gen_1	Germany
+PQ588199	Culiseta fumipennis	1538645	2025-05-01			Cs_mors_2	Germany
+PQ613908	Ochlerotatus infirmatus	980429	2025-09-04				USA
+PQ613910	Ochlerotatus triseriatus	7162	2025-09-04				USA
+PV094684	Culex modestus	545656	2025-03-12	PRJNA1219649	SAMN46588114	RMNH.INS.1271315	Netherlands
+PV094724	Culex pipiens	7175	2025-03-12	PRJNA1219649	SAMN46588154	RMNH.INS.1271357	Netherlands
+PV094743	Aedes japonicus	140438	2025-03-12	PRJNA1219649	SAMN46588173	RMNH.INS.1271381	Netherlands
+PV548880	Anopheles stephensi	30069	2025-04-28				
+PX530407	Culiseta alaskaensis	1788509	2025-11-24				Latvia
+PX852252	Culiseta incidens	1582038	2026-01-19				
+PX852255	Mimomyia luzonensis	704170	2026-01-19				
+PX852264	Aedeomyia catasticta	308708	2026-01-19				
+PX852265	Opifex fuscus	704161	2026-01-19				
+PZ824784	Ochlerotatus burpengaryensis	3048044	2026-08-22				Australia
+PZ824796	Ochlerotatus clelandi	1969955	2026-08-22			ANIC:29-062698	Australia
+PZ824799	Ochlerotatus clelandi	1969955	2026-08-22			ANIC:29-062730	Australia
+PZ824807	Ochlerotatus flavifrons	2321073	2026-08-22			ANIC:29-062708	Australia
+PZ824808	Ochlerotatus flavifrons	2321073	2026-08-22			ANIC:29-062706	Australia
+PZ824850	Aedes scutellaris	373850	2026-08-22			ANIC:29-062781	Australia
+PZ824869	Ochlerotatus vigilax	569589	2026-08-22			ANIC:29-062596	Australia
+PZ824873	Ochlerotatus vigilax	569589	2026-08-22				Australia
+PZ824876	Ochlerotatus wasselli	3740412	2026-08-22				Australia
+PZ824905	Culex annulirostris	162997	2026-08-22				Australia
+PZ825018	Aedes rupestris	3014961	2026-08-22			ANIC:29-062651	Australia
+PZ825026	Tripteroides magnesianus	3740477	2026-08-22			ANIC:29-062617	Australia
+PZ825035	Tripteroides punctolateralis	3114456	2026-08-22				Australia
+PZ825036	Aedes alternans	569587	2026-08-22			ANIC:29-062677	Australia
+OZ475261	Anopheles marshallii	1521116	2026-05-27	PRJEB113538	SAMEA12928238		Gabon
+OZ475332	Anopheles gambiae	7165	2026-05-27	PRJEB113528	SAMEA12928230		Gabon
+OZ475428	Anopheles darlingi	43151	2026-05-27	PRJEB113512	SAMEA12928219		French Guiana
+PQ636013	Aedes aegypti	7159	2025-12-25				Burkina Faso

@@ -1,0 +1,11 @@
+file	rows	decision_or_count_changes	numeric_differences	max_absolute_difference
+report/species.tsv	128	0	0	0.0
+report/genus.tsv	28	0	0	0.0
+report/perturbations.tsv	52	0	0	0.0
+report/sensitivity.tsv	240	0	0	0.0
+report/matched.tsv	70	0	42	2.1860448073951488e-07
+report/predictions.tsv	2937	0	16039	1.1279565942379222e-06
+transfer/species.tsv	48	0	0	0.0
+transfer/genus.tsv	12	0	0	0.0
+transfer/predictions.tsv	118	0	0	0.0
+addition_scores.tsv	50	0	0	0.0

@@ -1,0 +1,36 @@
+source	status	rank	form	rows
+COX1	label_and_status		set	27
+COX1	multiple_labels		set	1
+COX1	no_call		scalar	105
+COX1	no_call		set	354
+COX1	other_rank	genus	tuple	5
+COX1	other_rank	no rank	tuple	1326
+COX1	other_rank	species group	tuple	5
+COX1	other_rank	species subgroup	tuple	2
+COX1	other_rank	subfamily	tuple	12
+COX1	other_rank	subgenus	tuple	47
+COX1	other_rank	suborder	tuple	1
+COX1	other_rank	tribe	tuple	18
+COX1	species	species	tuple	84
+ITS2	label_and_status		set	40
+ITS2	multiple_labels		set	887
+ITS2	no_call		scalar	26
+ITS2	no_call		set	18
+ITS2	other_rank	genus	tuple	27
+ITS2	other_rank	no rank	tuple	603
+ITS2	other_rank	subfamily	tuple	2
+ITS2	other_rank	subgenus	tuple	43
+ITS2	other_rank	subspecies	tuple	7
+ITS2	other_rank	tribe	tuple	47
+ITS2	species	species	tuple	287
+archive	no_call		scalar	21
+archive	other_rank	family	tuple	5
+archive	other_rank	genus	tuple	37
+archive	other_rank	no rank	tuple	1525
+archive	other_rank	species group	tuple	9
+archive	other_rank	species subgroup	tuple	2
+archive	other_rank	subfamily	tuple	20
+archive	other_rank	subgenus	tuple	55
+archive	other_rank	suborder	tuple	3
+archive	other_rank	tribe	tuple	63
+archive	species	species	tuple	247

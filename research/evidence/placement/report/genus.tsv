@@ -1,0 +1,29 @@
+panel	method	n	correct	wrong	deferred	precision	yield_rate
+ENA	genus_fallback	460	320	23	117	0.932945	0.695652
+ENA	py_genus	460	380	49	31	0.885781	0.826087
+ENA	distance_genus	460	220	3	237	0.986547	0.478261
+ENA	placement_genus	460	214	2	244	0.990741	0.465217
+new451	genus_fallback	396	256	23	117	0.917563	0.646465
+new451	py_genus	396	316	49	31	0.865753	0.79798
+new451	distance_genus	396	156	3	237	0.981132	0.393939
+new451	placement_genus	396	150	2	244	0.986842	0.378788
+voucher	genus_fallback	239	174	8	57	0.956044	0.728033
+voucher	py_genus	239	206	19	14	0.915556	0.861925
+voucher	distance_genus	239	114	0	125	1.0	0.476987
+voucher	placement_genus	239	108	0	131	1.0	0.451883
+no_conflicts	genus_fallback	458	319	22	117	0.935484	0.696507
+no_conflicts	py_genus	458	379	48	31	0.887588	0.827511
+no_conflicts	distance_genus	458	219	2	237	0.99095	0.478166
+no_conflicts	placement_genus	458	213	1	244	0.995327	0.465066
+record	genus_fallback	1242	1132	67	43	0.94412	0.911433
+record	py_genus	1242	1147	42	53	0.964676	0.92351
+record	distance_genus	1242	1050	0	192	1.0	0.845411
+record	placement_genus	1242	1050	2	190	0.998099	0.845411
+novel	genus_fallback	1235	1125	67	43	0.943792	0.910931
+novel	py_genus	1235	1140	42	53	0.964467	0.923077
+novel	distance_genus	1235	1043	0	192	1.0	0.844534
+novel	placement_genus	1235	1039	2	194	0.998079	0.841296
+genus_removed	genus_fallback	685	0	91	594	0.0	0.0
+genus_removed	py_genus	685	0	488	197	0.0	0.0
+genus_removed	distance_genus	685	0	0	685		0.0
+genus_removed	placement_genus	685	0	0	685		0.0

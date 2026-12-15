@@ -1,0 +1,13 @@
+panel	method	n	correct	wrong	deferred
+older	guard_genus	118	109	0	9
+older	open_genus	118	100	0	18
+older	synthesis_genus	118	100	0	18
+older_new451	guard_genus	38	29	0	9
+older_new451	open_genus	38	20	0	18
+older_new451	synthesis_genus	38	20	0	18
+older_new641	guard_genus	39	30	0	9
+older_new641	open_genus	39	21	0	18
+older_new641	synthesis_genus	39	21	0	18
+older_voucher	guard_genus	14	14	0	0
+older_voucher	open_genus	14	13	0	1
+older_voucher	synthesis_genus	14	13	0	1

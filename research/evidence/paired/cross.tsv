@@ -1,0 +1,60 @@
+pair	COX1	ITS2	archive	archive_rank	archive_id_matches	rows
+neither_called	no_call	no_call	no_call			21
+one_other_rank	no_call	other_rank	other_rank	genus	ITS2	26
+one_other_rank	no_call	other_rank	other_rank	no rank	ITS2	75
+one_other_rank	no_call	other_rank	other_rank	subfamily	ITS2	2
+one_other_rank	no_call	other_rank	other_rank	subgenus	ITS2	22
+one_other_rank	no_call	other_rank	other_rank	tribe	ITS2	37
+one_other_rank	other_rank	no_call	other_rank	genus	COX1	1
+one_other_rank	other_rank	no_call	other_rank	no rank	COX1	9
+one_other_rank	other_rank	no_call	other_rank	subfamily	COX1	2
+one_other_rank	other_rank	no_call	other_rank	subgenus	COX1	2
+one_other_rank	other_rank	no_call	other_rank	suborder	COX1	1
+one_other_rank	other_rank	no_call	other_rank	tribe	COX1	5
+one_species_other_no_call	no_call	species	species	species	ITS2	165
+one_species_other_no_call	species	no_call	species	species	COX1	3
+one_species_other_rank	other_rank	species	other_rank	family	neither	1
+one_species_other_rank	other_rank	species	other_rank	no rank	COX1	24
+one_species_other_rank	other_rank	species	other_rank	species group	COX1	5
+one_species_other_rank	other_rank	species	other_rank	species subgroup	COX1	2
+one_species_other_rank	other_rank	species	other_rank	subgenus	neither	1
+one_species_other_rank	other_rank	species	other_rank	tribe	COX1	1
+one_species_other_rank	species	other_rank	other_rank	subfamily	neither	1
+one_species_other_rank	species	other_rank	other_rank	subgenus	ITS2	1
+other_ranks_different_ids	other_rank	other_rank	other_rank	no rank	COX1	7
+other_ranks_different_ids	other_rank	other_rank	other_rank	no rank	ITS2	13
+other_ranks_different_ids	other_rank	other_rank	other_rank	subfamily	COX1	10
+other_ranks_different_ids	other_rank	other_rank	other_rank	tribe	COX1	1
+other_ranks_different_ids	other_rank	other_rank	other_rank	tribe	ITS2	2
+other_ranks_same_id	other_rank	other_rank	other_rank	no rank	both	514
+other_ranks_same_id	other_rank	other_rank	other_rank	subgenus	both	10
+other_ranks_same_id	other_rank	other_rank	other_rank	tribe	both	7
+species_agree	species	species	species	species	both	67
+species_disagree	species	species	other_rank	species group	neither	4
+species_disagree	species	species	other_rank	subgenus	neither	6
+species_disagree	species	species	species	species	ITS2	1
+unresolved	label_and_status	label_and_status	other_rank	family	neither	2
+unresolved	label_and_status	label_and_status	species	species	neither	1
+unresolved	label_and_status	multiple_labels	other_rank	no rank	neither	13
+unresolved	label_and_status	other_rank	other_rank	no rank	ITS2	1
+unresolved	label_and_status	species	other_rank	family	neither	1
+unresolved	label_and_status	species	other_rank	no rank	neither	1
+unresolved	label_and_status	species	species	species	ITS2	8
+unresolved	multiple_labels	label_and_status	other_rank	no rank	neither	1
+unresolved	no_call	label_and_status	other_rank	family	neither	1
+unresolved	no_call	label_and_status	other_rank	no rank	neither	3
+unresolved	no_call	label_and_status	other_rank	subfamily	neither	3
+unresolved	no_call	label_and_status	other_rank	subgenus	neither	4
+unresolved	no_call	label_and_status	other_rank	tribe	neither	6
+unresolved	no_call	label_and_status	species	species	neither	2
+unresolved	no_call	multiple_labels	other_rank	genus	neither	10
+unresolved	no_call	multiple_labels	other_rank	no rank	neither	81
+unresolved	no_call	multiple_labels	other_rank	subfamily	neither	1
+unresolved	other_rank	label_and_status	other_rank	no rank	COX1	2
+unresolved	other_rank	label_and_status	other_rank	subgenus	COX1	8
+unresolved	other_rank	label_and_status	other_rank	suborder	neither	2
+unresolved	other_rank	label_and_status	other_rank	tribe	COX1	4
+unresolved	other_rank	multiple_labels	other_rank	no rank	COX1	767
+unresolved	other_rank	multiple_labels	other_rank	no rank	neither	14
+unresolved	other_rank	multiple_labels	other_rank	subfamily	neither	1
+unresolved	species	label_and_status	other_rank	subgenus	neither	1

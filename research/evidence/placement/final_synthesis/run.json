@@ -1,0 +1,34 @@
+{
+  "policy": "synthesis",
+  "prior": 0.5,
+  "threshold": 0.95,
+  "assets": {
+    "labels.json": "67b10e23f66a6606efa76aa3aab2335c1a13a8820915db2407c47a49b178a843",
+    "models.json": "12660f04151a1bac1c7d80b493ce58a6765bb05789ba52c7c2951dd0d82a0531",
+    "decision.json": "11e39449a0647a26f97b6a6f070610c32d3d35feb8d6950a6cf5103c0ed15c3a",
+    "engine.py": "35cb3a9f07855a4af7c436d2bdb932db8baaceb05fdf941db1bba3cc8e64fd53",
+    "decision.py": "bc374a3031a03dc2030f6745f72df8a80b70aa1c7f9b1f26f2dde26f43c87bee",
+    "place.py": "2532cddec2ecbdfb2515d82e2efd6c70ff8de7797c2e87822225afb0e158a204",
+    "design.py": "f974037863ef3a621055fc9bea1162c5d76d31810e4d2827e08bc8f3cbc72998",
+    "synthesis.py": "859cefa4303cd7cf753ab62b513ded0fc755c87d632e744576b3a988c6aa60f5",
+    "synthesis.json": "6cad667431c5757ff45080dcc38d4c81078f3f49d32de2ea7cdca119ea3a78da",
+    "comparators.py": "74d50d3d467da18751450efab0570b4a5602f769ddda9666910846af08a8ef7f",
+    "information.py": "66536478de343dcf4a1ab5508a78483fe41949eef791af70714ead13fc06d3f4",
+    "novelty.py": "869c14d2c7a18202dbd1de8620aac4bb0a45c226171c3a4676c933fc3c7f4825"
+  },
+  "min_observed": 451,
+  "layout": "aligned",
+  "query_sha256": "1dcaecaa1076357c04c9683bd8148da10938bc0a274221f0b8667dd9ce9b6e3c",
+  "ref_sha256": "cf39f99b40cdf3c6348ff8b462e29137cf1cd1081dcd72187cbab12daac00051",
+  "tree_sha256": "bf745433a7026942227262a830445b8a34f01fdd1f901bf2a8e01d12918331d4",
+  "inputs": 460,
+  "mapped": 460,
+  "unique": 369,
+  "counts": {
+    "species": 48,
+    "genus": 168,
+    "defer": 244
+  },
+  "calls_sha256": "5e71c9f8973db97fd7ee2677363e0ce6abf21e0b5ea9d9c00a6f5ee46d1ba8de",
+  "threads": 2
+}

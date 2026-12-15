@@ -1,0 +1,53 @@
+arm	method	swapped_labels	n	changes	correct	wrong	overcalls	median_support_change
+release_tree	guard	0	460	0	119	6	23	0.0
+release_tree	combined	0	460	0	58	1	5	0.0
+release_tree	open_placement	0	460	0	8	1	0	0.0
+release_tree	placement_genus	0	460	0	214	2		0.0
+jc_model	guard	0	460	0	119	6	23	0.0
+jc_model	combined	0	460	6	64	1	5	0.0
+jc_model	open_placement	0	460	0	8	1	0	0.0
+jc_model	placement_genus	0	460	12	211	3		0.0
+lengths	guard	0	460	0	119	6	23	0.0
+lengths	combined	0	460	7	65	1	5	0.0
+lengths	open_placement	0	460	0	8	1	0	0.0
+lengths	placement_genus	0	460	50	183	1		0.0
+refit	guard	0	460	0	119	6	23	0.0
+refit	combined	0	460	5	61	1	5	0.0
+refit	open_placement	0	460	0	8	1	0	0.0
+refit	placement_genus	0	460	7	207	2		0.0
+sparse	guard	0	460	12	108	5	23	0.0
+sparse	combined	0	460	28	42	1	5	0.0
+sparse	open_placement	0	460	9	0	0	0	0.0
+sparse	placement_genus	0	460	26	198	2		0.0
+permute1_rep0	guard	28	460	0	119	6	23	0.0
+permute1_rep0	combined	28	460	4	54	1	5	0.0
+permute1_rep0	open_placement	28	460	0	8	1	0	0.0
+permute1_rep0	placement_genus	28	460	12	208	8		0.0
+permute5_rep0	guard	141	460	17	103	18	23	0.0
+permute5_rep0	combined	141	460	14	46	11	5	0.0
+permute5_rep0	open_placement	141	460	0	8	1	0	0.0
+permute5_rep0	placement_genus	141	460	55	165	21		0.0
+permute1_rep1	guard	28	460	0	119	6	23	0.0
+permute1_rep1	combined	28	460	0	58	1	5	0.0
+permute1_rep1	open_placement	28	460	0	8	1	0	0.0
+permute1_rep1	placement_genus	28	460	15	199	2		0.0
+permute5_rep1	guard	142	460	12	108	7	23	0.0
+permute5_rep1	combined	142	460	5	53	3	5	0.0
+permute5_rep1	open_placement	142	460	0	8	1	0	0.0
+permute5_rep1	placement_genus	142	460	32	182	7		0.0
+permute1_rep2	guard	28	460	8	111	7	23	0.0
+permute1_rep2	combined	28	460	4	54	1	5	0.0
+permute1_rep2	open_placement	28	460	0	8	1	0	0.0
+permute1_rep2	placement_genus	28	460	16	198	3		0.0
+permute5_rep2	guard	142	460	20	100	8	23	0.0
+permute5_rep2	combined	142	460	7	52	2	5	0.0
+permute5_rep2	open_placement	142	460	5	3	1	0	0.0
+permute5_rep2	placement_genus	142	460	33	181	5		0.0
+noise1	guard	0	460	6	116	6	20	0.0
+noise1	combined	0	460	26	36	1	1	0.0
+noise1	open_placement	0	460	5	4	0	0	0.0
+noise1	placement_genus	0	460	11	204	1		0.0
+noise3	guard	0	460	22	106	4	16	0.0
+noise3	combined	0	460	57	6	1	0	0.0
+noise3	open_placement	0	460	9	0	0	0	0.0
+noise3	placement_genus	0	460	24	191	1		0.0

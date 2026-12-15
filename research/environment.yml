@@ -1,0 +1,21 @@
+name: vectreeid-placement-study
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - biopython=1.85
+  - numpy=2.4
+  - scipy=1.17
+  - pandas=3.0
+  - scikit-learn=1.8
+  - ete3=3.1.3
+  - six
+  - blast=2.17
+  - epa-ng=0.3.8
+  - mafft=7.526
+  - fasttree=2.2
+  - gappa=0.9
+  - raxml-ng=2.0
+  - curl

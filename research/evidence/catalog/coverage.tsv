@@ -1,0 +1,5 @@
+marker	scope	records	reference_ids	headers	taxon_ids	species_ids	genera	families	binomial_species_ids	single_record_species	single_pattern_species	no_species_records	min_bases	max_bases	median_bases	known_country_records	known_voucher_records	known_accession_records
+COX1	all	2849	2849	2849	1315	1307	350	66	1196	1029	1029	0	641	641	641	0	0	0
+COX1	Culicidae	755	755	755	225	223	21	1	192	128	128	0	641	641	641	0	0	0
+ITS2	all	11608	11608	11608	3262	3241	675	67	2525	2165	2165	0	201	699	476.0	0	0	0
+ITS2	Culicidae	6172	6172	6172	750	741	28	1	474	381	381	0	204	699	458.0	0	0	0

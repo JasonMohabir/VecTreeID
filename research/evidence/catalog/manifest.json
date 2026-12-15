@@ -1,0 +1,243 @@
+{
+  "commit": "a6d8584ab75c35086f652487d02d04082b57708e",
+  "definitions": [
+    "No specimens or sequences were added or excluded. Row IDs use marker and 1-based file order.",
+    "Taxon IDs come from headers. Species IDs use the deepest species-rank node of the bundled lineage.",
+    "Binomial selects a species name by regex [A-Z][a-z]+ [a-z][a-z-]+ only. It does not validate the name.",
+    "Culicidae uses the bundled family name. All includes records without a family.",
+    "Overlap counts distinct shared species IDs. There is no specimen pairing or evidence of geographic coverage.",
+    "Full hashes are SHA-256 of uppercase ungapped records. Gaps are '-' or '.'. No reverse complements are merged.",
+    "End masks concatenate the indicated first and last COX1 alignment columns. ITS2 lacks common aligned coordinates.",
+    "Non-ACGT symbols compare literally. Empty observations do not enter signature groups.",
+    "Duplicates lists repeated strings per marker and mask. Missing species IDs do not count as distinct species.",
+    "A cross-species match may reflect a shared marker or an annotation issue. No causal label was assigned.",
+    "Shared lineage is the deepest node present in all involved lineages. Absent lineages yield blanks.",
+    "Length indicators use DADA2 query ranges [400,500) COX1 and [100,500) ITS2. They do not filter references.",
+    "Quality counts include only observed flags. A row may carry multiple flags. Tree checks compare label multiplicities.",
+    "Unknown source, voucher and collection fields reflect absent per-record links in the four pinned inputs."
+  ],
+  "inputs": [
+    {
+      "bytes": 1951082,
+      "file": "COX1.reference.msa",
+      "git_blob": "6ab5465bd5aaa33498d941577b2db4b11b35881a",
+      "sha256": "cf39f99b40cdf3c6348ff8b462e29137cf1cd1081dcd72187cbab12daac00051"
+    },
+    {
+      "bytes": 177717,
+      "file": "COX1.reference.resolved.nwk",
+      "git_blob": "a97fbeead972cd9e259cc5bbef6b545d220e5a79",
+      "sha256": "bf745433a7026942227262a830445b8a34f01fdd1f901bf2a8e01d12918331d4"
+    },
+    {
+      "bytes": 6280868,
+      "file": "ITS2.reference.fasta",
+      "git_blob": "72b25565535eda62d1631ac30804e36f3d5bfb7e",
+      "sha256": "22c4606386f4d70eba1d22a1f9fcaa439ac41bd8d4a0cb4a7f2749571c3d8910"
+    },
+    {
+      "bytes": 17389499,
+      "file": "taxonomy.zip",
+      "git_blob": "b7787d3ae7f29bc3bb013038dccba7db56d419c8",
+      "sha256": "7c8c949f6070c3224f4dc00d33ff4b5ed10513fb9a7873a1681dae5cb708019c"
+    }
+  ],
+  "markers": [
+    {
+      "binomial_species_ids": 1196,
+      "families": 66,
+      "genera": 350,
+      "headers": 2849,
+      "known_accession_records": 0,
+      "known_country_records": 0,
+      "known_voucher_records": 0,
+      "marker": "COX1",
+      "max_bases": 641,
+      "median_bases": 641,
+      "min_bases": 641,
+      "no_species_records": 0,
+      "records": 2849,
+      "reference_ids": 2849,
+      "scope": "all",
+      "single_pattern_species": 1029,
+      "single_record_species": 1029,
+      "species_ids": 1307,
+      "taxon_ids": 1315
+    },
+    {
+      "binomial_species_ids": 192,
+      "families": 1,
+      "genera": 21,
+      "headers": 755,
+      "known_accession_records": 0,
+      "known_country_records": 0,
+      "known_voucher_records": 0,
+      "marker": "COX1",
+      "max_bases": 641,
+      "median_bases": 641,
+      "min_bases": 641,
+      "no_species_records": 0,
+      "records": 755,
+      "reference_ids": 755,
+      "scope": "Culicidae",
+      "single_pattern_species": 128,
+      "single_record_species": 128,
+      "species_ids": 223,
+      "taxon_ids": 225
+    },
+    {
+      "binomial_species_ids": 2525,
+      "families": 67,
+      "genera": 675,
+      "headers": 11608,
+      "known_accession_records": 0,
+      "known_country_records": 0,
+      "known_voucher_records": 0,
+      "marker": "ITS2",
+      "max_bases": 699,
+      "median_bases": 476.0,
+      "min_bases": 201,
+      "no_species_records": 0,
+      "records": 11608,
+      "reference_ids": 11608,
+      "scope": "all",
+      "single_pattern_species": 2165,
+      "single_record_species": 2165,
+      "species_ids": 3241,
+      "taxon_ids": 3262
+    },
+    {
+      "binomial_species_ids": 474,
+      "families": 1,
+      "genera": 28,
+      "headers": 6172,
+      "known_accession_records": 0,
+      "known_country_records": 0,
+      "known_voucher_records": 0,
+      "marker": "ITS2",
+      "max_bases": 699,
+      "median_bases": 458.0,
+      "min_bases": 204,
+      "no_species_records": 0,
+      "records": 6172,
+      "reference_ids": 6172,
+      "scope": "Culicidae",
+      "single_pattern_species": 381,
+      "single_record_species": 381,
+      "species_ids": 741,
+      "taxon_ids": 750
+    }
+  ],
+  "outputs": [
+    {
+      "bytes": 564,
+      "file": "inputs.tsv",
+      "git_blob": "d1d7743da615c8f67d9f79f75b3b05360ba2e9b1",
+      "rows": 4,
+      "sha256": "e320d9fcc049cf232ffa48aea51d6f98ddc630b03ce837344f56c051f4ae67e4"
+    },
+    {
+      "bytes": 136316,
+      "file": "tree_labels.tsv",
+      "git_blob": "0c121afe72b3355da4e5aa8272292dc0b151a342",
+      "rows": 2849,
+      "sha256": "22b812e74903311cdbd48e0c07466b5709e4b585d1cde8354016984d85c0c268"
+    },
+    {
+      "bytes": 6114737,
+      "file": "records.tsv",
+      "git_blob": "8001e64065028f2a1ff2fa90cda2ce174eab8170",
+      "rows": 14457,
+      "sha256": "a0b365ead713198bef282961386fdbb0ad8cac4416c1fc0d324f814a263fdd1d"
+    },
+    {
+      "bytes": 455844,
+      "file": "taxa.tsv",
+      "git_blob": "576172e5955cf130de8242d67e2e32aa15d59052",
+      "rows": 4234,
+      "sha256": "daa2634f7de0f7c67dffdd5734625a5e081b40820612d69ee5ce1984c2a44929"
+    },
+    {
+      "bytes": 297057,
+      "file": "species.tsv",
+      "git_blob": "a49e1a6147d61fcc68f4a5997e95b1271b5f8e86",
+      "rows": 4205,
+      "sha256": "c5097b8e78cd29f778ed0365ee08288c8d3aca55b4d4286dde7d964187431acb"
+    },
+    {
+      "bytes": 172,
+      "file": "overlap.tsv",
+      "git_blob": "1a7ee2e0b6543f2003a5a96c48b9c27912546a3b",
+      "rows": 4,
+      "sha256": "d65523a70771081d572b0489925cd1d7323f6e38f316f840552bbe04653c82a9"
+    },
+    {
+      "bytes": 573,
+      "file": "coverage.tsv",
+      "git_blob": "d0fa62ac4cfe5c9b5ebe4d2cf87ed29b88cfbf36",
+      "rows": 4,
+      "sha256": "0b1b19bd7eaad645987ba06f57942603fd0778a19ae7e179cf8ec0ae4a5499cb"
+    },
+    {
+      "bytes": 2229,
+      "file": "masks.tsv",
+      "git_blob": "eb9deb533435d59a598ea7550c84f47dff5af233",
+      "rows": 24,
+      "sha256": "6d089bbd7162d35e96852d00911cb621445c2fa924771062aca5fa577b8bb710"
+    },
+    {
+      "bytes": 190691,
+      "file": "duplicates.tsv",
+      "git_blob": "eadda2d7c7e0c4c7f3c7ecbf621c530e8f36f30c",
+      "rows": 857,
+      "sha256": "6a79fab78cecb94188b6c7292745a98b9583c5d165c03a7f7a99a3e98de2f84a"
+    },
+    {
+      "bytes": 1674,
+      "file": "quality.tsv",
+      "git_blob": "a3703bce168b8d727c7a9a6cf38aed1d625d3074",
+      "rows": 40,
+      "sha256": "331098dc5a0cfea81066e5ea8e0fcac6297dc8ae0a75a9bcd8a24e329cf34edf"
+    }
+  ],
+  "schema": 1,
+  "script_sha256": "59448b31ab3fb66f72d7f805b1c735ff67513375bc1bce90144a2c5b9cbdae25",
+  "source": "https://github.com/JasonMohabir/VecTreeID/tree/a6d8584ab75c35086f652487d02d04082b57708e/reference_databases",
+  "species_overlap": [
+    {
+      "COX1_only": 964,
+      "ITS2_only": 2898,
+      "both": 343,
+      "scope": "all",
+      "subset": "all",
+      "union_species": 4205
+    },
+    {
+      "COX1_only": 861,
+      "ITS2_only": 2190,
+      "both": 335,
+      "scope": "all",
+      "subset": "binomial",
+      "union_species": 3386
+    },
+    {
+      "COX1_only": 82,
+      "ITS2_only": 600,
+      "both": 141,
+      "scope": "Culicidae",
+      "subset": "all",
+      "union_species": 823
+    },
+    {
+      "COX1_only": 59,
+      "ITS2_only": 341,
+      "both": 133,
+      "scope": "Culicidae",
+      "subset": "binomial",
+      "union_species": 533
+    }
+  ],
+  "tag": "v0.2.2",
+  "taxonomy_member": "taxonomy/ncbi_taxon_lineage.diptera.dict.pkl",
+  "tree_counts_match": true
+}

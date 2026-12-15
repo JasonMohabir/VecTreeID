@@ -1,0 +1,8 @@
+method	panel	records	species	genus	defer	label_change	reason_change	projection_change	score_differences	max_absolute_difference	above_tolerance
+guard	public	460	148	195	117	0	0	0	2	1.1102230246251565e-16	0
+guard	field	228	24	84	120	0	0	0	1	1.1102230246251565e-16	0
+open_placement	public	460	9	207	244	0	0	0	0	0.0	0
+open_placement	field	228	0	101	127	0	0	0	1	1.1102230246251565e-16	0
+synthesis	public	460	48	168	244	0	0	0	5	4.336808689942018e-18	0
+synthesis	field	228	4	97	127	0	0	0	8	1.1102230246251565e-16	0
+guard_partial	field	228	29	112	87	0	0	0	0	0.0	0

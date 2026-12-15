@@ -1,0 +1,8 @@
+taxon_id	parent_id	rank	name
+R		root	All
+F	R	family	Shapes
+G	F	genus	Circles
+H	F	genus	Squares
+A	G	species	Red circle
+B	G	species	Blue circle
+C	H	species	Red square

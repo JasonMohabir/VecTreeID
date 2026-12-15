@@ -1,0 +1,5 @@
+scope	subset	union_species	both	COX1_only	ITS2_only
+all	all	4205	343	964	2898
+all	binomial	3386	335	861	2190
+Culicidae	all	823	141	82	600
+Culicidae	binomial	533	133	59	341

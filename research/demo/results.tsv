@@ -1,0 +1,9 @@
+sample_id	status	taxon_id	taxon_name	taxon_rank	min_support	threshold	discordant	marker_audit
+agree	assigned	A	Red circle	species	0.96	0.95	0	"{""X"": {""majority_taxon"": ""A"", ""support"": ""0.98"", ""unknown"": ""0.02""}, ""Y"": {""majority_taxon"": ""A"", ""support"": ""0.96"", ""unknown"": ""0.01""}}"
+ambiguous	assigned	G	Circles	genus	0.98	0.95	0	"{""X"": {""majority_taxon"": ""G"", ""support"": ""1.0"", ""unknown"": ""0""}, ""Y"": {""majority_taxon"": ""B"", ""support"": ""0.98"", ""unknown"": ""0.02""}}"
+broad	assigned	G	Circles	genus	1	0.95	0	"{""X"": {""majority_taxon"": ""G"", ""support"": ""1"", ""unknown"": ""0""}, ""Y"": {""majority_taxon"": ""A"", ""support"": ""1"", ""unknown"": ""0""}}"
+conflict	assigned	G	Circles	genus	1	0.95	1	"{""X"": {""majority_taxon"": ""A"", ""support"": ""1"", ""unknown"": ""0""}, ""Y"": {""majority_taxon"": ""B"", ""support"": ""1"", ""unknown"": ""0""}}"
+distant	assigned	F	Shapes	family	1	0.95	1	"{""X"": {""majority_taxon"": ""A"", ""support"": ""1"", ""unknown"": ""0""}, ""Y"": {""majority_taxon"": ""C"", ""support"": ""1"", ""unknown"": ""0""}}"
+missing	missing_marker					0.95	0	"{""X"": {""majority_taxon"": ""A"", ""unknown"": ""0""}, ""Y"": {""missing"": true}}"
+unknown	no_shared_support					0.95	0	"{""X"": {""majority_taxon"": ""A"", ""unknown"": ""0.10""}, ""Y"": {""majority_taxon"": ""A"", ""unknown"": ""0""}}"
+unresolved	uninformative_marker					0.95	0	"{""X"": {""majority_taxon"": ""A"", ""unknown"": ""0""}, ""Y"": {""majority_taxon"": """", ""unknown"": ""1""}}"
