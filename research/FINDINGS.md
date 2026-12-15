@@ -4,7 +4,7 @@
 
 Retain the release as a baseline. Advance two candidates for independent evaluation, Gappa with a species support cutoff and the information-weighted word classifier. Keep the fitted synthesis experimental. It curtailed false species calls by withholding many correct ones, particularly when an observed barcode differed from every reference. The best investment supported by this experiment is adjudicated reference coverage, with a regression test each time a close relative enters the library.
 
-[Theory and literature](literature.md) · [Code and reproduction](README.md) · [Primary predictions](evidence/placement/report/predictions.tsv) · [Transfer predictions](evidence/placement/transfer/predictions.tsv)
+[Theory and literature](literature.md) · [Code and reproduction](METHODS.md) · [Primary predictions](evidence/placement/report/predictions.tsv) · [Transfer predictions](evidence/placement/transfer/predictions.tsv)
 
 ## 1. The problem has two separate limits
 

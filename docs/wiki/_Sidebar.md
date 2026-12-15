@@ -1,32 +1,27 @@
 **[VecTreeID](../Home.md)**
 
-**Use the software**
-
-- [Quick start](../Getting-started.md)
+- [Install and run](../Getting-started.md)
+- [Input formats](../guide.md#input-contract)
 - [Examples](../Examples.md)
-- [Read a report](../Reading-results.md)
-- [Technical reference](../guide.md)
+- [Read your results](../Reading-results.md)
 - [Troubleshooting](../guide.md#troubleshooting)
+- [Command reference](../guide.md)
+- [Field results](../Field-results.md)
+- [Cite VecTreeID](../Study-notes.md)
 
-**Understand the biology**
+<details>
+<summary>Field guide</summary>
 
-- [What a perfect match means](../Mosquitoes.md)
+- [Mosquito identification](../Mosquitoes.md)
 - [Phylogenetic placement](../Phylogenetic-placement.md)
-- [Species and gene histories](../Species-concepts.md)
-
-**Read length and surveillance**
-
-- [Amplicon information](../Amplicon-information.md)
+- [Species concepts](../Species-concepts.md)
+- [Read length](../Amplicon-information.md)
 - [Interactive example](../Amplicon-information.md#try-the-comparison)
 - [Information limits](../Information-limits.md)
 - [Genomic equity](../Genomic-equity.md)
-
-**Explore the field study**
-
-- [Field results in one figure](../Field-results.md)
-- [Sampling map and mosquito tree](../Biogeography.md)
-- [Three field phylogenies](../Phylogenetic-placement.md#three-barcodes-from-the-field)
-- [Illustrated vertebrate guide](../Blood-meals.md)
+- [Sampling map](../Biogeography.md)
+- [Vertebrate hosts](../Blood-meals.md)
 - [Blood meals by marker](../Cytb-and-16S.md)
-- [Plant DNA and rbcL](../Plant-DNA.md)
-- [Study notes and citation](../Study-notes.md)
+- [Plant DNA](../Plant-DNA.md)
+
+</details>
