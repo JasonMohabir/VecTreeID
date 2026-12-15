@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="42" viewBox="0 0 136 42">
+  <title>Download ZIP</title>
+  <style>
+    .button { fill:#116451;stroke:#116451 } .icon {stroke:#ffffff} text {fill:#ffffff}
+    @media (prefers-color-scheme:dark) {.button {fill:#8de5c2;stroke:#8de5c2} .icon {stroke:#062d27} text {fill:#062d27}}
+  </style>
+  <rect class="button" x=".75" y="1.75" width="134.5" height="38.5" rx="9" stroke-width="1.2"/>
+  <g class="icon" transform="translate(11 11.5) scale(.79)" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></g>
+  <text x="80.5" y="26" text-anchor="middle" font-size="13.5" font-weight="bold" font-family="Helvetica Neue,Arial,sans-serif">Download ZIP</text>
+</svg>

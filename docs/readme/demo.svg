@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="t d">
+<title id="t">ITS2 demo · five of eight samples assigned</title>
+<desc id="d">Heights show input reads. S01 to S04 and S08 were assigned. S05 had too few reads, S06 had no eligible variants, and S07 had no reads.</desc>
+<style>
+ text{font-family:Helvetica Neue,Arial,sans-serif;fill:#153832}
+ .base{fill:#f3f8f6} .frame{stroke:#c4dbd4} .dim{fill:#48665e}
+ .match{fill:#177963} .other{fill:#ad3a54} .blank{fill:#78908d}
+ .tag{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-weight:600;letter-spacing:1px}
+ .num{font-family:Georgia,Charter,serif;font-weight:700;letter-spacing:-1px}
+ @media(prefers-color-scheme:dark){
+   text{fill:#e9f6f1} .base{fill:#102527} .frame{stroke:#365754} .dim{fill:#abc9c4}
+   .match{fill:#79d9b4} .other{fill:#ff95a4} .blank{fill:#74918f}
+ }
+</style>
+<rect x="1" y="1" width="958" height="222" rx="16" class="base frame" stroke-width="1.5"/>
+<text x="36" y="49" font-size="18" class="tag match" font-weight="normal" text-anchor="start">ITS2 DEMO</text>
+<text x="33" y="131" font-size="68" class="num" font-weight="normal" text-anchor="start">5 of 8</text>
+<text x="36" y="173" font-size="21" class="dim" font-weight="normal" text-anchor="start">samples assigned</text>
+<path d="M251 27L251 197" stroke-width="1.5" class="frame"/>
+<text x="286" y="45" font-size="22" class="" font-weight="bold" text-anchor="start">Input reads</text>
+<rect x="626" y="32" width="13" height="13" rx="4" class="match"/>
+<text x="650" y="45" font-size="19" class="dim" font-weight="normal" text-anchor="start">Assigned</text>
+<rect x="771" y="32" width="13" height="13" rx="4" class="other"/>
+<text x="795" y="45" font-size="19" class="dim" font-weight="normal" text-anchor="start">Unassigned</text>
+<path d="M284 163L923 163" stroke-width="1.5" class="frame"/>
+<text x="325" y="79" font-size="19" class="" font-weight="bold" text-anchor="middle">820</text>
+<rect x="304" y="89" width="42" height="73" rx="4" class="match"/>
+<text x="325" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S01</text>
+<text x="404" y="82" font-size="19" class="" font-weight="bold" text-anchor="middle">784</text>
+<rect x="383" y="92" width="42" height="70" rx="4" class="match"/>
+<text x="404" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S02</text>
+<text x="483" y="121" font-size="19" class="" font-weight="bold" text-anchor="middle">345</text>
+<rect x="462" y="131" width="42" height="31" rx="4" class="match"/>
+<text x="483" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S03</text>
+<text x="562" y="94" font-size="19" class="" font-weight="bold" text-anchor="middle">647</text>
+<rect x="541" y="104" width="42" height="58" rx="4" class="match"/>
+<text x="562" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S04</text>
+<text x="641" y="149" font-size="19" class="other" font-weight="bold" text-anchor="middle">38</text>
+<rect x="620" y="159" width="42" height="3" rx="1.5" class="other"/>
+<text x="641" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S05</text>
+<text x="720" y="118" font-size="19" class="other" font-weight="bold" text-anchor="middle">384</text>
+<rect x="699" y="128" width="42" height="34" rx="4" class="other"/>
+<text x="720" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S06</text>
+<text x="799" y="149" font-size="19" class="other" font-weight="bold" text-anchor="middle">0</text>
+<circle cx="799" cy="162" r="3.2" class="other"/>
+<text x="799" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S07</text>
+<text x="878" y="96" font-size="19" class="" font-weight="bold" text-anchor="middle">624</text>
+<rect x="857" y="106" width="42" height="56" rx="4" class="match"/>
+<text x="878" y="193" font-size="18" class="tag dim" font-weight="normal" text-anchor="middle">S08</text>
+</svg>
