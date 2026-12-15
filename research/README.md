@@ -1,6 +1,17 @@
 # COX1 results
 
-**737 of 774 species calls matched the submitted name.** The experimental fallback named a species for 67.66% of 1,144 records across 108 submitted mosquito species. For the released tool, [download VecTreeID](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip) or [view a sample report](../docs/report.png).
+<p align="center">
+  <a href="validation/report/combined.tsv">
+    <picture>
+      <source media="(max-width: 639px)" srcset="../docs/readme/benchmark-small.svg">
+      <img src="../docs/readme/benchmark.svg" width="100%" alt="Experimental Gappa fallback. 737 species calls matched the submitted IDs, 37 disagreed and 370 records received no species call. View the full results table.">
+    </picture>
+  </a>
+</p>
+
+**95.22% precision · 67.66% coverage** across 1,144 records from 108 submitted mosquito species. The experimental fallback made 774 species calls, of which 737 matched the submitted name.
+
+[Download the released tool](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip) · [View a sample report](../docs/report.png)
 
 ## What changed after publication?
 
@@ -8,12 +19,12 @@
 
 This experiment changes the reference library and the rule for naming a species. Gappa sums placement weight by species and requires at least 0.95 to issue a name. The information-weighted method compares short DNA words instead. **Every row below is experimental**, including Gappa with the original library.
 
-| Method | Matches / calls | Precision | Coverage |
-| --- | ---: | ---: | ---: |
-| Gappa, original library | 695 / 732 | 94.95% | 63.99% |
-| Gappa, expanded library | 714 / 751 | 95.07% | 65.65% |
-| Information-weighted, expanded library | 425 / 464 | 91.59% | 40.56% |
-| **Expanded Gappa with original fallback** | **737 / 774** | **95.22%** | **67.66%** |
+| Method | Precision | Coverage |
+| --- | ---: | ---: |
+| Gappa, original library | 94.95%<br>695/732 | 63.99%<br>732/1,144 |
+| Gappa, expanded library | 95.07%<br>714/751 | 65.65%<br>751/1,144 |
+| Information-weighted, expanded library | 91.59%<br>425/464 | 40.56%<br>464/1,144 |
+| **Expanded Gappa with original fallback** | **95.22%**<br>737/774 | **67.66%**<br>774/1,144 |
 
 The expanded library added **400 references** and increased mosquito species representation from **223 to 432**. When expanded Gappa withheld a name, the fallback checked the original library. Compared with Gappa using only the original library, it returned 42 more matching names with the same 37 disagreements. All 42 gains came from the first of two panels.
 

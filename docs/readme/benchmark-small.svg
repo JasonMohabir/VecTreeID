@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="191" viewBox="0 0 480 191" role="img" aria-labelledby="t d">
+<title id="t">Experimental COX1 outcomes</title>
+<desc id="d">Of 1,144 records, 737 species calls matched the submitted ID, 37 disagreed, and 370 were deferred.</desc>
+<style>
+ text{font-family:Helvetica Neue,Arial,sans-serif;fill:#153832}
+ .base{fill:#f3f8f6} .frame{stroke:#c4dbd4} .dim{fill:#48665e}
+ .match{fill:#177963} .other{fill:#ad3a54} .blank{fill:#617c78}
+ .tag{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-weight:600;letter-spacing:1px}
+ .num{font-family:Georgia,Charter,serif;font-weight:700;letter-spacing:-1px}
+ @media(prefers-color-scheme:dark){
+   text{fill:#e9f6f1} .base{fill:#102527} .frame{stroke:#365754} .dim{fill:#abc9c4}
+   .match{fill:#79d9b4} .other{fill:#ff95a4} .blank{fill:#88a6a4}
+ }
+</style>
+<rect x="1" y="1" width="478" height="189" rx="16" class="base frame" stroke-width="1.5"/>
+<rect x="22" y="24" width="275.73" height="15" rx="4" class="match"/>
+<text x="89" y="111" font-size="48" class="num match" font-weight="normal" text-anchor="middle">737</text>
+<text x="89" y="151" font-size="20" class="dim" font-weight="normal" text-anchor="middle">Matches</text>
+<rect x="301.73" y="24" width="13.84" height="15" rx="4" class="other"/>
+<text x="240" y="111" font-size="48" class="num other" font-weight="normal" text-anchor="middle">37</text>
+<text x="240" y="151" font-size="20" class="dim" font-weight="normal" text-anchor="middle">Mismatches</text>
+<path d="M164 65L164 161" stroke-width="1.5" class="frame"/>
+<rect x="319.57" y="24" width="138.43" height="15" rx="4" class="blank"/>
+<text x="389" y="111" font-size="48" class="num blank" font-weight="normal" text-anchor="middle">370</text>
+<text x="389" y="151" font-size="20" class="dim" font-weight="normal" text-anchor="middle">No call</text>
+<path d="M313 65L313 161" stroke-width="1.5" class="frame"/>
+</svg>

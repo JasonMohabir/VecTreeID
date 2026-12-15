@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="205" viewBox="0 0 960 205" role="img" aria-labelledby="t d">
+<title id="t">Experimental COX1 results</title>
+<desc id="d">Of 1,144 records, 737 species calls matched the submitted ID, 37 disagreed, and 370 were deferred.</desc>
+<style>
+ text{font-family:Helvetica Neue,Arial,sans-serif;fill:#153832}
+ .base{fill:#f3f8f6} .frame{stroke:#c4dbd4} .dim{fill:#48665e}
+ .match{fill:#177963} .other{fill:#ad3a54} .blank{fill:#617c78}
+ .tag{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-weight:600;letter-spacing:1px}
+ .num{font-family:Georgia,Charter,serif;font-weight:700;letter-spacing:-1px}
+ @media(prefers-color-scheme:dark){
+   text{fill:#e9f6f1} .base{fill:#102527} .frame{stroke:#365754} .dim{fill:#abc9c4}
+   .match{fill:#79d9b4} .other{fill:#ff95a4} .blank{fill:#88a6a4}
+ }
+</style>
+<rect x="1" y="1" width="958" height="203" rx="16" class="base frame" stroke-width="1.5"/>
+<rect x="34" y="32" width="569.5" height="19" rx="4" class="match"/>
+<rect x="34" y="93" width="15" height="15" rx="4" class="match"/>
+<text x="63" y="124" font-size="52" class="num" font-weight="normal" text-anchor="start">737</text>
+<text x="63" y="162" font-size="22" class="dim" font-weight="normal" text-anchor="start">Matching IDs</text>
+<rect x="607.5" y="32" width="28.59" height="19" rx="4" class="other"/>
+<rect x="334" y="93" width="15" height="15" rx="4" class="other"/>
+<text x="363" y="124" font-size="52" class="num" font-weight="normal" text-anchor="start">37</text>
+<text x="363" y="162" font-size="22" class="dim" font-weight="normal" text-anchor="start">Disagreements</text>
+<path d="M298 76L298 177" stroke-width="1.5" class="frame"/>
+<rect x="640.09" y="32" width="285.91" height="19" rx="4" class="blank"/>
+<rect x="637" y="93" width="15" height="15" rx="4" class="blank"/>
+<text x="666" y="124" font-size="52" class="num" font-weight="normal" text-anchor="start">370</text>
+<text x="666" y="162" font-size="22" class="dim" font-weight="normal" text-anchor="start">No species call</text>
+<path d="M601 76L601 177" stroke-width="1.5" class="frame"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="42" viewBox="0 0 136 42">
+  <title>View report</title>
+  <style>
+    .button { fill:#f4f8f7;stroke:#b7ccc6 } .icon {stroke:#134e45} text {fill:#134e45}
+    @media (prefers-color-scheme:dark) {.button {fill:#142c2c;stroke:#3a625b} .icon {stroke:#cff4e7} text {fill:#cff4e7}}
+  </style>
+  <rect class="button" x=".75" y="1.75" width="134.5" height="38.5" rx="9" stroke-width="1.2"/>
+  <g class="icon" transform="translate(11 11.5) scale(.79)" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16v-3m4 3V8m4 8v-6"/></g>
+  <text x="80.5" y="26" text-anchor="middle" font-size="13.5" font-weight="bold" font-family="Helvetica Neue,Arial,sans-serif">View report</text>
+</svg>

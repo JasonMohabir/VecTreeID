@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="283" viewBox="0 0 480 283" role="img" aria-labelledby="t d">
+<title id="t">ITS2 demo</title>
+<desc id="d">Five of eight samples were assigned. The other three are S05, S06 and S07.</desc>
+<style>
+ text{font-family:Helvetica Neue,Arial,sans-serif;fill:#153832}
+ .base{fill:#f3f8f6} .frame{stroke:#c4dbd4} .dim{fill:#48665e}
+ .match{fill:#177963} .other{fill:#ad3a54} .blank{fill:#78908d}
+ .tag{font-family:SFMono-Regular,Consolas,Liberation Mono,monospace;font-weight:600;letter-spacing:1px}
+ .num{font-family:Georgia,Charter,serif;font-weight:700;letter-spacing:-1px}
+ @media(prefers-color-scheme:dark){
+   text{fill:#e9f6f1} .base{fill:#102527} .frame{stroke:#365754} .dim{fill:#abc9c4}
+   .match{fill:#79d9b4} .other{fill:#ff95a4} .blank{fill:#74918f}
+ }
+</style>
+<rect x="1" y="1" width="478" height="281" rx="16" class="base frame" stroke-width="1.5"/>
+<text x="24" y="40" font-size="17" class="tag match" font-weight="normal" text-anchor="start">ITS2 DEMO</text>
+<text x="24" y="86" font-size="28" class="" font-weight="bold" text-anchor="start">5 of 8 samples assigned</text>
+<path d="M25 105L455 105" stroke-width="1.5" class="frame"/>
+<text x="25" y="136" font-size="18" class="" font-weight="bold" text-anchor="start">Input reads</text>
+<rect x="191" y="124" width="11" height="11" rx="3" class="match"/>
+<text x="209" y="135" font-size="16" class="dim" font-weight="normal" text-anchor="start">Assigned</text>
+<rect x="315" y="124" width="11" height="11" rx="3" class="other"/>
+<text x="333" y="135" font-size="16" class="dim" font-weight="normal" text-anchor="start">Unassigned</text>
+<path d="M23 230L457 230" stroke-width="1.5" class="frame"/>
+<text x="50" y="165" font-size="17" class="" font-weight="bold" text-anchor="middle">820</text>
+<rect x="33" y="176" width="34" height="53" rx="4" class="match"/>
+<text x="50" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S01</text>
+<text x="104" y="167" font-size="17" class="" font-weight="bold" text-anchor="middle">784</text>
+<rect x="87" y="178" width="34" height="51" rx="4" class="match"/>
+<text x="104" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S02</text>
+<text x="158" y="196" font-size="17" class="" font-weight="bold" text-anchor="middle">345</text>
+<rect x="141" y="207" width="34" height="22" rx="4" class="match"/>
+<text x="158" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S03</text>
+<text x="212" y="176" font-size="17" class="" font-weight="bold" text-anchor="middle">647</text>
+<rect x="195" y="187" width="34" height="42" rx="4" class="match"/>
+<text x="212" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S04</text>
+<text x="266" y="216" font-size="17" class="other" font-weight="bold" text-anchor="middle">38</text>
+<rect x="249" y="227" width="34" height="2" rx="1.0" class="other"/>
+<text x="266" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S05</text>
+<text x="320" y="193" font-size="17" class="other" font-weight="bold" text-anchor="middle">384</text>
+<rect x="303" y="204" width="34" height="25" rx="4" class="other"/>
+<text x="320" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S06</text>
+<text x="374" y="218" font-size="17" class="other" font-weight="bold" text-anchor="middle">0</text>
+<circle cx="374" cy="229" r="3" class="other"/>
+<text x="374" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S07</text>
+<text x="428" y="178" font-size="17" class="" font-weight="bold" text-anchor="middle">624</text>
+<rect x="411" y="189" width="34" height="40" rx="4" class="match"/>
+<text x="428" y="258" font-size="16" class="tag dim" font-weight="normal" text-anchor="middle">S08</text>
+</svg>
